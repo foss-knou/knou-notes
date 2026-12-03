@@ -179,7 +179,7 @@ def check_subject(path):
     for key in ("grade", "order"):
         if key in m and not is_int(value(loader, m[key])):
             err(path, line_of(m[key]), "'%s' 은 정수여야 합니다" % key)
-    if "semester" in m and value(loader, m["semester"]) not in (1, 2):
+    if "semester" in m and (isinstance(value(loader, m["semester"]), bool) or value(loader, m["semester"]) not in (1, 2)):
         err(path, line_of(m["semester"]), "'semester' 는 1 또는 2 여야 합니다")
 
     numbers = set()
