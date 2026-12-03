@@ -58,6 +58,24 @@ def is_text(v):
     return isinstance(v, str) and v.strip() != ""
 
 
+def opt_str(loader, node):
+    """사이트 모듈 optString 과 같게: 없음/null 은 '', 숫자는 문자열로, 공백은 하나로. 문자열이 아니면 None."""
+    v = value(loader, node)
+    if v is None:
+        return ""
+    if isinstance(v, (int, float)) and not isinstance(v, bool):
+        v = str(v)
+    if not isinstance(v, str):
+        return None
+    return re.sub(r"\s+", " ", v).strip()
+
+
+# 사이트 모듈이 자르는 길이(넘치면 사이트에서 잘리므로 여기서 오류로 막는다)
+STR_LIMITS = {"department": 60, "exam": 100, "description": 300,
+              "evaluation_basis": 100, "info_url": 300}
+EVAL_LIMIT = 200
+
+
 def read_text(path):
     """UTF-8 파일을 읽는다(BOM 은 떼어 냄). 실패하면 None."""
     try:
@@ -176,18 +194,23 @@ def check_subject(path):
     elif not is_text(value(loader, m["title"])):
         err(path, line_of(m["title"]), "'title' 은 비어 있지 않은 문자열이어야 합니다")
 
-    for key in ("department", "exam", "description", "evaluation_basis", "info_url"):
-        if key in m and not is_text(value(loader, m[key])):
+    for key, limit in STR_LIMITS.items():
+        if key not in m:
+            continue
+        s = opt_str(loader, m[key])
+        if s is None:
             err(path, line_of(m[key]), "'%s' 은 문자열이어야 합니다" % key)
+        elif len(s) > limit:
+            err(path, line_of(m[key]), "'%s' 은 %d자 이하여야 합니다 (지금 %d자)" % (key, limit, len(s)))
     for key in ("grade", "order"):
         if key in m and not is_int(value(loader, m[key])):
             err(path, line_of(m[key]), "'%s' 은 정수여야 합니다" % key)
     if "semester" in m and (isinstance(value(loader, m["semester"]), bool) or value(loader, m["semester"]) not in (1, 2)):
         err(path, line_of(m["semester"]), "'semester' 는 1 또는 2 여야 합니다")
 
-    if "info_url" in m and is_text(value(loader, m["info_url"])) and not INFO_URL_RE.match(value(loader, m["info_url"]).strip()):
+    if "info_url" in m and opt_str(loader, m["info_url"]) and not INFO_URL_RE.match(opt_str(loader, m["info_url"])):
         err(path, line_of(m["info_url"]), "'info_url' 은 https://…knou.ac.kr/ 주소만 쓸 수 있습니다")
-    if "evaluation" in m:
+    if "evaluation" in m and value(loader, m["evaluation"]) is not None:
         ev = m["evaluation"]
         if not isinstance(ev, yaml.SequenceNode):
             err(path, line_of(ev), "'evaluation' 은 목록이어야 합니다")
@@ -198,11 +221,16 @@ def check_subject(path):
                 em = check_mapping(path, item, EVALUATION_KEYS, "evaluation 항목")
                 if em is None:
                     continue
-                if "type" not in em or not is_text(value(loader, em["type"])):
+                if "type" not in em or not opt_str(loader, em["type"]):
                     err(path, line_of(item), "evaluation 항목에 'type'(평가 유형) 문자열이 필요합니다")
-                for k in ("method", "range", "note"):
-                    if k in em and not is_text(value(loader, em[k])):
+                for k in ("type", "method", "range", "note"):
+                    if k not in em:
+                        continue
+                    s = opt_str(loader, em[k])
+                    if s is None:
                         err(path, line_of(em[k]), "evaluation 의 '%s' 은 문자열이어야 합니다" % k)
+                    elif len(s) > EVAL_LIMIT:
+                        err(path, line_of(em[k]), "evaluation 의 '%s' 은 %d자 이하여야 합니다" % (k, EVAL_LIMIT))
 
     numbers = set()
     if "lectures" not in m:
