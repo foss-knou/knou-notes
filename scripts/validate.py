@@ -27,6 +27,9 @@ CALLOUT_RE = re.compile(r"^:::(.*)$")
 MD_IMG_RE = re.compile(r"!\[[^\]]*\]\(\s*<?([^)\s>]+)>?(?:\s+[\"'][^)]*)?\)")
 HTML_IMG_RE = re.compile(r"<img\b[^>]*\bsrc\s*=\s*[\"']([^\"']+)[\"']", re.I)
 REF_DEF_RE = re.compile(r"^\s{0,3}\[[^\]^]+\]:\s*(\S+)")
+# 사이트 모듈(FossnoteSync::rewriteImages)이 받는 그림 경로 조각과 같게 맞춘다
+IMG_SEG_RE = re.compile(r"^[A-Za-z0-9_-][A-Za-z0-9_.-]*$")
+IMG_MAX_DEPTH = 5   # images/ 아래 경로 조각 수(파일 이름 포함) 최대값
 
 CALLOUT_TYPES = {"trap", "emphasis", "tip", "key", "warn"}
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".svg"}
@@ -52,13 +55,55 @@ def is_text(v):
     return isinstance(v, str) and v.strip() != ""
 
 
+def read_text(path):
+    """UTF-8 파일을 읽는다(BOM 은 떼어 냄). 실패하면 None."""
+    try:
+        with open(path, encoding="utf-8-sig", newline="") as f:
+            text = f.read()
+    except UnicodeDecodeError:
+        err(path, 1, "UTF-8 로 저장되지 않았습니다")
+        return None
+    return text.replace("\r\n", "\n").replace("\r", "\n")
+
+
 # ---------------------------------------------------------------- YAML 도우미
+
+def check_yaml_subset(path, text, line_offset=0):
+    """사이트의 YAML 읽개(FossnoteYaml)가 지원하지 않는 문법을 찾아 오류로 보고한다.
+
+    PyYAML 은 받아들이지만 사이트에서는 과목 전체가 반영되지 않는 형식들:
+    앵커(&), 별칭(*), 태그(!), 한 줄 매핑({...}), 복합 키(?),
+    여러 줄에 걸치거나 중첩된 한 줄 목록([...]).
+    """
+    flow_seq = []   # 열린 한 줄 목록의 시작 줄
+    try:
+        for tok in yaml.scan(text, Loader=yaml.SafeLoader):
+            ln = line_offset + tok.start_mark.line + 1
+            if isinstance(tok, (yaml.AnchorToken, yaml.AliasToken, yaml.TagToken)):
+                err(path, ln, "앵커(&), 별칭(*), 태그(!)는 쓸 수 없습니다. 값을 따옴표로 감싸 주세요")
+            elif isinstance(tok, yaml.FlowMappingStartToken):
+                err(path, ln, "한 줄 매핑({...})은 쓸 수 없습니다. 여러 줄로 풀어 써 주세요")
+            elif isinstance(tok, yaml.KeyToken):
+                if text[tok.start_mark.index:tok.start_mark.index + 1] == "?":
+                    err(path, ln, "복합 키(?)는 쓸 수 없습니다")
+            elif isinstance(tok, yaml.FlowSequenceStartToken):
+                if flow_seq:
+                    err(path, ln, "한 줄 목록([...]) 안에 목록을 넣을 수 없습니다")
+                flow_seq.append(ln)
+            elif isinstance(tok, yaml.FlowSequenceEndToken) and flow_seq:
+                start = flow_seq.pop()
+                if start != ln:
+                    err(path, start, "한 줄 목록([...])은 같은 줄에서 닫아야 합니다")
+    except yaml.YAMLError:
+        pass    # 문법 오류는 load_yaml_node 에서 보고한다
+
 
 def load_yaml_node(path, text, line_offset=0):
     """YAML 을 노드 트리로 읽는다(줄 번호 보존). 실패하면 None."""
     loader = yaml.SafeLoader(text)
     try:
         node = loader.get_single_node()
+        check_yaml_subset(path, text, line_offset)
         return loader, node
     except yaml.YAMLError as e:
         line = line_offset + 1
@@ -111,8 +156,9 @@ def check_mapping(path, node, allowed, what, offset=0):
 
 def check_subject(path):
     """subject.yml 검사. 강의 번호 집합을 반환(실패 시 None)."""
-    with open(path, encoding="utf-8") as f:
-        text = f.read()
+    text = read_text(path)
+    if text is None:
+        return None
     loader, root = load_yaml_node(path, text)
     if root is None:
         if loader is not None:
@@ -221,7 +267,16 @@ def check_image_ref(path, ln, ref, subject_dir):
     if not ref.startswith("images/") or ".." in ref.split("/") or "\\" in ref:
         err(path, ln, "그림 경로는 images/... 상대 경로여야 합니다: %s" % ref)
         return
-    clean = ref.split("#")[0].split("?")[0]
+    if "?" in ref or "#" in ref:
+        err(path, ln, "그림 경로에 ? 나 # 를 붙일 수 없습니다: %s" % ref)
+        return
+    segs = ref.split("/")[1:]
+    if not segs or len(segs) > IMG_MAX_DEPTH or ".." in ref \
+            or not all(IMG_SEG_RE.match(s) for s in segs):
+        err(path, ln, "그림 경로는 영문·숫자·_ . - 만 쓰고 images/ 아래 %d단계까지만 둘 수 있습니다: %s"
+            % (IMG_MAX_DEPTH, ref))
+        return
+    clean = ref
     if os.path.splitext(clean)[1].lower() not in IMAGE_EXTS:
         err(path, ln, "지원하지 않는 그림 형식입니다: %s (png, jpg, webp, svg)" % ref)
     if not os.path.isfile(os.path.join(subject_dir, clean)):
@@ -229,8 +284,10 @@ def check_image_ref(path, ln, ref, subject_dir):
 
 
 def check_note(path, subject_dir):
-    with open(path, encoding="utf-8") as f:
-        lines = f.readlines()
+    text = read_text(path)
+    if text is None:
+        return
+    lines = text.splitlines(True)
     start = check_front_matter(path, lines)
 
     fence = None          # 열린 코드 블록의 울타리 문자열
@@ -282,8 +339,9 @@ def check_note(path, subject_dir):
 
 def check_quiz(path):
     """문제 수를 반환."""
-    with open(path, encoding="utf-8") as f:
-        text = f.read()
+    text = read_text(path)
+    if text is None:
+        return None
     loader, root = load_yaml_node(path, text)
     if root is None:
         if loader is not None:
@@ -365,9 +423,15 @@ def check_images_dir(images_dir, rel):
         for name in filenames:
             if name.startswith("."):
                 continue
+            sub = os.path.relpath(os.path.join(dirpath, name), images_dir).replace(os.sep, "/")
+            p = rel + "/" + sub
             if os.path.splitext(name)[1].lower() not in IMAGE_EXTS:
-                p = os.path.join(rel, os.path.relpath(os.path.join(dirpath, name), images_dir))
                 err(p, 0, "images/ 에는 png, jpg, webp, svg 파일만 둘 수 있습니다")
+            segs = sub.split("/")
+            if len(segs) > IMG_MAX_DEPTH or ".." in sub \
+                    or not all(IMG_SEG_RE.match(s) for s in segs):
+                err(p, 0, "그림 파일·폴더 이름은 영문·숫자·_ . - 만 쓰고(.. 금지) images/ 아래 %d단계까지만 둘 수 있습니다"
+                    % IMG_MAX_DEPTH)
 
 
 def main():
