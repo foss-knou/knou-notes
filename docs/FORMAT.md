@@ -23,7 +23,13 @@ title: UNIX시스템                 # 필수
 department: 컴퓨터과학과           # 선택
 grade: 2                           # 선택, 정수 (학년)
 semester: 2                        # 선택, 1 또는 2 (개설 학기)
-exam: 기말 · 교재 전체              # 선택, 자유 텍스트
+evaluation_basis: 2026학년도 2학기  # 선택, 평가 방법이 어느 학기 안내 기준인지
+info_url: https://cs.knou.ac.kr/...  # 선택, 학과 강의정보 주소 (https://…knou.ac.kr/ 만)
+evaluation:                        # 선택, 학과 강의정보의 "평가방법 및 출제범위" 표를 그대로 옮김
+  - type: 기말시험                  # 필수, 평가 유형
+    method: 온라인출석시험(객관식)    # 선택, 평가 방법
+    range: 교재 전체                 # 선택, 출제 범위
+    note: 시험일정 추후공지           # 선택, 비고
 description: 한 줄 소개             # 선택
 order: 10                          # 선택, 정수 (과목 정렬 순서)
 lectures:                          # 필수, 목록

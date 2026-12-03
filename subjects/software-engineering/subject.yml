@@ -2,8 +2,19 @@ title: 소프트웨어공학
 department: 컴퓨터과학과
 grade: 4
 semester: 1
-exam: "중간 과제물 · 기말 객관식(교재 전체)"
 description: "프로세스·품질·테스트·요구 분석·설계와 UML 다이어그램"
+evaluation_basis: "2026학년도 1학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=1&shgr=4&sbjtNo=34519&deptCd=34"
+evaluation:
+  - type: "과제물"
+    method: "온라인과제물"
+    range: "추후 학보공고"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 전체(해당 멀티미디어 강의 포함)"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
+    range: "연습문제와 학습진도율"
 order: 410
 lectures:
   - no: 1

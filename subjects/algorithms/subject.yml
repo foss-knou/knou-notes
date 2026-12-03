@@ -2,8 +2,22 @@ title: 알고리즘
 department: 컴퓨터과학과
 grade: 3
 semester: 1
-exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 1~7장)"
 description: "정렬·탐색·그래프·동적 프로그래밍·문자열 알고리즘과 NP-완전"
+evaluation_basis: "2026학년도 1학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=1&shgr=3&sbjtNo=34525&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "출석수업 담당 교수가 진행한 강의 내에서 직접 출제 및 평가"
+  - type: "대체시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 1~3장 (강의 1~7강)"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 1~7장 (강의 1~15강)"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
+    range: "학습진도율 및 연습문제"
 order: 314
 lectures:
   - no: 1

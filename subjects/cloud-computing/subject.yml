@@ -2,8 +2,21 @@ title: 클라우드컴퓨팅
 department: 컴퓨터과학과
 grade: 4
 semester: 2
-exam: "출석수업 또는 대체 과제물 · 기말 객관식(교재 전체)"
 description: "가상화와 클라우드 아키텍처를 Azure 실습으로 익히기"
+evaluation_basis: "2026학년도 2학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=2&shgr=4&sbjtNo=34401&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "각 지역대학(학습관)별로 출석 수업 후 시험일정을 정하고, 출석수업 담당교수가 직접 출제"
+  - type: "대체시험"
+    method: "온라인과제물"
+    range: "추후 학교홈페이지 공고"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 전체 및 강의 전체"
+  - type: "형성평가"
+    method: "진도10/연습문제10"
 order: 421
 lectures:
   - no: 1

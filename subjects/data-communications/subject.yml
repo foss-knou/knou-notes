@@ -2,8 +2,19 @@ title: 정보통신망
 department: 컴퓨터과학과
 grade: 4
 semester: 1
-exam: "중간 과제물 · 기말 객관식(교재 전체)"
 description: "데이터 통신 기초, 전송 기술, TCP/IP 계층과 근거리 통신망"
+evaluation_basis: "2026학년도 1학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=1&shgr=4&sbjtNo=34523&deptCd=34"
+evaluation:
+  - type: "과제물"
+    method: "온라인과제물"
+    range: "추후 학교 홈페이지 공고"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 전체(해당 멀티미디어 강의 포함)"
+  - type: "형성평가"
+    method: "진도15/연습문제5"
+    range: "학습진도율 및 연습문제"
 order: 412
 lectures:
   - no: 1

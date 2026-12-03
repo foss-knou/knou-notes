@@ -2,8 +2,19 @@ title: 운영체제
 department: 컴퓨터과학과
 grade: 3
 semester: 1
-exam: "중간 과제물 · 기말 객관식(교재 4장~15장)"
 description: "프로세스·스케줄링·동기화·교착상태·메모리·파일 관리"
+evaluation_basis: "2026학년도 1학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=1&shgr=3&sbjtNo=34416&deptCd=34"
+evaluation:
+  - type: "과제물"
+    method: "온라인과제물"
+    range: "교재 1장～3장(해당 멀티미디어강의 1강～3강 포함)"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 4장~15장(해당 멀티미디어 강의 4강~15강 포함)"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
+    range: "학습진도율 및 연습문제"
 order: 313
 lectures:
   - no: 1

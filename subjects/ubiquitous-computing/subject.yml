@@ -2,8 +2,19 @@ title: 유비쿼터스컴퓨팅개론
 department: 컴퓨터과학과
 grade: 1
 semester: 1
-exam: "중간 과제물 · 기말 객관식(교재 전체)"
 description: "메타버스·센서 네트워크·블록체인·빅데이터 등 유비쿼터스 기술 전반"
+evaluation_basis: "2026학년도 1학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=1&shgr=1&sbjtNo=34172&deptCd=34"
+evaluation:
+  - type: "과제물"
+    method: "온라인과제물"
+    range: "추후 학교 홈페이지 공고"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 전체(해당 멀티미디어 강의 포함)"
+  - type: "형성평가"
+    method: "진도10/연습문제10"
+    range: "학습진도율 및 연습문제"
 order: 111
 lectures:
   - no: 1

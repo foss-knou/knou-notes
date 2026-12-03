@@ -2,8 +2,25 @@ title: JSP프로그래밍
 department: 컴퓨터과학과
 grade: 3
 semester: 2
-exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
 description: "JSP 동작 원리, 세션·쿠키·자바빈·JDBC로 웹 애플리케이션 만들기"
+evaluation_basis: "2026학년도 2학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=2&shgr=3&sbjtNo=34372&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "각 지역대학별로 시험일정을 정하고, 출석수업 담당교수가 직접 출제"
+    note: "지역별, 분반별로 상이할 수 있음"
+  - type: "대체시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 1~7장 (해당 멀티미디어 강의 포함)"
+    note: "추후 공지사항 참조"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 전체 (해당 멀티미디어 강의 포함)"
+    note: "추후 공지사항 참조"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
+    note: "20점 진도율"
 order: 324
 lectures:
   - no: 1

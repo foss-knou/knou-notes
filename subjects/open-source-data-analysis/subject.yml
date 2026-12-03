@@ -2,8 +2,18 @@ title: 오픈소스기반데이터분석
 department: 컴퓨터과학과
 grade: 2
 semester: 2
-exam: "중간 과제물 · 기말 객관식(교재 전체)"
 description: "파이썬 오픈소스 도구로 수집·전처리·시각화·분석하기"
+evaluation_basis: "2026학년도 2학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=2&shgr=2&sbjtNo=34206&deptCd=34"
+evaluation:
+  - type: "과제물"
+    method: "온라인과제물"
+    range: "추후 학교 홈페이지 공지"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 전체(해당 멀티미디어 강의 포함)"
+  - type: "형성평가"
+    method: "진도10/연습문제10"
 order: 220
 lectures:
   - no: 1

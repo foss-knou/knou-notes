@@ -34,7 +34,10 @@ IMG_MAX_DEPTH = 5   # images/ 아래 경로 조각 수(파일 이름 포함) 최
 CALLOUT_TYPES = {"trap", "emphasis", "tip", "key", "warn"}
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".svg"}
 SUBJECT_KEYS = {"title", "department", "grade", "semester", "exam",
+                "evaluation", "evaluation_basis", "info_url",
                 "description", "order", "lectures"}
+EVALUATION_KEYS = {"type", "method", "range", "note"}
+INFO_URL_RE = re.compile(r'^https://([a-z0-9-]+\.)*knou\.ac\.kr/[^\s"<>]*$', re.I)
 LECTURE_KEYS = {"no", "title"}
 FRONT_KEYS = {"title", "summary", "updated"}
 QUESTION_KEYS = {"id", "question", "choices", "answer", "explanation",
@@ -173,7 +176,7 @@ def check_subject(path):
     elif not is_text(value(loader, m["title"])):
         err(path, line_of(m["title"]), "'title' 은 비어 있지 않은 문자열이어야 합니다")
 
-    for key in ("department", "exam", "description"):
+    for key in ("department", "exam", "description", "evaluation_basis", "info_url"):
         if key in m and not is_text(value(loader, m[key])):
             err(path, line_of(m[key]), "'%s' 은 문자열이어야 합니다" % key)
     for key in ("grade", "order"):
@@ -181,6 +184,25 @@ def check_subject(path):
             err(path, line_of(m[key]), "'%s' 은 정수여야 합니다" % key)
     if "semester" in m and (isinstance(value(loader, m["semester"]), bool) or value(loader, m["semester"]) not in (1, 2)):
         err(path, line_of(m["semester"]), "'semester' 는 1 또는 2 여야 합니다")
+
+    if "info_url" in m and is_text(value(loader, m["info_url"])) and not INFO_URL_RE.match(value(loader, m["info_url"]).strip()):
+        err(path, line_of(m["info_url"]), "'info_url' 은 https://…knou.ac.kr/ 주소만 쓸 수 있습니다")
+    if "evaluation" in m:
+        ev = m["evaluation"]
+        if not isinstance(ev, yaml.SequenceNode):
+            err(path, line_of(ev), "'evaluation' 은 목록이어야 합니다")
+        elif len(ev.value) > 10:
+            err(path, line_of(ev), "'evaluation' 은 10줄까지만 쓸 수 있습니다")
+        else:
+            for item in ev.value:
+                em = check_mapping(path, item, EVALUATION_KEYS, "evaluation 항목")
+                if em is None:
+                    continue
+                if "type" not in em or not is_text(value(loader, em["type"])):
+                    err(path, line_of(item), "evaluation 항목에 'type'(평가 유형) 문자열이 필요합니다")
+                for k in ("method", "range", "note"):
+                    if k in em and not is_text(value(loader, em[k])):
+                        err(path, line_of(em[k]), "evaluation 의 '%s' 은 문자열이어야 합니다" % k)
 
     numbers = set()
     if "lectures" not in m:

@@ -2,8 +2,21 @@ title: 컴파일러구성
 department: 컴퓨터과학과
 grade: 4
 semester: 2
-exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 4~9장)"
 description: "형식언어와 오토마타, 어휘·구문 분석, 중간 코드와 최적화"
+evaluation_basis: "2026학년도 2학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=2&shgr=4&sbjtNo=34418&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "각 지역대학 별로 시험일정을 정하고, 출석수업 담당교수가 직접 출제"
+  - type: "대체시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 1~3장 (해당 멀티미디어 강의 포함)"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 4~9장 (해당 멀티미디어 강의 포함)"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
 order: 420
 lectures:
   - no: 1

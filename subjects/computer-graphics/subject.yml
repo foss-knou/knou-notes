@@ -2,8 +2,22 @@ title: 컴퓨터그래픽스
 department: 컴퓨터과학과
 grade: 4
 semester: 1
-exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 5장~10장)"
 description: "그래픽스 기본요소, 기하변환, 2D·3D 뷰잉과 렌더링"
+evaluation_basis: "2026학년도 1학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=1&shgr=4&sbjtNo=34471&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "각 지역대학별로 출석 수업 후 출석수업 담당교수가 직접 출제"
+  - type: "대체시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 1장～4장 (해당 멀티미디어 강의 포함)"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 5장～10장 (해당 멀티미디어 강의 포함)"
+  - type: "형성평가"
+    method: "진도10/연습문제10"
+    range: "학습진도율 및 연습문제"
 order: 413
 lectures:
   - no: 1

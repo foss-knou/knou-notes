@@ -2,8 +2,22 @@ title: 파이썬프로그래밍기초
 department: 컴퓨터과학과
 grade: 1
 semester: 1
-exam: "출석수업 또는 대체 과제물 · 기말 객관식(강의 전체)"
 description: "순차·선택·반복 구조와 함수·컬렉션·객체지향을 익히는 파이썬 입문"
+evaluation_basis: "2026학년도 1학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=1&shgr=1&sbjtNo=34174&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "추후 학교 홈페이지 공고"
+  - type: "대체시험"
+    method: "온라인과제물"
+    range: "멀티미디어강의 1강~6강"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "멀티미디어 강의 전체"
+  - type: "형성평가"
+    method: "진도10/연습문제10"
+    range: "학습진도율 및 연습문제"
 order: 110
 lectures:
   - no: 1

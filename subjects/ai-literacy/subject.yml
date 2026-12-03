@@ -2,8 +2,18 @@ title: AI리터러시
 department: 컴퓨터과학과
 grade: 1
 semester: 2
-exam: "중간 과제물 · 기말 객관식(범위 추후 공지)"
 description: "AI의 원리와 생성형 AI, 분야별 활용과 윤리를 다루는 입문"
+evaluation_basis: "2026학년도 2학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=2&shgr=1&sbjtNo=34103&deptCd=34"
+evaluation:
+  - type: "과제물"
+    method: "온라인과제물"
+    range: "추후 학교 공지사항 확인"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "추후 학교 공지사항 확인"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
 order: 120
 lectures:
   - no: 1

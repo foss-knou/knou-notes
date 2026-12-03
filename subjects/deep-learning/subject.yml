@@ -2,8 +2,24 @@ title: 딥러닝
 department: 컴퓨터과학과
 grade: 4
 semester: 2
-exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 4~10장)"
 description: "역전파·CNN·RNN·트랜스포머부터 초거대 언어 모델까지"
+evaluation_basis: "2026학년도 2학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=2&shgr=4&sbjtNo=34479&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "교재 1~4장"
+    note: "출석수업 중 공지"
+  - type: "대체시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 1~4장 (해당 멀티미디어 강의 포함)"
+    note: "추후 공지"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 4~10장 (해당 멀티미디어 강의 포함)"
+    note: "추후 공지"
+  - type: "형성평가"
+    method: "진도10/연습문제10"
 order: 422
 lectures:
   - no: 1

@@ -2,8 +2,25 @@ title: Java프로그래밍
 department: 컴퓨터과학과
 grade: 2
 semester: 1
-exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
 description: "객체지향 문법부터 컬렉션·스트림·멀티스레드·JDBC까지 자바"
+evaluation_basis: "2026학년도 1학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=1&shgr=2&sbjtNo=34257&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "각 지역대학별로 과제물 제출 일정을 정하고, 출석수업 담당 교수가 직접 출제"
+    note: "지역별로 상이함"
+  - type: "대체시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 1장~7장(해당 강의 포함)"
+    note: "추후 학보 공고"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 전체(해당 멀티미디어 강의 포함)"
+    note: "추후 학보 공고"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
+    range: "학습진도율 및 연습문제"
 order: 212
 lectures:
   - no: 1

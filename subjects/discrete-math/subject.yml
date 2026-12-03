@@ -2,8 +2,25 @@ title: 이산수학
 department: 컴퓨터과학과
 grade: 2
 semester: 1
-exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
 description: "논리·집합·관계·그래프·트리·조합까지 컴퓨터과학의 수학 기초"
+evaluation_basis: "2026학년도 1학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=1&shgr=2&sbjtNo=34256&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "출석수업 내용 (2, 6, 7장)"
+    note: "수업 당일"
+  - type: "대체시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재(2021) 1장~7장(해당 멀티미디어 강의 포함)"
+    note: "5월 중"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 전체(해당 멀티미디어 강의 포함)"
+    note: "6월 중"
+  - type: "형성평가"
+    method: "진도15/연습문제5"
+    range: "학습진도율 및 연습문제"
 order: 210
 lectures:
   - no: 1

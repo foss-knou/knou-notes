@@ -2,8 +2,23 @@ title: 컴퓨터과학개론
 department: 컴퓨터과학과
 grade: 1
 semester: 2
-exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
 description: "자료구조·알고리즘·운영체제·네트워크까지 컴퓨터과학 전반을 훑는 입문"
+evaluation_basis: "2026학년도 2학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=2&shgr=1&sbjtNo=34204&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "온라인과제물 - 각 지역대학(학습관)별로 출석수업 후 출석수업 담당교수가 직접 과제물 안내"
+  - type: "대체시험"
+    method: "온라인출석시험(객관식)"
+    range: "추후 공지"
+    note: "추후 공지"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 및 강의 전체"
+    note: "시험일정 추후공지"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
 order: 121
 lectures:
   - no: 1

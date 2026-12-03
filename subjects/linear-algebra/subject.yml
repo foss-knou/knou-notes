@@ -2,8 +2,22 @@ title: 선형대수
 department: 컴퓨터과학과
 grade: 2
 semester: 2
-exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
 description: "연립방정식·행렬·벡터공간·선형변환·고유값과 대각화"
+evaluation_basis: "2026학년도 2학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=2&shgr=2&sbjtNo=34353&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "출석수업 강의 범위"
+    note: "각 지역대(학습관) 별로 출석수업 출석수업 담당교수가 수업시간에 퀴즈 출제"
+  - type: "대체시험"
+    method: "온라인출석시험(객관식)"
+    range: "추후 학교 홈페이지 공지"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 및 강의 전체"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
 order: 222
 lectures:
   - no: 1

@@ -2,8 +2,23 @@ title: C프로그래밍
 department: 컴퓨터과학과
 grade: 1
 semester: 2
-exam: "출석수업 또는 대체 과제물 · 기말 객관식(교재 전체)"
 description: "자료형부터 포인터·구조체·파일·동적 메모리까지 C 언어 기초"
+evaluation_basis: "2026학년도 2학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=2&shgr=1&sbjtNo=34308&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "출석수업 강의 범위"
+    note: "온라인 과제물 - 수업담당 교수별로 실습과제를 부여하고 제출된 실습결과물을 평가"
+  - type: "대체시험"
+    method: "온라인과제물"
+    range: "추후 학교 홈페이지 공지사항에 공지 (실습 과제물 제출)"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 전체(해당 멀티미디어 강의 포함)"
+  - type: "형성평가"
+    method: "진도10/연습문제10"
+    range: "학습진도율 및 연습문제"
 order: 122
 lectures:
   - no: 1

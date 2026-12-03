@@ -2,8 +2,18 @@ title: 시뮬레이션
 department: 컴퓨터과학과
 grade: 3
 semester: 2
-exam: "중간 과제물 · 기말 객관식(교재 2장~8장)"
 description: "확률적 시뮬레이션, 대기행렬, 이산사건 시뮬레이션과 난수 발생"
+evaluation_basis: "2026학년도 2학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=2&shgr=3&sbjtNo=34417&deptCd=34"
+evaluation:
+  - type: "과제물"
+    method: "온라인과제물"
+    range: "교재1장~3장"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 2장~8장 (해당 멀티미디어 강의 포함)"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
 order: 322
 lectures:
   - no: 1

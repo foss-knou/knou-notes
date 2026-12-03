@@ -2,8 +2,18 @@ title: 프로그래밍언어론
 department: 컴퓨터과학과
 grade: 2
 semester: 2
-exam: "중간 과제물 · 기말 객관식(교재 4장~15장)"
 description: "구문·의미, 바인딩, 타입, 서브프로그램 등 언어 설계 원리"
+evaluation_basis: "2026학년도 2학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=2&shgr=2&sbjtNo=34354&deptCd=34"
+evaluation:
+  - type: "과제물"
+    method: "온라인과제물"
+    range: "추후 공지"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 4장~15장(해당 멀티미디어강의 4강~15강 포함)"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
 order: 221
 lectures:
   - no: 1

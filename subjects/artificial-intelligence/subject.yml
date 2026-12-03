@@ -2,8 +2,20 @@ title: 인공지능
 department: 컴퓨터과학과
 grade: 3
 semester: 1
-exam: "중간 과제물 · 기말 객관식(교재 4장~11장)"
 description: "탐색·지식 표현·퍼지·패턴인식·신경망까지 인공지능 개론"
+evaluation_basis: "2026학년도 1학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=1&shgr=3&sbjtNo=34524&deptCd=34"
+evaluation:
+  - type: "과제물"
+    method: "온라인과제물"
+    range: "교재 1장~3장(해당 멀티미디어 강의 포함)"
+    note: "학교 홈페이지 공고 확인"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 4장~11장(해당 멀티미디어 강의 포함)"
+    note: "학교 홈페이지 공고 확인"
+  - type: "형성평가"
+    method: "진도10/연습문제10"
 order: 310
 lectures:
   - no: 1

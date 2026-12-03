@@ -2,8 +2,22 @@ title: 컴퓨터보안
 department: 컴퓨터과학과
 grade: 4
 semester: 1
-exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 1장~11장, 14장, 15장)"
 description: "암호·인증·사이버 공격·시스템과 네트워크 보안·포렌식"
+evaluation_basis: "2026학년도 1학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=1&shgr=4&sbjtNo=34476&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "추후 학교 홈페이지 공고"
+  - type: "대체시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재(2023) 1장, 2장, 12장, 13장(해당 멀티미디어 강의 1강, 2강, 12강, 13강 포함)"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 1장~11장, 14장, 15장(해당 멀티미디어 강의 1강~11강, 14강, 15강)"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
+    range: "학습진도율 및 연습문제"
 order: 411
 lectures:
   - no: 1

@@ -2,8 +2,23 @@ title: 머신러닝
 department: 컴퓨터과학과
 grade: 3
 semester: 2
-exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
 description: "분류·회귀·군집화·앙상블·SVM·신경망과 강화학습"
+evaluation_basis: "2026학년도 2학기"
+info_url: "https://cs.knou.ac.kr/learningInformation/cs1/view.do?year=2026&seme=2&shgr=3&sbjtNo=34478&deptCd=34"
+evaluation:
+  - type: "출석수업"
+    method: "맞춤형평가"
+    range: "각 지역대학별로 출석수업 후, 담당교수가 직접 출제/평가"
+    note: "온라인과제물"
+  - type: "대체시험"
+    method: "온라인출석시험(객관식)"
+    range: "추후 학교 홈페이지 공지사항 확인"
+  - type: "기말시험"
+    method: "온라인출석시험(객관식)"
+    range: "교재 및 강의 전체"
+    note: "추후 공지"
+  - type: "형성평가"
+    method: "진도20/연습문제0"
 order: 323
 lectures:
   - no: 1
