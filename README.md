@@ -54,11 +54,11 @@ git mv subjects/<과목> archive/<과목>
 
 ```
 subjects/
-  unix-system/
+  intro-cs/
     subject.yml      과목 정보와 강의 목록
-    00.md            시작 · 공부 안내
-    05.md            5강 노트
-    05.quiz.yml      5강 연습 문제
+    00.md            시작 · 공부 안내 (선택)
+    01.md            1강 노트
+    01.quiz.yml      1강 연습 문제
     images/          노트에 쓰는 그림 (선택)
 docs/FORMAT.md       파일 형식 상세 설명
 scripts/validate.py  형식 검사 스크립트

@@ -22,7 +22,7 @@ knou-notes에 관심 가져 주셔서 고맙습니다. 이 저장소는 **첫 �
 ### 방법 1: GitHub 웹 화면에서 (가장 쉬움)
 
 1. GitHub에 로그인합니다.
-2. 고치려는 파일(예: `subjects/unix-system/05.md`)을 엽니다.
+2. 고치려는 파일(예: `subjects/intro-cs/01.md`)을 엽니다.
 3. 오른쪽 위 연필 아이콘(Edit this file)을 누릅니다. 자동으로 내 계정에 포크가 만들어집니다.
 4. 내용을 고칩니다. "Preview" 탭으로 결과를 미리 볼 수 있습니다.
 5. 아래 "Commit changes"에 무엇을 고쳤는지 한 줄로 적고 "Propose changes"를 누릅니다.

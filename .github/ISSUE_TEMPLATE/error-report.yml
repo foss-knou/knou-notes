@@ -8,7 +8,7 @@ body:
     attributes:
       label: 위치
       description: 파일 경로나 사이트 주소, 문제 id
-      placeholder: 예) subjects/unix-system/05.quiz.yml q003 또는 https://fossknou.org/notes/...
+      placeholder: 예) subjects/intro-cs/01.quiz.yml q003 또는 https://fossknou.org/notes/...
     validations:
       required: true
   - type: dropdown
