@@ -1,0 +1,38 @@
+title: 선형대수
+department: 컴퓨터과학과
+grade: 2
+semester: 2
+exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
+description: "연립방정식·행렬·벡터공간·선형변환·고유값과 대각화"
+order: 222
+lectures:
+  - no: 1
+    title: "일차연립방정식"
+  - no: 2
+    title: "행렬과 가우스 소거법"
+  - no: 3
+    title: "행렬연산"
+  - no: 4
+    title: "역행렬"
+  - no: 5
+    title: "행렬식"
+  - no: 6
+    title: "크래머 공식과 역행렬"
+  - no: 7
+    title: "평면벡터와 공간벡터"
+  - no: 8
+    title: "벡터공간"
+  - no: 9
+    title: "기저와 차원"
+  - no: 10
+    title: "선형변환"
+  - no: 11
+    title: "선형변환과 행렬"
+  - no: 12
+    title: "고유값과 고유벡터"
+  - no: 13
+    title: "행렬의 대각화"
+  - no: 14
+    title: "직교벡터"
+  - no: 15
+    title: "직교화과정과 최소자승법"

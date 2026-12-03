@@ -1,0 +1,38 @@
+title: 운영체제
+department: 컴퓨터과학과
+grade: 3
+semester: 1
+exam: "중간 과제물 · 기말 객관식(교재 4장~15장)"
+description: "프로세스·스케줄링·동기화·교착상태·메모리·파일 관리"
+order: 313
+lectures:
+  - no: 1
+    title: "운영체제 소개"
+  - no: 2
+    title: "프로세스와 쓰레드"
+  - no: 3
+    title: "프로세스 스케줄링"
+  - no: 4
+    title: "병행 프로세스 I"
+  - no: 5
+    title: "병행 프로세스 II"
+  - no: 6
+    title: "교착상태 I"
+  - no: 7
+    title: "교착상태 II"
+  - no: 8
+    title: "메모리 관리"
+  - no: 9
+    title: "가상 메모리"
+  - no: 10
+    title: "페이지 교체 알고리즘"
+  - no: 11
+    title: "장치관리"
+  - no: 12
+    title: "저장장치 및 파일 관리"
+  - no: 13
+    title: "분산 운영체제"
+  - no: 14
+    title: "운영체제 보안"
+  - no: 15
+    title: "운영체제 사례"

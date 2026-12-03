@@ -1,0 +1,38 @@
+title: 이산수학
+department: 컴퓨터과학과
+grade: 2
+semester: 1
+exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
+description: "논리·집합·관계·그래프·트리·조합까지 컴퓨터과학의 수학 기초"
+order: 210
+lectures:
+  - no: 1
+    title: "이산수학의 개요"
+  - no: 2
+    title: "논리"
+  - no: 3
+    title: "증명"
+  - no: 4
+    title: "집합론"
+  - no: 5
+    title: "행렬"
+  - no: 6
+    title: "관계"
+  - no: 7
+    title: "함수"
+  - no: 8
+    title: "부울대수"
+  - no: 9
+    title: "그래프 1"
+  - no: 10
+    title: "그래프 2"
+  - no: 11
+    title: "트리"
+  - no: 12
+    title: "조합이론"
+  - no: 13
+    title: "정수론"
+  - no: 14
+    title: "오토마타 및 형식언어"
+  - no: 15
+    title: "종합 정리"

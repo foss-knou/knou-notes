@@ -1,0 +1,38 @@
+title: 클라우드컴퓨팅
+department: 컴퓨터과학과
+grade: 4
+semester: 2
+exam: "출석수업 또는 대체 과제물 · 기말 객관식(교재 전체)"
+description: "가상화와 클라우드 아키텍처를 Azure 실습으로 익히기"
+order: 421
+lectures:
+  - no: 1
+    title: "클라우드 컴퓨팅의 이해"
+  - no: 2
+    title: "온프레미스와 클라우드"
+  - no: 3
+    title: "클라우드 컴퓨팅의 도입효과"
+  - no: 4
+    title: "클라우드 컴퓨팅의 단점과 적용 사례"
+  - no: 5
+    title: "클라우드 컴퓨팅 서비스"
+  - no: 6
+    title: "클라우드 이용 모델"
+  - no: 7
+    title: "서버 가상화"
+  - no: 8
+    title: "네트워크 가상화"
+  - no: 9
+    title: "스토리지 가상화"
+  - no: 10
+    title: "클라우드 아키텍처 1"
+  - no: 11
+    title: "클라우드 아키텍처 2"
+  - no: 12
+    title: "클라우드 컴퓨팅의 미래"
+  - no: 13
+    title: "클라우드 컴퓨팅 트렌드"
+  - no: 14
+    title: "클라우드 기반 데이터 분석"
+  - no: 15
+    title: "일기 예보 전송 서비스 구현"

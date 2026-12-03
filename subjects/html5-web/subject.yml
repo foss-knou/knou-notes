@@ -1,0 +1,38 @@
+title: HTML5웹프로그래밍
+department: 컴퓨터과학과
+grade: 2
+semester: 1
+exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 1~7장)"
+description: "HTML5 요소, CSS 스타일링, 자바스크립트와 캔버스·HTML API"
+order: 211
+lectures:
+  - no: 1
+    title: "웹 프로그래밍 개요 & HTML5 요소: 텍스트"
+  - no: 2
+    title: "HTML 요소: 리스트, 그림, 하이퍼링크, 테이블"
+  - no: 3
+    title: "HTML 요소: 미디어, 시멘틱 요소"
+  - no: 4
+    title: "HTML 요소: 웹 폼"
+  - no: 5
+    title: "CSS: 개요, 선택자, 색상"
+  - no: 6
+    title: "CSS: 글꼴, 텍스트, 리스트, 테이블"
+  - no: 7
+    title: "CSS: 박스 모델, 테두리"
+  - no: 8
+    title: "CSS: 배경, 그라데이션, 변형"
+  - no: 9
+    title: "CSS: 전환, 애니메이션, 다단"
+  - no: 10
+    title: "자바스크립트 언어"
+  - no: 11
+    title: "문서 객체 모델과 브라우저 객체 모델"
+  - no: 12
+    title: "캔버스 (1)"
+  - no: 13
+    title: "캔버스 (2)"
+  - no: 14
+    title: "HTML API (1)"
+  - no: 15
+    title: "HTML API (2)"

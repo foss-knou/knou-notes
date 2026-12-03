@@ -1,0 +1,38 @@
+title: 파이썬프로그래밍기초
+department: 컴퓨터과학과
+grade: 1
+semester: 1
+exam: "출석수업 또는 대체 과제물 · 기말 객관식(강의 전체)"
+description: "순차·선택·반복 구조와 함수·컬렉션·객체지향을 익히는 파이썬 입문"
+order: 110
+lectures:
+  - no: 1
+    title: "컴퓨터의 이해"
+  - no: 2
+    title: "파이썬의 이해"
+  - no: 3
+    title: "파이썬 프로그래밍 기본"
+  - no: 4
+    title: "순차 구조"
+  - no: 5
+    title: "선택 구조"
+  - no: 6
+    title: "반복 구조"
+  - no: 7
+    title: "함수"
+  - no: 8
+    title: "콜렉션1"
+  - no: 9
+    title: "콜렉션2"
+  - no: 10
+    title: "객체지향"
+  - no: 11
+    title: "모듈"
+  - no: 12
+    title: "파일"
+  - no: 13
+    title: "실전 프로그래밍 1"
+  - no: 14
+    title: "실전 프로그래밍 2-1"
+  - no: 15
+    title: "실전 프로그래밍 2-2"

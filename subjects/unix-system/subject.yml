@@ -1,7 +1,10 @@
 title: UNIX시스템
 department: 컴퓨터과학과
-exam: 기말 · 교재 전체
-description: 리눅스 기본 사용법부터 셸 스크립트, 깃 버전 관리까지
+grade: 3
+semester: 2
+exam: "중간 과제물 · 기말 객관식(교재 전체)"
+description: "리눅스 기본 사용법부터 셸 스크립트, 깃 버전 관리까지"
+order: 321
 lectures:
   - no: 1
     title: 리눅스 소개

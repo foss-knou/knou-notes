@@ -1,0 +1,38 @@
+title: AI리터러시
+department: 컴퓨터과학과
+grade: 1
+semester: 2
+exam: "중간 과제물 · 기말 객관식(범위 추후 공지)"
+description: "AI의 원리와 생성형 AI, 분야별 활용과 윤리를 다루는 입문"
+order: 120
+lectures:
+  - no: 1
+    title: "AI 리터러시(AI Literacy)란 무엇인가"
+  - no: 2
+    title: "인공지능의 역사와 인간의 꿈"
+  - no: 3
+    title: "인간 지능과 기계 지능"
+  - no: 4
+    title: "데이터 리터러시"
+  - no: 5
+    title: "머신러닝의 원리"
+  - no: 6
+    title: "딥러닝의 원리"
+  - no: 7
+    title: "생성형 AI와 대규모 언어 모델"
+  - no: 8
+    title: "프롬프트와 인간-AI 협업"
+  - no: 9
+    title: "AI 시스템의 전체 구조"
+  - no: 10
+    title: "인문사회 분야의 AI 융합"
+  - no: 11
+    title: "자연과학·공학·의료 분야의 AI 융합"
+  - no: 12
+    title: "예술·디자인·문화콘텐츠 분야의 AI 융합"
+  - no: 13
+    title: "AI 윤리"
+  - no: 14
+    title: "저작권, 가짜 뉴스, 딥페이크"
+  - no: 15
+    title: "AI 리터러시 종합"

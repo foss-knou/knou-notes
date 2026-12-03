@@ -1,0 +1,38 @@
+title: 딥러닝
+department: 컴퓨터과학과
+grade: 4
+semester: 2
+exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 4~10장)"
+description: "역전파·CNN·RNN·트랜스포머부터 초거대 언어 모델까지"
+order: 422
+lectures:
+  - no: 1
+    title: "신경망의 개요"
+  - no: 2
+    title: "다층 퍼셉트론과 역전파"
+  - no: 3
+    title: "딥러닝 프레임워크"
+  - no: 4
+    title: "딥러닝의 학습 기술(1)"
+  - no: 5
+    title: "딥러닝의 학습 기술(2)"
+  - no: 6
+    title: "합성곱 신경망(1)"
+  - no: 7
+    title: "합성곱 신경망(2)"
+  - no: 8
+    title: "심층 합성곱 신경망(1)"
+  - no: 9
+    title: "심층 합성곱 신경망(2)"
+  - no: 10
+    title: "오토인코더와 적대적 생성 신경망"
+  - no: 11
+    title: "RNN(1)"
+  - no: 12
+    title: "RNN(2)"
+  - no: 13
+    title: "트랜스포머(1)"
+  - no: 14
+    title: "트랜스포머(2)"
+  - no: 15
+    title: "초거대 언어 모델"

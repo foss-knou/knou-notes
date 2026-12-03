@@ -1,0 +1,38 @@
+title: C프로그래밍
+department: 컴퓨터과학과
+grade: 1
+semester: 2
+exam: "출석수업 또는 대체 과제물 · 기말 객관식(교재 전체)"
+description: "자료형부터 포인터·구조체·파일·동적 메모리까지 C 언어 기초"
+order: 122
+lectures:
+  - no: 1
+    title: "C 언어의 개요"
+  - no: 2
+    title: "자료형과 선행처리기"
+  - no: 3
+    title: "입.출력 함수와 연산자(1)"
+  - no: 4
+    title: "입.출력 함수와 연산자(2)"
+  - no: 5
+    title: "선택 제어문과 반복 제어문"
+  - no: 6
+    title: "함수와 기억 클래스(1)"
+  - no: 7
+    title: "함수와 기억 클래스(2)"
+  - no: 8
+    title: "배열과 포인터(1)"
+  - no: 9
+    title: "배열과 포인터(2)"
+  - no: 10
+    title: "배열과 포인터(3)"
+  - no: 11
+    title: "구조체와 공용체(1)"
+  - no: 12
+    title: "구조체와 공용체(2)"
+  - no: 13
+    title: "파일처리 함수"
+  - no: 14
+    title: "메모리 동적 할당"
+  - no: 15
+    title: "C++언어의 개요"

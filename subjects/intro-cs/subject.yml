@@ -1,0 +1,38 @@
+title: 컴퓨터과학개론
+department: 컴퓨터과학과
+grade: 1
+semester: 2
+exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
+description: "자료구조·알고리즘·운영체제·네트워크까지 컴퓨터과학 전반을 훑는 입문"
+order: 121
+lectures:
+  - no: 1
+    title: "컴퓨터와 자료 (1)"
+  - no: 2
+    title: "컴퓨터와 자료 (2)"
+  - no: 3
+    title: "자료구조 (1)"
+  - no: 4
+    title: "자료구조 (2)"
+  - no: 5
+    title: "알고리즘 (1)"
+  - no: 6
+    title: "알고리즘 (2)"
+  - no: 7
+    title: "운영체제 (1)"
+  - no: 8
+    title: "운영체제 (2)"
+  - no: 9
+    title: "컴퓨터 구조 (1)"
+  - no: 10
+    title: "컴퓨터 구조 (2)"
+  - no: 11
+    title: "프로그래밍 언어 (1)"
+  - no: 12
+    title: "프로그래밍 언어 (2)"
+  - no: 13
+    title: "데이터베이스 (1)"
+  - no: 14
+    title: "데이터베이스 (2)"
+  - no: 15
+    title: "컴퓨터 네트워크"

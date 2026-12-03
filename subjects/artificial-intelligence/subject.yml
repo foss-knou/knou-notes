@@ -1,0 +1,38 @@
+title: 인공지능
+department: 컴퓨터과학과
+grade: 3
+semester: 1
+exam: "중간 과제물 · 기말 객관식(교재 4장~11장)"
+description: "탐색·지식 표현·퍼지·패턴인식·신경망까지 인공지능 개론"
+order: 310
+lectures:
+  - no: 1
+    title: "인공지능의 개요"
+  - no: 2
+    title: "문제풀이 (1)"
+  - no: 3
+    title: "문제풀이 (2)"
+  - no: 4
+    title: "게임트리"
+  - no: 5
+    title: "지식과 인공지능"
+  - no: 6
+    title: "논리에 의한 지식 표현"
+  - no: 7
+    title: "퍼지이론"
+  - no: 8
+    title: "컴퓨터 시각과 패턴인식(1)"
+  - no: 9
+    title: "컴퓨터 시각과 패턴인식(2)"
+  - no: 10
+    title: "머신러닝(1)"
+  - no: 11
+    title: "머신러닝(2)"
+  - no: 12
+    title: "신경회로망(1)"
+  - no: 13
+    title: "신경회로망(2)"
+  - no: 14
+    title: "딥러닝(1)"
+  - no: 15
+    title: "딥러닝(2)"

@@ -1,0 +1,38 @@
+title: Java프로그래밍
+department: 컴퓨터과학과
+grade: 2
+semester: 1
+exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
+description: "객체지향 문법부터 컬렉션·스트림·멀티스레드·JDBC까지 자바"
+order: 212
+lectures:
+  - no: 1
+    title: "Java와 객체지향 프로그래밍"
+  - no: 2
+    title: "Java 기본 문법(1)"
+  - no: 3
+    title: "Java 기본 문법(2)"
+  - no: 4
+    title: "클래스와 상속"
+  - no: 5
+    title: "인터페이스와 다형성"
+  - no: 6
+    title: "제네릭과 람다식"
+  - no: 7
+    title: "패키지와 예외처리"
+  - no: 8
+    title: "java.lang 패키지"
+  - no: 9
+    title: "java.io 패키지와 스트림"
+  - no: 10
+    title: "java.nio 패키지의 활용"
+  - no: 11
+    title: "컬렉션"
+  - no: 12
+    title: "컬렉션과 스트림"
+  - no: 13
+    title: "멀티스레드 프로그래밍"
+  - no: 14
+    title: "JDBC 프로그래밍"
+  - no: 15
+    title: "라이브러리와 모듈"

@@ -22,6 +22,23 @@
 
 `main` 브랜치에 병합되면 사이트에 반영됩니다.
 
+## 다루는 과목
+
+컴퓨터과학과 **전공 과목만** 다룹니다(교양·일반선택 제외). 2026학년도 교육과정 기준 30과목이며, 강의 차례는 학과 홈페이지의 과목별 강의 정보를 따릅니다.
+
+| 학년·학기 | 과목 |
+|-----------|------|
+| 1학년 1학기 | [파이썬프로그래밍기초](subjects/python-basics/subject.yml) · [유비쿼터스컴퓨팅개론](subjects/ubiquitous-computing/subject.yml) |
+| 1학년 2학기 | [AI리터러시](subjects/ai-literacy/subject.yml) · [컴퓨터과학개론](subjects/intro-cs/subject.yml) · [C프로그래밍](subjects/c-programming/subject.yml) |
+| 2학년 1학기 | [이산수학](subjects/discrete-math/subject.yml) · [HTML5웹프로그래밍](subjects/html5-web/subject.yml) · [Java프로그래밍](subjects/java-programming/subject.yml) |
+| 2학년 2학기 | [오픈소스기반데이터분석](subjects/open-source-data-analysis/subject.yml) · [프로그래밍언어론](subjects/programming-languages/subject.yml) · [선형대수](subjects/linear-algebra/subject.yml) · [자료구조](subjects/data-structures/subject.yml) |
+| 3학년 1학기 | [인공지능](subjects/artificial-intelligence/subject.yml) · [데이터베이스시스템](subjects/database-systems/subject.yml) · [디지털논리회로](subjects/digital-logic/subject.yml) · [운영체제](subjects/operating-systems/subject.yml) · [알고리즘](subjects/algorithms/subject.yml) |
+| 3학년 2학기 | [컴퓨터구조](subjects/computer-architecture/subject.yml) · [UNIX시스템](subjects/unix-system/subject.yml) · [시뮬레이션](subjects/simulation/subject.yml) · [머신러닝](subjects/machine-learning/subject.yml) · [JSP프로그래밍](subjects/jsp-programming/subject.yml) |
+| 4학년 1학기 | [소프트웨어공학](subjects/software-engineering/subject.yml) · [컴퓨터보안](subjects/computer-security/subject.yml) · [정보통신망](subjects/data-communications/subject.yml) · [컴퓨터그래픽스](subjects/computer-graphics/subject.yml) · [모바일앱프로그래밍](subjects/mobile-app/subject.yml) |
+| 4학년 2학기 | [컴파일러구성](subjects/compiler/subject.yml) · [클라우드컴퓨팅](subjects/cloud-computing/subject.yml) · [딥러닝](subjects/deep-learning/subject.yml) |
+
+교육과정이 바뀌어 과목이 생기거나 없어지면 `subject.yml`을 추가·정리합니다. 폐지된 과목도 노트가 있으면 남겨 둡니다.
+
 ## 구성
 
 ```

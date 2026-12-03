@@ -1,0 +1,38 @@
+title: 머신러닝
+department: 컴퓨터과학과
+grade: 3
+semester: 2
+exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
+description: "분류·회귀·군집화·앙상블·SVM·신경망과 강화학습"
+order: 323
+lectures:
+  - no: 1
+    title: "머신러닝 소개"
+  - no: 2
+    title: "지도학습: 분류"
+  - no: 3
+    title: "지도학습: 회귀"
+  - no: 4
+    title: "비지도학습: 군집화"
+  - no: 5
+    title: "데이터 표현: 특징추출"
+  - no: 6
+    title: "앙상블 학습"
+  - no: 7
+    title: "결정 트리와 랜덤 포레스트"
+  - no: 8
+    title: "SVM과 커널법"
+  - no: 9
+    title: "신경망 (1)"
+  - no: 10
+    title: "신경망 (2)"
+  - no: 11
+    title: "딥러닝 (1)"
+  - no: 12
+    title: "딥러닝 (2)"
+  - no: 13
+    title: "딥러닝 응용 (1)"
+  - no: 14
+    title: "딥러닝 응용 (2)"
+  - no: 15
+    title: "강화학습"

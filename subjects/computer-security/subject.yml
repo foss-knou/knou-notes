@@ -1,0 +1,38 @@
+title: 컴퓨터보안
+department: 컴퓨터과학과
+grade: 4
+semester: 1
+exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 1장~11장, 14장, 15장)"
+description: "암호·인증·사이버 공격·시스템과 네트워크 보안·포렌식"
+order: 411
+lectures:
+  - no: 1
+    title: "컴퓨터 보안의 개요"
+  - no: 2
+    title: "암호의 개념"
+  - no: 3
+    title: "인증"
+  - no: 4
+    title: "사이버 공격"
+  - no: 5
+    title: "서버 보안"
+  - no: 6
+    title: "네트워크 보안"
+  - no: 7
+    title: "보안 시스템 I"
+  - no: 8
+    title: "보안 시스템 II"
+  - no: 9
+    title: "이메일 보안"
+  - no: 10
+    title: "웹 보안 및 모바일 보안"
+  - no: 11
+    title: "디지털 포렌식"
+  - no: 12
+    title: "대칭키 암호"
+  - no: 13
+    title: "공개키 암호"
+  - no: 14
+    title: "해시함수 및 전자서명"
+  - no: 15
+    title: "키 관리"

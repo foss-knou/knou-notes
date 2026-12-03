@@ -1,0 +1,38 @@
+title: 유비쿼터스컴퓨팅개론
+department: 컴퓨터과학과
+grade: 1
+semester: 1
+exam: "중간 과제물 · 기말 객관식(교재 전체)"
+description: "메타버스·센서 네트워크·블록체인·빅데이터 등 유비쿼터스 기술 전반"
+order: 111
+lectures:
+  - no: 1
+    title: "유비쿼터스 혁명"
+  - no: 2
+    title: "유비쿼터스 컴퓨팅 개념과 주요 이슈"
+  - no: 3
+    title: "가상현실 및 메타버스"
+  - no: 4
+    title: "디바이스 기술 – SoC / MEMS"
+  - no: 5
+    title: "디바이스 기술 - 나노 기술 및 차세대 전지"
+  - no: 6
+    title: "유비쿼터스 네트워크"
+  - no: 7
+    title: "블록체인과 핀테크"
+  - no: 8
+    title: "클라우드 컴퓨팅"
+  - no: 9
+    title: "유비쿼터스 센서 네트워크"
+  - no: 10
+    title: "상황 인식 기술"
+  - no: 11
+    title: "인간과 컴퓨터/ 인간과 로봇 상호작용 기술"
+  - no: 12
+    title: "유비쿼터스 시대의 정보보호 필요성과 요구사항"
+  - no: 13
+    title: "스마트 자동차"
+  - no: 14
+    title: "빅데이터"
+  - no: 15
+    title: "인공지능"

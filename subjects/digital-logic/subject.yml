@@ -1,0 +1,38 @@
+title: 디지털논리회로
+department: 컴퓨터과학과
+grade: 3
+semester: 1
+exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
+description: "부울대수와 간소화, 조합·순서 논리회로, 레지스터와 카운터"
+order: 312
+lectures:
+  - no: 1
+    title: "컴퓨터와 디지털 논리회로 및 데이터 표현"
+  - no: 2
+    title: "논리게이트와 부울대수(I)"
+  - no: 3
+    title: "논리게이트와 부울대수(II)"
+  - no: 4
+    title: "부울함수의 간소화 및 구현(I)"
+  - no: 5
+    title: "부울함수의 간소화 및 구현(II)"
+  - no: 6
+    title: "조합논리회로(I)"
+  - no: 7
+    title: "조합논리회로(II)"
+  - no: 8
+    title: "조합논리회로(III)"
+  - no: 9
+    title: "순서논리회로(I)"
+  - no: 10
+    title: "순서논리회로(II)"
+  - no: 11
+    title: "순서논리회로(III)"
+  - no: 12
+    title: "레지스터와 카운터(I)"
+  - no: 13
+    title: "레지스터와 카운터(II)"
+  - no: 14
+    title: "기억장치와 PLD(I)"
+  - no: 15
+    title: "기억장치와 PLD(II)"

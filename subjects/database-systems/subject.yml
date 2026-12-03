@@ -1,0 +1,38 @@
+title: 데이터베이스시스템
+department: 컴퓨터과학과
+grade: 3
+semester: 1
+exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 1~5장, 7~10장)"
+description: "모델링·관계형 모델·SQL·정규화·인덱스·트랜잭션과 회복"
+order: 311
+lectures:
+  - no: 1
+    title: "데이터베이스의 이해"
+  - no: 2
+    title: "데이터베이스 모델링"
+  - no: 3
+    title: "관계형 모델"
+  - no: 4
+    title: "SQL (1)"
+  - no: 5
+    title: "SQL (2)"
+  - no: 6
+    title: "SQL (3)"
+  - no: 7
+    title: "SQL (4)"
+  - no: 8
+    title: "정규화"
+  - no: 9
+    title: "저장 객체"
+  - no: 10
+    title: "데이터 저장과 파일"
+  - no: 11
+    title: "인덱싱"
+  - no: 12
+    title: "해싱과 특수 인덱스"
+  - no: 13
+    title: "트랜잭션"
+  - no: 14
+    title: "동시성 제어"
+  - no: 15
+    title: "회복 시스템"

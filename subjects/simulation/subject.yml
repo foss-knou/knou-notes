@@ -1,0 +1,38 @@
+title: 시뮬레이션
+department: 컴퓨터과학과
+grade: 3
+semester: 2
+exam: "중간 과제물 · 기말 객관식(교재 2장~8장)"
+description: "확률적 시뮬레이션, 대기행렬, 이산사건 시뮬레이션과 난수 발생"
+order: 322
+lectures:
+  - no: 1
+    title: "결정적 시뮬레이션"
+  - no: 2
+    title: "확률적 시뮬레이션"
+  - no: 3
+    title: "확률변수의 발생"
+  - no: 4
+    title: "시뮬레이션 응용문제"
+  - no: 5
+    title: "모델링과 시뮬레이션"
+  - no: 6
+    title: "대기행렬 문제1"
+  - no: 7
+    title: "대기행렬 문제2"
+  - no: 8
+    title: "모델링 월드뷰"
+  - no: 9
+    title: "이산사건 시뮬레이션"
+  - no: 10
+    title: "시뮬레이션 언어"
+  - no: 11
+    title: "난수의 발생"
+  - no: 12
+    title: "난수의 검정"
+  - no: 13
+    title: "확률변수의 발생"
+  - no: 14
+    title: "입력확률분포 선택"
+  - no: 15
+    title: "네트워크 시뮬레이션 실습"

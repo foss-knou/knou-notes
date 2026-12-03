@@ -1,0 +1,38 @@
+title: 모바일앱프로그래밍
+department: 컴퓨터과학과
+grade: 4
+semester: 1
+exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(강의 전체)"
+description: "안드로이드 위젯·레이아웃·이벤트·액티비티로 앱 만들기"
+order: 414
+lectures:
+  - no: 1
+    title: "안드로이드 프로젝트와 앱의 동작 원리"
+  - no: 2
+    title: "View"
+  - no: 3
+    title: "문자 및 이미지 출력을 위한 위젯"
+  - no: 4
+    title: "사용자 인터페이스를 위한 위젯"
+  - no: 5
+    title: "레이아웃 1"
+  - no: 6
+    title: "레이아웃 2"
+  - no: 7
+    title: "레이아웃 3"
+  - no: 8
+    title: "도형 및 소리 출력"
+  - no: 9
+    title: "이벤트 처리 1"
+  - no: 10
+    title: "이벤트 처리 2"
+  - no: 11
+    title: "액티비티와 인텐트"
+  - no: 12
+    title: "프래그먼트"
+  - no: 13
+    title: "어댑터 뷰"
+  - no: 14
+    title: "대화상자"
+  - no: 15
+    title: "정리"

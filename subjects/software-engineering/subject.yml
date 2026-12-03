@@ -1,0 +1,38 @@
+title: 소프트웨어공학
+department: 컴퓨터과학과
+grade: 4
+semester: 1
+exam: "중간 과제물 · 기말 객관식(교재 전체)"
+description: "프로세스·품질·테스트·요구 분석·설계와 UML 다이어그램"
+order: 410
+lectures:
+  - no: 1
+    title: "소프트웨어 공학 개요"
+  - no: 2
+    title: "소프트웨어 프로세스"
+  - no: 3
+    title: "프로젝트 관리"
+  - no: 4
+    title: "소프트웨어 품질"
+  - no: 5
+    title: "소프트웨어 테스트"
+  - no: 6
+    title: "사용자 요구 분석"
+  - no: 7
+    title: "소프트웨어 설계"
+  - no: 8
+    title: "코딩과 소프트웨어 유지보수"
+  - no: 9
+    title: "객체지향 분석과 설계"
+  - no: 10
+    title: "유스케이스 다이어그램 및 명세"
+  - no: 11
+    title: "액티비티 다이어그램"
+  - no: 12
+    title: "상호작용 다이어그램"
+  - no: 13
+    title: "클래스 다이어그램과 객체 다이어그램"
+  - no: 14
+    title: "상태 머신 다이어그램"
+  - no: 15
+    title: "컴포넌트, 배포, 패키지 다이어그램"

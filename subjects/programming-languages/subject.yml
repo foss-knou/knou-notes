@@ -1,0 +1,38 @@
+title: 프로그래밍언어론
+department: 컴퓨터과학과
+grade: 2
+semester: 2
+exam: "중간 과제물 · 기말 객관식(교재 4장~15장)"
+description: "구문·의미, 바인딩, 타입, 서브프로그램 등 언어 설계 원리"
+order: 221
+lectures:
+  - no: 1
+    title: "프로그래밍 언어 소개"
+  - no: 2
+    title: "프로그래밍 언어의 발전 및 동작 원리"
+  - no: 3
+    title: "프로그래밍 언어 패러다임"
+  - no: 4
+    title: "구문론과 의미론"
+  - no: 5
+    title: "구문 분석"
+  - no: 6
+    title: "프로그래밍 언어의 구현"
+  - no: 7
+    title: "변수와 바인딩"
+  - no: 8
+    title: "변수의 영역"
+  - no: 9
+    title: "타입"
+  - no: 10
+    title: "복합타입"
+  - no: 11
+    title: "수식"
+  - no: 12
+    title: "문장"
+  - no: 13
+    title: "서브프로그램 개요"
+  - no: 14
+    title: "서브프로그램 구현"
+  - no: 15
+    title: "객체지향과 다형성"

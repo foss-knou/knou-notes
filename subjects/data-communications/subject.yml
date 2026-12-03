@@ -1,0 +1,38 @@
+title: 정보통신망
+department: 컴퓨터과학과
+grade: 4
+semester: 1
+exam: "중간 과제물 · 기말 객관식(교재 전체)"
+description: "데이터 통신 기초, 전송 기술, TCP/IP 계층과 근거리 통신망"
+order: 412
+lectures:
+  - no: 1
+    title: "컴퓨터 통신망의 소개"
+  - no: 2
+    title: "데이터 통신의 기초"
+  - no: 3
+    title: "데이터 통신의 요소"
+  - no: 4
+    title: "데이터 통신의 전송 기술(1)"
+  - no: 5
+    title: "데이터 통신의 전송 기술(2)"
+  - no: 6
+    title: "데이터 통신의 전송 기술(3)"
+  - no: 7
+    title: "컴퓨터통신망 구조"
+  - no: 8
+    title: "TCP/IP: 네트워크 계층"
+  - no: 9
+    title: "TCP/IP: 전송 계층"
+  - no: 10
+    title: "TCP/IP: 응용 계층"
+  - no: 11
+    title: "근거리 통신망 기초"
+  - no: 12
+    title: "근거리 통신망 모델"
+  - no: 13
+    title: "네트워크 보안 기초"
+  - no: 14
+    title: "네트워크 보안 기술"
+  - no: 15
+    title: "최신 정보통신 기술"

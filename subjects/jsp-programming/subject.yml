@@ -1,0 +1,38 @@
+title: JSP프로그래밍
+department: 컴퓨터과학과
+grade: 3
+semester: 2
+exam: "출석수업 또는 대체시험(객관식) · 기말 객관식(교재 전체)"
+description: "JSP 동작 원리, 세션·쿠키·자바빈·JDBC로 웹 애플리케이션 만들기"
+order: 324
+lectures:
+  - no: 1
+    title: "웹과 자바"
+  - no: 2
+    title: "개발 환경 설정하기"
+  - no: 3
+    title: "JSP 개요"
+  - no: 4
+    title: "JSP 동작 원리"
+  - no: 5
+    title: "요청과 응답"
+  - no: 6
+    title: "내장 객체와 Scope"
+  - no: 7
+    title: "모듈화된 JSP 페이지 만들기"
+  - no: 8
+    title: "쿠키 사용하기"
+  - no: 9
+    title: "세션 사용하기"
+  - no: 10
+    title: "자바 빈 사용하기"
+  - no: 11
+    title: "JDBC를 이용한 데이터베이스 프로그래밍"
+  - no: 12
+    title: "DAO와 DTO"
+  - no: 13
+    title: "표현 언어"
+  - no: 14
+    title: "표준 태그 라이브러리"
+  - no: 15
+    title: "회원 관리 시스템 만들기"

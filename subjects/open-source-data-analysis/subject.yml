@@ -1,0 +1,38 @@
+title: 오픈소스기반데이터분석
+department: 컴퓨터과학과
+grade: 2
+semester: 2
+exam: "중간 과제물 · 기말 객관식(교재 전체)"
+description: "파이썬 오픈소스 도구로 수집·전처리·시각화·분석하기"
+order: 220
+lectures:
+  - no: 1
+    title: "데이터 분석과 오픈소스"
+  - no: 2
+    title: "데이터 분석을 위한 파이썬 프로그래밍 1"
+  - no: 3
+    title: "데이터 분석을 위한 파이썬 프로그래밍 2"
+  - no: 4
+    title: "데이터의 수집"
+  - no: 5
+    title: "데이터의 저장"
+  - no: 6
+    title: "데이터 전처리 1"
+  - no: 7
+    title: "데이터 전처리 2"
+  - no: 8
+    title: "데이터 분석 1"
+  - no: 9
+    title: "데이터 분석 2"
+  - no: 10
+    title: "데이터 시각화 1"
+  - no: 11
+    title: "데이터 시각화 2"
+  - no: 12
+    title: "정형 데이터 분석"
+  - no: 13
+    title: "반정형 데이터 분석"
+  - no: 14
+    title: "비정형 데이터 분석"
+  - no: 15
+    title: "시계열 데이터 분석"
