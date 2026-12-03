@@ -1,0 +1,101 @@
+questions:
+  - id: q001
+    question: |
+      현재 작업 디렉터리가 `/home/user/src`일 때, `/home/user/data/a.txt`를 가리키는 상대 경로는?
+    choices:
+      - "`./data/a.txt`"
+      - "`../data/a.txt`"
+      - "`../../data/a.txt`"
+      - "`/data/a.txt`"
+    answer: 2
+    explanation: |
+      `..`은 상위 디렉터리이므로 `../`로 `/home/user`로 올라간 뒤 `data/a.txt`로 내려가면 된다.
+      `./data`는 `/home/user/src/data`를, `../../data`는 `/home/data`를 가리킨다.
+      `/`로 시작하는 경로는 루트 기준의 절대 경로다.
+    concept: 절대 경로와 상대 경로
+    difficulty: 2
+
+  - id: q002
+    question: |
+      텍스트 파일과 바이너리 파일을 비교한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "텍스트 파일은 문자를 인코딩 방식에 따라 비트열로 바꾸어 저장한다."
+      - "텍스트 파일은 인코딩만 알면 사람이 내용을 확인할 수 있다."
+      - "바이너리 파일은 전용 프로그램 없이도 메모장으로 내용을 그대로 읽을 수 있다."
+      - "같은 숫자를 저장할 때 바이너리 파일이 텍스트 파일보다 적은 비트를 쓸 수 있다."
+    answer: 3
+    explanation: |
+      바이너리 파일은 프로그램 고유의 방식으로 비트열을 저장하므로 전용 프로그램이 없으면 읽을 수 없다.
+      대신 값 자체를 2진수로 저장해 텍스트보다 작게 저장할 수 있다.
+    concept: 텍스트 파일과 바이너리 파일
+    difficulty: 1
+
+  - id: q003
+    question: |
+      `log.txt`에 이미 중요한 내용이 있다. 기존 내용을 그대로 두고 끝에 한 줄을 추가하려면
+      파일을 어떤 모드로 열어야 하는가?
+    choices:
+      - "`'a'`"
+      - "`'r'`"
+      - "`'w'`"
+      - "`'x'`"
+    answer: 1
+    explanation: |
+      `a`(append) 모드는 파일을 열자마자 파일 포인터를 맨 끝으로 옮겨 그 뒤에 쓴다. 파일이 없으면 새로 만든다.
+      `w` 모드는 기존 내용을 모두 지우고 처음부터 쓰므로 내용이 사라진다. `r`은 읽기 전용이다.
+    concept: 파일 열기 모드
+    difficulty: 1
+
+  - id: q004
+    question: |
+      `data.txt`의 내용이 `abc\ndef\nghi\n`일 때 다음 코드의 출력은?
+
+      ```python
+      fp = open("data.txt", "r", encoding="utf-8")
+      fp.readline()
+      print(fp.readlines())
+      fp.close()
+      ```
+    choices:
+      - "`['abc\\n', 'def\\n', 'ghi\\n']`"
+      - "`def`"
+      - "`['def\\n', 'ghi\\n']`"
+      - "`['def', 'ghi']`"
+    answer: 3
+    explanation: |
+      첫 `readline()`이 `abc\n`까지 읽어 파일 포인터가 둘째 줄 앞으로 옮겨진다.
+      이어서 `readlines()`는 남은 줄을 줄바꿈 문자까지 포함한 문자열 리스트로 돌려준다.
+      줄바꿈 문자를 없애려면 `strip()`을 따로 써야 한다.
+    concept: readline과 readlines
+    difficulty: 2
+
+  - id: q005
+    question: |
+      파일 작업 후 `close()`를 호출해야 하는 이유로 **옳지 않은** 것은?
+    choices:
+      - "버퍼에 남아 있던 내용을 보조 기억 장치에 기록하기 위해"
+      - "운영체제에 파일 포인터 같은 자원을 반납하기 위해"
+      - "다른 프로그램이 그 파일에 접근하지 못하고 기다리는 상황을 막기 위해"
+      - "파일 내용을 자동으로 UTF-8 인코딩으로 바꾸어 저장하기 위해"
+    answer: 4
+    explanation: |
+      `close()`는 버퍼 내용을 디스크에 기록해 데이터 무결성을 지키고, 운영체제 자원을 반납해 누수를 막는다.
+      인코딩은 `open()`에서 정하는 것이며 `close()`가 바꾸지 않는다.
+    concept: 파일 닫기와 버퍼
+    difficulty: 2
+
+  - id: q006
+    question: |
+      수 GB 크기의 CSV 파일에서 각 줄의 세 번째 값(숫자)을 합산하려 한다. 다음 중 가장 알맞은 방법은?
+    choices:
+      - "`read()`로 전체를 한 번에 읽은 뒤 `split()`으로 나누어 더한다."
+      - "`for line in fp:`로 한 줄씩 읽고 `strip()`, `split(',')` 후 `int()`로 바꿔 더한다."
+      - "`readlines()`로 모든 줄을 리스트로 받아 두고 반복하며 문자열 그대로 더한다."
+      - "`w` 모드로 열어 각 줄을 읽으면서 더한다."
+    answer: 2
+    explanation: |
+      큰 파일을 통째로 메모리에 올리면 메모리가 넘칠 수 있으므로 파일 객체를 반복해 한 줄씩 처리한다.
+      읽은 값은 문자열이므로 정제(`strip`), 분리(`split`) 뒤 숫자로 변환해야 합산할 수 있다.
+      `w` 모드로 열면 기존 내용이 지워진다.
+    concept: 대용량 파일 파싱
+    difficulty: 3

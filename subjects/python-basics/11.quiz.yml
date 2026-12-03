@@ -1,0 +1,93 @@
+questions:
+  - id: q001
+    question: |
+      모듈, 패키지, 라이브러리의 관계에 대한 설명으로 옳은 것은?
+    choices:
+      - "패키지는 하나의 `.py` 파일이고, 모듈은 여러 패키지를 모은 폴더다."
+      - "모듈은 함수·상수·클래스를 모은 파일이며, 여러 모듈을 모은 폴더가 패키지다."
+      - "라이브러리는 모듈보다 작은 단위로, 함수 하나를 뜻한다."
+      - "모듈에는 함수만 들어갈 수 있고 클래스나 상수는 들어갈 수 없다."
+    answer: 2
+    explanation: |
+      모듈은 라이브러리의 가장 작은 단위로, 하나의 파일 안에 함수·상수(변수)·클래스를 모은 것이다.
+      여러 모듈과 하위 패키지를 모은 폴더가 패키지이고, 패키지와 모듈을 모은 가장 큰 집합이 라이브러리다.
+    concept: 모듈 패키지 라이브러리
+    difficulty: 1
+
+  - id: q002
+    question: |
+      다음 중 실행했을 때 **오류가 나는** 코드는?
+    choices:
+      - "`import math` 다음 줄에 `print(math.pi)`"
+      - "`from math import pi` 다음 줄에 `print(pi)`"
+      - "`import math` 다음 줄에 `print(pi)`"
+      - "`import math as m` 다음 줄에 `print(m.pi)`"
+    answer: 3
+    explanation: |
+      `import math`는 모듈 이름 `math`만 네임스페이스에 등록하므로 `math.pi`처럼 모듈 이름을 붙여야 한다.
+      `pi`만 쓰면 이름을 찾지 못해 `NameError`가 난다.
+      `from math import pi`는 `pi`를 직접 등록하고, `as m`은 별칭 `m`으로 접근하므로 둘 다 정상이다.
+    concept: import 형식
+    difficulty: 1
+
+  - id: q003
+    question: |
+      파이썬 인터프리터가 식별자의 의미를 찾을 때 네임스페이스를 살펴보는 순서로 옳은 것은?
+    choices:
+      - "내장 → 전역 → 지역"
+      - "전역 → 지역 → 내장"
+      - "지역 → 내장 → 전역"
+      - "지역 → 전역 → 내장"
+    answer: 4
+    explanation: |
+      먼저 함수·클래스 내부의 지역 네임스페이스를 보고, 없으면 모듈 전체의 전역 네임스페이스,
+      그래도 없으면 내장 네임스페이스를 본다. 세 곳 모두에 없으면 `NameError`가 난다.
+    concept: 네임스페이스 탐색 순서
+    difficulty: 2
+
+  - id: q004
+    question: |
+      두 변의 길이가 6, 8이고 끼인각이 30도인 삼각형의 넓이를 구하려 한다.
+      `import math` 이후 넓이를 바르게 계산하는 식은?
+    choices:
+      - "`0.5 * 6 * 8 * math.sin(math.radians(30))`"
+      - "`0.5 * 6 * 8 * math.sin(30)`"
+      - "`0.5 * 6 * 8 * math.radians(math.sin(30))`"
+      - "`0.5 * 6 * 8 * math.degrees(30)`"
+    answer: 1
+    explanation: |
+      `math.sin()`은 라디안 단위 각을 받으므로 30도를 `math.radians(30)`으로 바꾼 뒤 넣어야 한다.
+      `math.sin(30)`은 30라디안의 사인값이 되어 틀린 결과가 나온다.
+      나머지 두 식은 변환 순서나 함수 선택이 잘못되었다.
+    concept: math 모듈 삼각함수
+    difficulty: 2
+
+  - id: q005
+    question: |
+      1~45 중 **서로 다른** 번호 6개를 무작위로 뽑으려 할 때 가장 알맞은 코드는?
+    choices:
+      - "`random.choice(range(1, 46))`"
+      - "`random.choices(range(1, 46), k=6)`"
+      - "`random.randint(1, 45)`"
+      - "`random.sample(range(1, 46), 6)`"
+    answer: 4
+    explanation: |
+      `sample`은 중복 없이 지정한 개수를 뽑는다. `choices`는 같은 값이 여러 번 나올 수 있고,
+      `choice`와 `randint`는 하나만 고른다. `range(1, 46)`은 1부터 45까지다.
+    concept: random 모듈
+    difficulty: 2
+
+  - id: q006
+    question: |
+      난수와 `time` 모듈에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "컴퓨터의 난수는 시드 값에서 정해진 계산으로 만들어지므로, 시드가 같으면 같은 순서의 수가 나온다."
+      - "`time.time()`은 에포크 기준 시각부터 지금까지 흐른 초를 돌려준다."
+      - "`time.sleep(5)`는 5초 뒤의 시각을 문자열로 돌려준다."
+      - "작업 전후에 `time.time()`을 호출해 그 차이로 실행 시간을 잴 수 있다."
+    answer: 3
+    explanation: |
+      `time.sleep(5)`는 프로그램을 5초 동안 멈추게 할 뿐 값을 만들어 돌려주지 않는다.
+      날짜·시간을 원하는 형식의 문자열로 만들 때는 `time.strftime()`을 쓴다.
+    concept: time 모듈과 난수 시드
+    difficulty: 3

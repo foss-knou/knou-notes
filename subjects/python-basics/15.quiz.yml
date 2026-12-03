@@ -1,0 +1,86 @@
+questions:
+  - id: q001
+    question: |
+      `t = [[1, 2, 3], [4, 5, 6]]` 일 때 `t[1][2]` 의 값은?
+    choices:
+      - "2"
+      - "4"
+      - "5"
+      - "6"
+    answer: 4
+    explanation: |
+      `t[1]`은 1행 리스트 `[4, 5, 6]`이고, 거기서 인덱스 2는 6이다.
+      인덱스는 0부터 세며 `t[행][열]` 순서다. 2는 `t[0][1]`, 5는 `t[1][1]`이다.
+    concept: 2차원 리스트 접근
+    difficulty: 1
+
+  - id: q002
+    question: |
+      다음 코드를 실행한 뒤의 `b` 로 옳은 것은?
+      ```python
+      b = []
+      for i in range(2):
+          row = []
+          for j in range(3):
+              row.append(i)
+          b.append(row)
+      ```
+    choices:
+      - "[[0, 1, 2], [0, 1, 2]]"
+      - "[[0, 0, 0], [1, 1, 1]]"
+      - "[[0, 0], [1, 1], [2, 2]]"
+      - "[0, 0, 0, 1, 1, 1]"
+    answer: 2
+    explanation: |
+      바깥 반복이 행을 2개 만들고, 안쪽 반복이 각 행에 값 3개를 넣는다.
+      넣는 값은 행 번호 i이므로 0행은 [0, 0, 0], 1행은 [1, 1, 1]이다.
+      `row`를 붙이는 대상이 `b`이므로 1차원으로 펼쳐지지도 않는다.
+    concept: 중첩 반복으로 2차원 리스트 생성
+    difficulty: 2
+
+  - id: q003
+    question: |
+      3×3 판 `b` 에서 오른쪽 위에서 왼쪽 아래로 가는 대각선(↙)의 칸을 `i = 0, 1, 2` 로 차례로 가리키는 식은? (n = 3)
+    choices:
+      - "b[i][i]"
+      - "b[n - i][i]"
+      - "b[i][n - 1 - i]"
+      - "b[i][n - i]"
+    answer: 3
+    explanation: |
+      ↙ 대각선은 (0,2), (1,1), (2,0)이므로 열 = n - 1 - i 이다.
+      `b[i][i]`는 반대쪽(↘) 대각선이고, `n - i`를 쓰면 i가 0일 때 인덱스 3이 되어 범위를 벗어난다.
+    concept: 대각선 승리 판정
+    difficulty: 3
+
+  - id: q004
+    question: |
+      사용자가 `2 3` 을 한 줄로 입력했을 때, `row` 에 2, `col` 에 3을 정수로 저장하는 코드는?
+    choices:
+      - "row, col = int(input().split())"
+      - "row, col = map(int, input().split())"
+      - "row, col = int(input())"
+      - "row, col = input().split(int)"
+    answer: 2
+    explanation: |
+      `split()`이 문자열을 ['2', '3']으로 나누고, `map(int, ...)`이 각 원소에 int를 적용한다.
+      `int()`는 리스트를 받을 수 없어 오류가 나고, `int(input())`은 '2 3' 전체를 한 정수로 바꾸려다 오류가 난다.
+      `split(int)`은 구분자로 함수를 넘기는 잘못된 사용이다.
+    concept: map과 split으로 입력 받기
+    difficulty: 2
+
+  - id: q005
+    question: |
+      틱택토 구현에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "`random.randint(0, 1)`은 0 또는 1을 돌려주므로 첫 플레이어를 무작위로 고를 때 쓸 수 있다."
+      - "사용자가 1~3으로 입력한 행·열은 리스트 인덱스로 쓰기 전에 1을 빼야 한다."
+      - "컴퓨터가 고른 칸이 이미 차 있으면 빈칸이 나올 때까지 다시 뽑아야 한다."
+      - "`__init__` 안에서 `board = []`라고만 써도 다른 메서드에서 `board`를 그대로 쓸 수 있다."
+    answer: 4
+    explanation: |
+      `self.` 없이 만든 `board`는 그 메서드 안에서만 쓰는 지역 변수다.
+      다른 메서드와 공유하려면 `self.board = []`처럼 멤버로 만들어야 한다.
+      `randint`는 끝값을 포함하므로 0과 1이 모두 나올 수 있고, 나머지 설명도 맞다.
+    concept: 틱택토 구현
+    difficulty: 2
