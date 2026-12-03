@@ -74,7 +74,7 @@ def opt_str(loader, node):
 STR_LIMITS = {"department": 60, "exam": 100, "description": 300,
               "evaluation_basis": 100, "info_url": 300}
 # concept 에 시험·기출과 잇는 말을 막는다 (학교가 기출 활용 문제풀이를 허용하지 않음, 2026-12)
-EXAM_WORDS = re.compile(r"기출|출제|시험|기말|중간고사|단골|자주\s*나|문제은행|학년도|(?<!\d)(19|20)\d\d\s*년")
+EXAM_WORDS = re.compile(r"기출|빈출|족보|출제|시험|기말|중간고사|단골|(자주|많이|매년|잘)\s*나[오온와]|문제\s*은행|학년도|(?<!\d)(19|20)?\d\d\s*년")
 EVAL_LIMIT = 200
 
 
