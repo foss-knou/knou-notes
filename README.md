@@ -37,7 +37,17 @@
 | 4학년 1학기 | [소프트웨어공학](subjects/software-engineering/subject.yml) · [컴퓨터보안](subjects/computer-security/subject.yml) · [정보통신망](subjects/data-communications/subject.yml) · [컴퓨터그래픽스](subjects/computer-graphics/subject.yml) · [모바일앱프로그래밍](subjects/mobile-app/subject.yml) |
 | 4학년 2학기 | [컴파일러구성](subjects/compiler/subject.yml) · [클라우드컴퓨팅](subjects/cloud-computing/subject.yml) · [딥러닝](subjects/deep-learning/subject.yml) |
 
-교육과정이 바뀌어 과목이 생기거나 없어지면 `subject.yml`을 추가·정리합니다. 폐지된 과목도 노트가 있으면 남겨 둡니다.
+교육과정이 바뀌어 새 과목이 생기면 `subjects/`에 추가합니다.
+
+### 없어진 과목은 지우지 않고 아카이브로
+
+교육과정에서 빠진 과목은 **지우지 말고 `archive/` 폴더로 옮깁니다.** 형식은 그대로이고, 사이트에서는 목록 맨 아래 **아카이브** 묶음에 보입니다. 노트·연습문제·회원들의 오답노트도 그대로 남습니다.
+
+```bash
+git mv subjects/<과목> archive/<과목>
+```
+
+다시 개설되면 `subjects/`로 되돌리면 됩니다. 실수로 과목 폴더를 지워도 사이트는 지우지 않고 마지막 내용을 아카이브로 보관합니다(이때는 GitHub에 파일이 없으니 더 고칠 수 없습니다).
 
 ## 구성
 

@@ -10,7 +10,11 @@ subjects/<slug>/00.md            시작 · 출제 분석 페이지 (선택)
 subjects/<slug>/NN.md            NN강 노트 (선택, NN = 01..99 두 자리)
 subjects/<slug>/NN.quiz.yml      NN강 연습 문제 (선택)
 subjects/<slug>/images/...       그림 (png, jpg, webp, svg)
+archive/<slug>/...               교육과정에서 빠진 과목 (subjects/ 와 같은 형식)
 ```
+
+- 교육과정에서 빠진 과목은 지우지 않고 `archive/` 로 옮깁니다(`git mv subjects/<slug> archive/<slug>`). 사이트에서는 "아카이브" 묶음에 보입니다.
+- 같은 `slug` 가 `subjects/` 와 `archive/` 에 동시에 있으면 오류입니다. 문제 키(`<slug>/<NN>/<id>`)는 폴더와 상관없이 같으므로 옮겨도 회원 기록이 이어집니다.
 
 - `slug`는 영문 소문자·숫자·하이픈 2~40자: `[a-z0-9-]{2,40}` (예: `unix-system`)
 - `NN`은 반드시 두 자리입니다. `5.md`가 아니라 `05.md`.

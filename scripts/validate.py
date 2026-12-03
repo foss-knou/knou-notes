@@ -488,21 +488,31 @@ def main():
     root = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else
                            os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
     subjects_dir = os.path.join(root, "subjects")
-    stats = {"subjects": 0, "notes": 0, "quizzes": 0, "questions": 0}
+    stats = {"subjects": 0, "archived": 0, "notes": 0, "quizzes": 0, "questions": 0}
+    seen = {}
 
     if not os.path.isdir(subjects_dir):
         err("subjects", 0, "subjects/ 디렉터리가 없습니다")
-    else:
-        for slug in sorted(os.listdir(subjects_dir)):
-            sdir = os.path.join(subjects_dir, slug)
-            rel = "subjects/" + slug
+    # subjects/ = 지금 과목, archive/ = 교육과정에서 빠진 과목 (형식은 같음)
+    for top in ("subjects", "archive"):
+        top_dir = os.path.join(root, top)
+        if not os.path.isdir(top_dir):
+            continue
+        for slug in sorted(os.listdir(top_dir)):
+            sdir = os.path.join(top_dir, slug)
+            rel = top + "/" + slug
             if slug.startswith("."):
                 continue
             if not os.path.isdir(sdir):
-                err(rel, 0, "subjects/ 아래에는 과목 디렉터리만 둘 수 있습니다")
+                if slug != "README.md":
+                    err(rel, 0, "%s/ 아래에는 과목 디렉터리만 둘 수 있습니다" % top)
                 continue
             if not SLUG_RE.match(slug):
                 err(rel, 0, "과목 이름 '%s' 은 영문 소문자·숫자·하이픈 2~40자여야 합니다" % slug)
+            if slug in seen:
+                err(rel, 0, "같은 과목 '%s' 이 %s/ 에도 있습니다. 한쪽만 두세요" % (slug, seen[slug]))
+                continue
+            seen[slug] = top
             subj = os.path.join(sdir, "subject.yml")
             if not os.path.isfile(subj):
                 err(rel + "/subject.yml", 0, "subject.yml 이 없습니다")
@@ -510,7 +520,7 @@ def main():
             else:
                 # 경로 표시는 상대 경로로, 읽기는 절대 경로로
                 lectures = _with_rel(check_subject, subj, rel + "/subject.yml")
-            stats["subjects"] += 1
+            stats["archived" if top == "archive" else "subjects"] += 1
 
             for name in sorted(os.listdir(sdir)):
                 fpath = os.path.join(sdir, name)
@@ -545,7 +555,7 @@ def main():
             print("%s:%d: %s" % (path, line, msg))
         print("\n문제 %d건을 찾았습니다." % len(errors))
         return 1
-    print("검사 통과: 과목 %(subjects)d개, 노트 %(notes)d개, 퀴즈 파일 %(quizzes)d개, 문제 %(questions)d개" % stats)
+    print("검사 통과: 과목 %(subjects)d개 (아카이브 %(archived)d개), 노트 %(notes)d개, 퀴즈 파일 %(quizzes)d개, 문제 %(questions)d개" % stats)
     return 0
 
 
