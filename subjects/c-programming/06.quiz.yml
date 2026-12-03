@@ -1,0 +1,105 @@
+questions:
+  - id: q001
+    question: |
+      함수를 사용할 때의 장점으로 보기 **어려운** 것은?
+    choices:
+      - "큰 프로그램을 의미 있는 작은 단위로 나눌 수 있다."
+      - "반복되는 코드를 호출로 바꿔 중복을 줄일 수 있다."
+      - "잘 만든 함수는 다른 프로그램에서도 재사용할 수 있다."
+      - "호출과 복귀 과정이 없어져 실행 속도가 항상 빨라진다."
+    answer: 4
+    explanation: |
+      함수를 호출하면 흐름의 이동, 인수 전달, 결과 반환 같은 부대 비용이 오히려 조금 생긴다.
+      이 비용은 작고 컴파일러 최적화로 줄어들지만, "항상 빨라진다"는 것은 장점이 아니라 잘못된 설명이다.
+      나머지 셋은 함수의 대표적인 장점이다.
+    concept: 함수의 장단점
+    difficulty: 1
+
+  - id: q002
+    question: |
+      표준 함수와 그 원형이 선언된 헤더 파일의 짝으로 **옳지 않은** 것은?
+    choices:
+      - "`strlen` — `string.h`"
+      - "`isdigit` — `ctype.h`"
+      - "`sqrt` — `stdlib.h`"
+      - "`qsort` — `stdlib.h`"
+    answer: 3
+    explanation: |
+      `sqrt`(제곱근)는 수학 함수이므로 `math.h`에 선언되어 있다.
+      `strlen`은 문자열 처리(`string.h`), `isdigit`는 문자 판별(`ctype.h`),
+      `qsort`는 정렬 유틸리티(`stdlib.h`) 함수다.
+    concept: 표준 함수와 헤더 파일
+    difficulty: 1
+
+  - id: q003
+    question: |
+      `double v = -2.5;`일 때 `ceil(v)`와 `floor(v)`의 값을 차례로 바르게 짝지은 것은?
+    choices:
+      - "-2.0, -3.0"
+      - "-3.0, -2.0"
+      - "-2.0, -2.0"
+      - "-3.0, -3.0"
+    answer: 1
+    explanation: |
+      `ceil`은 v 이상인 정수 중 가장 작은 값이므로 -2.0, `floor`는 v 이하인 정수 중 가장 큰 값이므로 -3.0이다.
+      음수에서는 "올림"이 0 쪽으로, "내림"이 0에서 멀어지는 쪽으로 간다는 점에 주의한다.
+      두 함수 모두 double을 반환한다.
+    concept: ceil과 floor 함수
+    difficulty: 2
+
+  - id: q004
+    question: |
+      `r = area(w, h);`로 호출되는 함수가 `double area(double x, double y)`로 정의되어 있다.
+      이에 대한 설명으로 옳은 것은?
+    choices:
+      - "`x`, `y`는 실매개변수, `w`, `h`는 형식 매개변수다."
+      - "`w`, `h`가 int형이면 호출할 때 double로 묵시적 형변환된다."
+      - "`area(w)`처럼 인수 하나만 넘겨도 나머지는 0으로 채워진다."
+      - "`x`, `y`는 함수 밖에서도 값을 읽을 수 있다."
+    answer: 2
+    explanation: |
+      호출문의 `w`, `h`가 실매개변수, 함수 헤더의 `x`, `y`가 형식 매개변수다.
+      자료형이 다르면 형식 매개변수의 자료형으로 묵시적 형변환이 일어나므로 int는 double로 바뀐다.
+      개수가 맞지 않으면 오류이고, 형식 매개변수는 함수 안의 지역 변수처럼 쓰여 밖에서는 접근할 수 없다.
+    concept: 실매개변수와 형식 매개변수
+    difficulty: 2
+
+  - id: q005
+    question: |
+      `return`문과 반환 자료형에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "`void` 함수에서는 `return;`처럼 값 없이 쓰거나 return을 생략할 수 있다."
+      - "return은 함수 몸체의 중간에서도 쓸 수 있으며, 만나는 즉시 함수가 끝난다."
+      - "`main` 함수에서 return을 생략하면 0을 반환한 것으로 처리된다."
+      - "C99 이후에도 반환 자료형을 생략하면 int 함수로 처리되므로 생략해도 된다."
+    answer: 4
+    explanation: |
+      반환 자료형을 생략하면 int로 보는 규칙은 옛 C의 것이며, C99부터는 생략할 수 없다.
+      새로 작성하는 함수에는 int라도 반환 자료형을 반드시 적는다.
+      나머지 설명은 모두 맞다.
+    concept: return문과 반환 자료형
+    difficulty: 2
+
+  - id: q006
+    question: |
+      아래처럼 `main`보다 뒤에 정의된 함수를 `main` 안에서 호출하려 한다.
+      `main` 앞에 둘 **함수 원형**으로 알맞지 **않은** 것은?
+
+      ```c
+      long cube(int n)
+      {
+          return (long)n * n * n;
+      }
+      ```
+    choices:
+      - "`long cube(int n);`"
+      - "`long cube(int n) { }`"
+      - "`long cube(int);`"
+      - "`long cube(int k);`"
+    answer: 2
+    explanation: |
+      함수 원형은 함수 헤더만 떼어 세미콜론을 붙인 선언문이다. 몸체 블록 `{ }`를 붙이면 원형이 아니라
+      또 하나의 함수 정의가 되어 같은 이름의 함수가 두 번 정의된다.
+      원형에서 매개변수 이름은 중요하지 않으므로 다른 이름을 쓰거나 생략해도 된다.
+    concept: 함수 원형
+    difficulty: 3
