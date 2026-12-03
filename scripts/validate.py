@@ -46,6 +46,44 @@ QUESTION_KEYS = {"id", "question", "choices", "answer", "explanation",
 errors = []
 
 
+# 사이트는 Markdown 의 HTML 을 걸러 낸다. 표준 HTML 태그가 아닌 <...> (예: <class 'int'>, <stdio.h>)는
+# 태그로 읽혀 통째로 사라지므로, 코드(백틱) 밖에 있으면 오류로 알린다.
+HTML_TAGS = set("""a abbr b bdi bdo blockquote br caption cite code col colgroup dd del details dfn div dl dt em
+figcaption figure h1 h2 h3 h4 h5 h6 hr i img ins kbd li mark ol p pre q rp rt ruby s samp small span strong sub
+summary sup table tbody td tfoot th thead time tr u ul var wbr""".split())
+RAW_TAG_RE = re.compile(r"<(/?)([A-Za-z][^\s/>]*)([^>]*)>?")
+INLINE_CODE_RE = re.compile(r"(`+)(?:(?!\1).)+?\1")
+
+
+def raw_tag(text):
+    """코드 밖에서 HTML 로 읽혀 사라질 <...> 를 찾아 돌려준다. 없으면 None."""
+    fence = None
+    for line in str(text).splitlines():
+        fm = re.match(r"^\s{0,3}(`{3,}|~{3,})", line)
+        if fence is not None:
+            if fm and fm.group(1)[0] == fence[0] and len(fm.group(1)) >= len(fence):
+                fence = None
+            continue
+        if fm:
+            fence = fm.group(1)
+            continue
+        plain = INLINE_CODE_RE.sub("", line)
+        for m in RAW_TAG_RE.finditer(plain):
+            name = m.group(2)
+            if re.match(r"(?i)(https?|ftp|mailto):", name) or "@" in name:
+                continue  # 자동 링크 <https://…>, <a@b.c>
+            if name.lower() in HTML_TAGS:
+                continue
+            return m.group(0)
+    return None
+
+
+def check_raw_tag(path, line, text, what):
+    t = raw_tag(text)
+    if t:
+        err(path, line, "%s의 '%s' 는 HTML 태그로 읽혀 화면에서 사라집니다. 백틱(`)으로 감싸 코드로 쓰세요 (예: `%s`)" % (what, t, t))
+
+
 def err(path, line, msg):
     errors.append((path, line, msg))
 
@@ -374,6 +412,7 @@ def check_note(path, subject_dir):
                 callout_line = ln
             continue
 
+        check_raw_tag(path, ln, line, "본문")
         for rx in (MD_IMG_RE, HTML_IMG_RE):
             for ref in rx.findall(line):
                 check_image_ref(path, ln, ref, subject_dir)
@@ -433,6 +472,8 @@ def check_quiz(path):
         for key in ("question", "explanation"):
             if key in q and not is_text(value(loader, q[key])):
                 err(path, line_of(q[key]), "'%s' 는 비어 있지 않은 문자열이어야 합니다" % key)
+            elif key in q:
+                check_raw_tag(path, line_of(q[key]), value(loader, q[key]), "문제" if key == "question" else "풀이")
 
         n_choices = None
         if "choices" in q:
@@ -450,6 +491,8 @@ def check_quiz(path):
                     cv = value(loader, c)
                     if cv is None or isinstance(cv, bool) or str(cv).strip() == "":
                         err(path, line_of(c), "보기가 비어 있거나 잘못되었습니다 (따옴표로 감싸 보세요)")
+                    else:
+                        check_raw_tag(path, line_of(c), cv, "보기")
 
         if "answer" in q:
             a = value(loader, q["answer"])

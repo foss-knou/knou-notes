@@ -23,9 +23,9 @@ questions:
       print(type(n))
       ```
     choices:
-      - "<class 'int'>"
-      - "<class 'str'>"
-      - "<class 'float'>"
+      - "`<class 'int'>`"
+      - "`<class 'str'>`"
+      - "`<class 'float'>`"
       - "8"
     answer: 2
     explanation: |
