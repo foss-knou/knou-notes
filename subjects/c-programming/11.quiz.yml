@@ -1,0 +1,84 @@
+questions:
+  - id: q001
+    question: |
+      구조체에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "프로그래머가 필요에 따라 만드는 사용자 정의 자료형이다."
+      - "멤버들의 자료형이 서로 달라도 된다."
+      - "멤버는 첨자 번호로 지정하며 이름은 붙이지 않는다."
+      - "일반 배열과 구분해 이형 배열이라고 부르기도 한다."
+    answer: 3
+    explanation: |
+      구조체의 멤버는 각각 이름을 가지며, 그 이름으로 접근한다. 첨자 번호로 요소를 고르는 것은 일반(동형) 배열의 방식이다.
+      나머지 설명은 모두 구조체의 특징이다.
+    concept: 구조체의 개념
+    difficulty: 1
+
+  - id: q002
+    question: |
+      다음 구조체 정의에서 문법 오류의 원인은?
+      ```c
+      struct dot {
+          int x, y;
+      }
+      int main(void) { return 0; }
+      ```
+    choices:
+      - "같은 자료형의 멤버를 한 줄에 나열했다."
+      - "닫는 중괄호 뒤에 세미콜론이 없다."
+      - "구조체 이름이 소문자로 시작한다."
+      - "멤버에 초기값을 주지 않았다."
+    answer: 2
+    explanation: |
+      구조체 정의는 닫는 중괄호 뒤에 변수 이름이 올 수 있으므로 정의가 끝났음을 세미콜론으로 알려야 한다.
+      멤버를 한 줄에 나열하는 것, 소문자 이름, 멤버 초기값을 생략하는 것은 모두 문제가 없다.
+    concept: 구조체 정의 형식
+    difficulty: 1
+
+  - id: q003
+    question: |
+      `typedef struct { int w, h; } Size;` 다음에 올바른 변수 선언은?
+    choices:
+      - "`struct Size s;`"
+      - "`typedef Size s;`"
+      - "`Size.s;`"
+      - "`Size s;`"
+    answer: 4
+    explanation: |
+      typedef로 이름 없는 구조체에 `Size`라는 자료형 이름을 붙였으므로 `Size s;`로 선언한다.
+      구조체 이름(태그)이 없으므로 `struct Size`라는 자료형은 존재하지 않는다.
+    concept: typedef
+    difficulty: 2
+
+  - id: q004
+    question: |
+      `struct rec { char c; int n; } r, *p = &r;`일 때 멤버 n에 접근하는 표현으로 **옳지 않은** 것은?
+    choices:
+      - "`r.n`"
+      - "`p->n`"
+      - "`*p.n`"
+      - "`(*p).n`"
+    answer: 3
+    explanation: |
+      점 연산자가 `*`보다 우선순위가 높아 `*p.n`은 `*(p.n)`으로 해석된다. p는 포인터라 `.`를 쓸 수 없으므로 오류다.
+      `(*p).n`처럼 괄호로 묶거나 `p->n`을 써야 한다.
+    concept: 구조체 포인터 멤버 접근
+    difficulty: 2
+
+  - id: q005
+    question: |
+      int가 4바이트이고 4바이트 정렬을 하는 환경에서 다음 구조체의 `sizeof` 값으로 가장 알맞은 것은?
+      ```c
+      struct t { int a; char b; int c; };
+      ```
+    choices:
+      - "12"
+      - "9"
+      - "6"
+      - "16"
+    answer: 1
+    explanation: |
+      멤버 크기의 합은 4 + 1 + 4 = 9바이트지만, c를 4바이트 경계에 맞추려고 b 뒤에 3바이트 패딩이 들어간다.
+      그래서 전체 크기는 12바이트가 된다.
+    concept: 구조체 정렬과 패딩
+    difficulty: 3
