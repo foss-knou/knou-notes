@@ -1,0 +1,95 @@
+questions:
+  - id: q001
+    question: |
+      `prog one two`로 프로그램을 실행했을 때 `main(int argc, char *argv[])`에서
+      `argc`의 값과 `argv[1]`의 내용을 바르게 짝지은 것은?
+    choices:
+      - "2, \"one\""
+      - "3, \"one\""
+      - "3, \"prog\""
+      - "2, \"two\""
+    answer: 2
+    explanation: |
+      `argc`는 프로그램 이름까지 포함한 명령행 토큰 수이므로 3이다.
+      `argv[0]`이 "prog", `argv[1]`이 "one", `argv[2]`가 "two"다.
+    concept: 명령행 인수
+    difficulty: 2
+
+  - id: q002
+    question: |
+      `printf("%x %o", 100, 100);`의 출력 결과는?
+    choices:
+      - "64 100"
+      - "100 144"
+      - "64 144"
+      - "6e 144"
+    answer: 3
+    explanation: |
+      100을 16진수로 바꾸면 6×16+4 = 100이므로 `64`, 8진수로 바꾸면 1×64+4×8+4 = 100이므로 `144`다.
+      `%x`는 16진수, `%o`는 8진수로 출력하는 기호다.
+    concept: 정수 출력 변환 기호
+    difficulty: 2
+
+  - id: q003
+    question: |
+      `printf("[%-5d]", 37);`의 출력으로 옳은 것은? (빈칸은 `_`로 표시)
+    choices:
+      - "`[___37]`"
+      - "`[00037]`"
+      - "`[-37]`"
+      - "`[37___]`"
+    answer: 4
+    explanation: |
+      `-` 플래그는 왼쪽 정렬, 5는 최소 5칸을 뜻한다. 37을 왼쪽에 두고 나머지 3칸을 빈칸으로 채운다.
+      플래그가 없으면 오른쪽 정렬, `0` 플래그면 앞을 0으로 채운다.
+    concept: 출력 서식 플래그
+    difficulty: 1
+
+  - id: q004
+    question: |
+      `double` 변수 `x`에 키보드로 실수를 입력받는 문장으로 옳은 것은?
+    choices:
+      - "`scanf(\"%lf\", &x);`"
+      - "`scanf(\"%f\", &x);`"
+      - "`scanf(\"%lf\", x);`"
+      - "`scanf(\"%d\", &x);`"
+    answer: 1
+    explanation: |
+      `scanf`는 변수의 주소를 받으므로 `&x`를 넘겨야 하고, `double`은 `%lf`로 받아야 한다.
+      `%f`는 `float`용이다. 출력할 때는 `float`도 `double`로 바뀌어 넘어가 `%f` 하나로 되지만,
+      입력할 때는 변수 자료형과 정확히 맞춰야 한다.
+    concept: scanf 변환 기호
+    difficulty: 2
+
+  - id: q005
+    question: |
+      `printf("%.2e", 1234.5);`의 출력 결과는?
+    choices:
+      - "1234.50"
+      - "1.23e+03"
+      - "12.35e+02"
+      - "1.2e+03"
+    answer: 2
+    explanation: |
+      `%e`는 소수점 위에 한 자리만 두는 정규화 형식이므로 1.2345×10³이다.
+      정밀도 `.2`는 소수점 아래 2자리를 뜻하므로 반올림해 `1.23e+03`이 된다.
+      유효 숫자 2자리로 해석하는 것은 `%g`의 경우다.
+    concept: 실수 출력 형식
+    difficulty: 3
+
+  - id: q006
+    question: |
+      키보드로 `hello world`를 입력하고 엔터를 쳤다. 문자 배열 `s`에 `hello world` 전체가
+      들어가는 경우로 알맞은 것은?
+    choices:
+      - "`scanf(\"%s\", s);`"
+      - "`scanf(\"%c\", s);`"
+      - "`gets(s);`"
+      - "`getchar();`"
+    answer: 3
+    explanation: |
+      `gets`는 엔터를 누를 때까지 한 줄 전체를 공백까지 포함해 읽는다.
+      `scanf`의 `%s`는 공백을 구분자로 보아 `hello`만 읽고, `%c`와 `getchar`는 문자 1개만 읽는다.
+      (보충) `gets`는 배열 크기를 넘는 입력을 막지 못해 C11에서 삭제되었고, 대신 `fgets`를 쓴다.
+    concept: 문자열 입력 함수
+    difficulty: 1
