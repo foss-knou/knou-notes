@@ -73,6 +73,8 @@ def opt_str(loader, node):
 # 사이트 모듈이 자르는 길이(넘치면 사이트에서 잘리므로 여기서 오류로 막는다)
 STR_LIMITS = {"department": 60, "exam": 100, "description": 300,
               "evaluation_basis": 100, "info_url": 300}
+# concept 에 시험·기출과 잇는 말을 막는다 (학교가 기출 활용 문제풀이를 허용하지 않음, 2026-12)
+EXAM_WORDS = re.compile(r"기출|출제|시험|기말|중간고사|단골|자주\s*나|문제은행|학년도|(?<!\d)(19|20)\d\d\s*년")
 EVAL_LIMIT = 200
 
 
@@ -459,6 +461,8 @@ def check_quiz(path):
 
         if "concept" in q and not is_text(value(loader, q["concept"])):
             err(path, line_of(q["concept"]), "'concept' 은 문자열이어야 합니다")
+        elif "concept" in q and EXAM_WORDS.search(str(value(loader, q["concept"]))):
+            err(path, line_of(q["concept"]), "'concept' 에는 이 문제가 다루는 개념만 적습니다. 시험·기출과 잇는 말(기출, 기말, 단골, 자주 나오는 … )은 쓰지 않습니다")
         if "difficulty" in q:
             d = value(loader, q["difficulty"])
             if not is_int(d) or not 1 <= d <= 3:

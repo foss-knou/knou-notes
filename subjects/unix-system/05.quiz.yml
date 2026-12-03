@@ -12,7 +12,7 @@ questions:
       펌웨어(BIOS/UEFI)가 하드웨어를 점검하고 부트로더(GRUB2)를 실행하면,
       부트로더가 커널을 메모리에 올린다. 커널은 초기화를 마친 뒤 첫 프로세스인 systemd(PID 1)를 실행한다.
       커널을 올리는 것이 부트로더의 역할이므로 커널이 GRUB2보다 먼저 올 수 없다.
-    concept: 기말 단골 개념
+    concept: 리눅스 부팅 과정
     difficulty: 1
 
   - id: q002
@@ -28,7 +28,7 @@ questions:
       런레벨 6은 재부팅이므로 `reboot.target`에 대응한다.
       `halt.target`은 시스템을 멈추는 타깃으로, 런레벨 표에 직접 대응하지 않는다.
       0(종료), 1(단일 사용자), 5(그래픽)는 모두 올바른 대응이다.
-    concept: 자주 나오는 개념
+    concept: 런레벨과 systemd 타깃
     difficulty: 1
 
   - id: q003
@@ -74,7 +74,7 @@ questions:
     explanation: |
       `-k` 옵션은 실제로 종료하지 않고 로그인한 사용자에게 경고 메시지만 보낸다.
       강제 종료와는 관계가 없다. 나머지 설명은 모두 맞다.
-    concept: 자주 나오는 개념
+    concept: 시스템 종료 명령
     difficulty: 2
 
   - id: q006

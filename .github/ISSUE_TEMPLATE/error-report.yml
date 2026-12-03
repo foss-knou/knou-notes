@@ -20,7 +20,7 @@ body:
         - 정답·해설 오류
         - 오타·표현
         - 형식·표시 문제
-        - 저작권 문제 (교재·기출 원문 복사 의심)
+        - 저작권 문제 (교재 복사·기출 활용 의심)
     validations:
       required: true
   - type: textarea

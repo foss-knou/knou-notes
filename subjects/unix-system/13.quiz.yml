@@ -11,7 +11,7 @@ questions:
     explanation: |
       `git add`로 올린 변경은 스테이징 영역(인덱스)에 모이고, `git commit`을 실행하면 그 내용이 저장소에 기록된다.
       작업 디렉터리는 파일을 실제로 고치는 곳, 로컬 저장소는 커밋이 저장되는 곳이다.
-    concept: 기말 단골 개념
+    concept: 스테이징 영역
     difficulty: 1
 
   - id: q002
@@ -40,5 +40,5 @@ questions:
     explanation: |
       `git log`는 지금까지의 커밋 이력을 보여 주는 명령이다.
       변경 사항을 저장소에 기록하는 것은 `git commit`이다.
-    concept: 자주 나오는 개념
+    concept: 깃 기본 명령
     difficulty: 1
