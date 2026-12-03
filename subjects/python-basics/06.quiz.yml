@@ -1,0 +1,124 @@
+questions:
+  - id: q001
+    question: |
+      다음 코드에서 "안녕"은 몇 번 출력되는가?
+
+      ```python
+      k = 0
+      while k <= 4:
+          print("안녕")
+          k += 1
+      ```
+    choices:
+      - "3번"
+      - "4번"
+      - "5번"
+      - "6번"
+    answer: 3
+    explanation: |
+      `k`가 0, 1, 2, 3, 4일 때 조건 `k <= 4`가 참이므로 5번 출력한다.
+      `k`가 5가 되면 조건이 거짓이 되어 반복이 끝난다. 초기값과 비교 연산자를 함께 보고 횟수를 세야 한다.
+    concept: while 반복 횟수
+    difficulty: 2
+
+  - id: q002
+    question: |
+      다음 코드를 실행한 뒤 `a`의 값은?
+
+      ```python
+      a = 7
+      a += 5
+      a //= 3
+      ```
+    choices:
+      - "4"
+      - "4.0"
+      - "12"
+      - "2"
+    answer: 1
+    explanation: |
+      `a += 5`로 12가 되고, `a //= 3`은 `a = a // 3`이므로 몫 4가 된다.
+      `//`는 정수 나눗셈이라 4.0이 아니라 4다.
+    concept: 복합 할당 연산자
+    difficulty: 1
+
+  - id: q003
+    question: |
+      다음 코드가 끝나지 않는 이유로 가장 알맞은 것은?
+
+      ```python
+      n = 1
+      while n < 10:
+          print(n)
+      ```
+    choices:
+      - "`n`을 초기화하지 않았기 때문이다."
+      - "`while` 줄 끝에 콜론이 없기 때문이다."
+      - "`print`가 블록 밖에 있기 때문이다."
+      - "반복 블록 안에서 조건 변수 `n`을 바꾸지 않기 때문이다."
+    answer: 4
+    explanation: |
+      `n`이 계속 1이라 `n < 10`이 영원히 참인 무한 루프다. 블록 안에 `n += 1` 같은 갱신 문장이 필요하다.
+      `n = 1`로 초기화했고, 콜론도 있으며, `print`는 들여쓰기되어 블록 안에 있다.
+    concept: 무한 루프
+    difficulty: 1
+
+  - id: q004
+    question: |
+      `fruits = ["사과", 3, 2.5, True]`에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "`fruits[0]`은 `\"사과\"`이다."
+      - "`fruits[4]`는 마지막 원소 `True`이다."
+      - "서로 다른 타입의 값을 한 리스트에 담을 수 있다."
+      - "`fruits[1] = 10`으로 원소를 바꿀 수 있다."
+    answer: 2
+    explanation: |
+      인덱스는 0부터 시작하므로 원소 4개의 인덱스는 0~3이다. 마지막 원소 `True`는 `fruits[3]`이고,
+      `fruits[4]`는 범위를 벗어나 오류가 난다. 리스트는 타입을 섞을 수 있고 원소 수정도 가능하다.
+    concept: 리스트 인덱스
+    difficulty: 1
+
+  - id: q005
+    question: |
+      다음 코드의 출력으로 옳은 것은?
+
+      ```python
+      total = 0
+      for x in [2, 4, 6]:
+          total += x
+      print(total)
+      ```
+    choices:
+      - "6"
+      - "246"
+      - "12"
+      - "2 4 6"
+    answer: 3
+    explanation: |
+      `for`는 리스트 원소 2, 4, 6을 차례로 `x`에 넣으며 원소 수(3번)만큼 반복한다.
+      정수를 누적하므로 0 + 2 + 4 + 6 = 12가 출력된다.
+    concept: for 반복과 리스트
+    difficulty: 2
+
+  - id: q006
+    question: |
+      유클리드 호제법으로 최대공약수를 구하는 코드이다. 빈칸 ㉠, ㉡에 들어갈 것으로 옳은 것은?
+
+      ```python
+      while ㉠:
+          r = a % b
+          a = b
+          b = r
+      print(㉡)
+      ```
+    choices:
+      - "㉠ b == 0, ㉡ a"
+      - "㉠ b != 0, ㉡ a"
+      - "㉠ b != 0, ㉡ b"
+      - "㉠ r == 0, ㉡ r"
+    answer: 2
+    explanation: |
+      나머지가 0이 될 때(즉 `b`가 0이 될 때) 끝내야 하므로 반복 계속 조건은 `b != 0`이다.
+      반복이 끝나면 `b`는 0이고, 마지막으로 나눈 수가 `a`에 옮겨져 있으므로 최대공약수는 `a`다.
+    concept: 유클리드 호제법
+    difficulty: 3

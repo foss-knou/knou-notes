@@ -1,0 +1,27 @@
+title: 컴퓨터의이해
+department: 컴퓨터과학과
+grade: 1
+semester: 1
+description: "컴퓨터의 구성과 데이터 처리, 소프트웨어·데이터베이스·멀티미디어·모바일까지 정보화 사회의 컴퓨터 기초"
+order: 100
+lectures:
+  - no: 1
+    title: "정보화 사회와 컴퓨터"
+  - no: 2
+    title: "컴퓨터와 통신산업의 발전"
+  - no: 3
+    title: "처리장치와 데이터처리"
+  - no: 4
+    title: "컴퓨터의 입출력"
+  - no: 5
+    title: "보조기억장치와 데이터 저장"
+  - no: 6
+    title: "소프트웨어와 정보시스템"
+  - no: 7
+    title: "데이터베이스"
+  - no: 13
+    title: "멀티미디어"
+  - no: 14
+    title: "유비쿼터스"
+  - no: 15
+    title: "모바일 서비스"

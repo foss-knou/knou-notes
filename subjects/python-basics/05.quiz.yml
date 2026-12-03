@@ -1,0 +1,104 @@
+questions:
+  - id: q001
+    question: |
+      다음 중 결과가 `True`인 것은?
+    choices:
+      - "7 == 7.5"
+      - "3 + 2 > 6"
+      - "10 != 10"
+      - "4 * 2 >= 8"
+    answer: 4
+    explanation: |
+      산술 연산이 비교 연산보다 먼저 계산된다. `4 * 2`는 8이고 `8 >= 8`은 참이다.
+      `7 == 7.5`는 거짓, `3 + 2 > 6`은 `5 > 6`이라 거짓, `10 != 10`은 같으므로 거짓이다.
+    concept: 비교 연산자
+    difficulty: 1
+
+  - id: q002
+    question: |
+      다음 코드의 출력으로 옳은 것은?
+
+      ```python
+      x = 5
+      print(not x > 3 or x == 5 and x < 4)
+      ```
+    choices:
+      - "True"
+      - "False"
+      - "5"
+      - "오류가 발생한다"
+    answer: 2
+    explanation: |
+      비교가 먼저 계산되어 `not True or True and False`가 된다.
+      논리 연산자는 `not` → `and` → `or` 순이므로 `False or False`, 결과는 `False`다.
+    concept: 논리 연산자 우선순위
+    difficulty: 3
+
+  - id: q003
+    question: |
+      단락 평가(short-circuit evaluation)에 대한 설명으로 옳은 것은?
+    choices:
+      - "`A and B`에서 A가 `True`이면 B를 평가하지 않는다."
+      - "`A or B`에서 A가 `True`이면 B를 평가하지 않는다."
+      - "`not A`에서 A가 `False`이면 결과를 계산하지 않는다."
+      - "단락 평가는 `if` 문 안에서만 일어난다."
+    answer: 2
+    explanation: |
+      `or`는 하나라도 참이면 참이므로 앞이 `True`면 뒤를 볼 필요가 없다.
+      `and`는 앞이 `False`일 때 뒤를 생략한다. 단락 평가는 `and`·`or`에 적용되며 `if` 문에 한정되지 않는다.
+    concept: 단락 평가
+    difficulty: 2
+
+  - id: q004
+    question: |
+      다음 코드에서 `n = 75`일 때 출력은?
+
+      ```python
+      if n >= 60:
+          print("가")
+      elif n >= 70:
+          print("나")
+      else:
+          print("다")
+      ```
+    choices:
+      - "가"
+      - "나"
+      - "가, 나 모두 출력"
+      - "다"
+    answer: 1
+    explanation: |
+      다분 선택 구조는 위에서부터 검사해 **처음 참인 블록 하나만** 실행한다.
+      `75 >= 60`이 먼저 참이므로 "가"만 출력되고, 아래 `elif`는 검사하지 않는다.
+    concept: 다분 선택 구조
+    difficulty: 2
+
+  - id: q005
+    question: |
+      파이썬의 들여쓰기와 코드 블록에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "같은 깊이로 들여쓴 명령문들이 하나의 블록이 된다."
+      - "PEP 8은 들여쓰기 4칸을 권고한다."
+      - "들여쓰기는 반드시 4칸이어야 하며 다른 칸 수는 문법 오류다."
+      - "`if` 블록과 `else` 블록의 들여쓰기 깊이는 서로 달라도 문법상 허용된다."
+    answer: 3
+    explanation: |
+      4칸은 권고일 뿐이다. 2칸이나 8칸도 문법상 가능하며, 중요한 것은 한 블록 안에서 깊이가 같아야 한다는 점이다.
+      서로 다른 블록끼리는 깊이가 달라도 되지만 읽기 쉽게 맞추는 것이 관례다.
+    concept: 들여쓰기와 코드 블록
+    difficulty: 1
+
+  - id: q006
+    question: |
+      가로 `w`, 세로 `h`가 **모두 양수일 때만** 넓이를 계산하려 한다. 조건으로 알맞지 **않은** 것은?
+    choices:
+      - "w > 0 and h > 0"
+      - "not (w <= 0 or h <= 0)"
+      - "w > 0 or h > 0"
+      - "not (w <= 0) and not (h <= 0)"
+    answer: 3
+    explanation: |
+      `or`를 쓰면 둘 중 하나만 양수여도 참이 되어 음수 길이로 계산하게 된다.
+      나머지는 모두 "둘 다 양수"와 같은 뜻이다. 둘째 보기는 "하나라도 0 이하"를 `not`으로 뒤집은 것이다.
+    concept: 논리 연산자 활용
+    difficulty: 2
