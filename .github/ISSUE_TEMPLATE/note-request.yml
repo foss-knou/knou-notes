@@ -1,0 +1,48 @@
+name: 노트 요청
+description: 정리 노트나 연습 문제가 필요한 과목·강의를 요청합니다.
+title: "[노트 요청] "
+labels: ["note-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        필요한 노트를 알려 주세요. 직접 쓰고 싶다면 "직접 써 볼게요"에 체크해 주세요. 첫 기여로 환영합니다!
+  - type: input
+    id: subject
+    attributes:
+      label: 과목
+      placeholder: 예) UNIX시스템
+    validations:
+      required: true
+  - type: input
+    id: lecture
+    attributes:
+      label: 강의 번호·제목
+      placeholder: 예) 8강 파일 시스템 관리
+    validations:
+      required: false
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 필요한 것
+      multiple: true
+      options:
+        - 정리 노트
+        - 연습 문제
+        - 출제 분석(00.md)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 자세한 내용
+      description: 특히 헷갈리는 개념, 시험에서 자주 나오는 부분 등을 적어 주세요. 기출문제 원문은 붙이지 마세요.
+    validations:
+      required: false
+  - type: checkboxes
+    id: volunteer
+    attributes:
+      label: 참여
+      options:
+        - label: 직접 써 볼게요
+          required: false

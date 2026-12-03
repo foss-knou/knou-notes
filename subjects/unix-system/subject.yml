@@ -1,0 +1,35 @@
+title: UNIX시스템
+department: 컴퓨터과학과
+exam: 기말 · 교재 전체
+description: 리눅스 기본 사용법부터 셸 스크립트, 깃 버전 관리까지
+lectures:
+  - no: 1
+    title: 리눅스 소개
+  - no: 2
+    title: 리눅스 설치
+  - no: 3
+    title: 셸 사용하기
+  - no: 4
+    title: 파일과 디렉터리
+  - no: 5
+    title: 리눅스 시작과 종료
+  - no: 6
+    title: 사용자 관리
+  - no: 7
+    title: 텍스트 편집
+  - no: 8
+    title: 파일 시스템 관리
+  - no: 9
+    title: 프로세스 관리
+  - no: 10
+    title: 소프트웨어 관리
+  - no: 11
+    title: 셸 스크립트(1)
+  - no: 12
+    title: 셸 스크립트(2)
+  - no: 13
+    title: 버전 관리와 깃
+  - no: 14
+    title: 브랜치의 생성과 병합
+  - no: 15
+    title: 스태시와 버전 되돌리기

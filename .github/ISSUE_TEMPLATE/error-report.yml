@@ -1,0 +1,38 @@
+name: 오류 제보
+description: 노트나 문제의 틀린 설명, 오타, 정답 오류, 저작권 문제를 알려 주세요.
+title: "[오류] "
+labels: ["error-report"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: 위치
+      description: 파일 경로나 사이트 주소, 문제 id
+      placeholder: 예) subjects/unix-system/05.quiz.yml q003 또는 https://fossknou.org/notes/...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 종류
+      options:
+        - 내용 오류 (틀린 설명)
+        - 정답·해설 오류
+        - 오타·표현
+        - 형식·표시 문제
+        - 저작권 문제 (교재·기출 원문 복사 의심)
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 무엇이 문제인가요?
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: 어떻게 고치면 좋을까요?
+      description: 근거(공식 문서, man 페이지 등)가 있으면 함께 적어 주세요.
+    validations:
+      required: false

@@ -1,0 +1,93 @@
+questions:
+  - id: q001
+    question: |
+      리눅스 부팅 과정을 순서대로 바르게 나열한 것은?
+    choices:
+      - "커널 → BIOS/UEFI → GRUB2 → systemd"
+      - "BIOS/UEFI → GRUB2 → 커널 → systemd"
+      - "BIOS/UEFI → 커널 → GRUB2 → systemd"
+      - "GRUB2 → BIOS/UEFI → systemd → 커널"
+    answer: 2
+    explanation: |
+      펌웨어(BIOS/UEFI)가 하드웨어를 점검하고 부트로더(GRUB2)를 실행하면,
+      부트로더가 커널을 메모리에 올린다. 커널은 초기화를 마친 뒤 첫 프로세스인 systemd(PID 1)를 실행한다.
+      커널을 올리는 것이 부트로더의 역할이므로 커널이 GRUB2보다 먼저 올 수 없다.
+    concept: 기말 단골 개념
+    difficulty: 1
+
+  - id: q002
+    question: |
+      SysV 런레벨과 systemd 타깃의 대응으로 **옳지 않은** 것은?
+    choices:
+      - "런레벨 0 — `poweroff.target`"
+      - "런레벨 1 — `rescue.target`"
+      - "런레벨 5 — `graphical.target`"
+      - "런레벨 6 — `halt.target`"
+    answer: 4
+    explanation: |
+      런레벨 6은 재부팅이므로 `reboot.target`에 대응한다.
+      `halt.target`은 시스템을 멈추는 타깃으로, 런레벨 표에 직접 대응하지 않는다.
+      0(종료), 1(단일 사용자), 5(그래픽)는 모두 올바른 대응이다.
+    concept: 자주 나오는 개념
+    difficulty: 1
+
+  - id: q003
+    question: |
+      현재 실행 중인 서비스 상태는 그대로 두고, **다음 부팅부터** 텍스트 모드(다중 사용자)로
+      시작하게 하려는 명령은?
+    choices:
+      - "`systemctl isolate multi-user.target`"
+      - "`systemctl set-default multi-user.target`"
+      - "`systemctl get-default`"
+      - "`telinit 3`"
+    answer: 2
+    explanation: |
+      `set-default`는 `default.target` 링크를 바꿔 다음 부팅의 기본 타깃을 정한다.
+      `isolate`와 `telinit 3`은 지금 바로 상태를 전환하는 명령이고,
+      `get-default`는 현재 기본 타깃을 보여 주기만 한다.
+    difficulty: 2
+
+  - id: q004
+    question: |
+      `runlevel` 명령의 출력이 `N 3`일 때 이에 대한 설명으로 옳은 것은?
+    choices:
+      - "현재 런레벨은 N, 이전 런레벨은 3이다."
+      - "3분 뒤 런레벨 N으로 전환될 예정이다."
+      - "이전 런레벨 기록이 없고, 현재 런레벨은 3이다."
+      - "런레벨 3에서 N번째 서비스가 실행 중이다."
+    answer: 3
+    explanation: |
+      `runlevel`은 "이전 런레벨 현재 런레벨" 순서로 출력한다.
+      부팅 후 런레벨을 바꾼 적이 없으면 이전 값 자리에 `N`(none)이 표시된다.
+      따라서 현재는 런레벨 3(다중 사용자, 텍스트 모드)이다.
+    difficulty: 2
+
+  - id: q005
+    question: |
+      다음 중 시스템 종료와 관련된 명령의 설명으로 **옳지 않은** 것은?
+    choices:
+      - "`shutdown -r now`는 즉시 재부팅한다."
+      - "`shutdown -c`는 예약된 종료를 취소한다."
+      - "`shutdown -k +5`는 5분 뒤 시스템을 강제로 종료한다."
+      - "`shutdown -h +10`은 10분 뒤 시스템을 종료한다."
+    answer: 3
+    explanation: |
+      `-k` 옵션은 실제로 종료하지 않고 로그인한 사용자에게 경고 메시지만 보낸다.
+      강제 종료와는 관계가 없다. 나머지 설명은 모두 맞다.
+    concept: 자주 나오는 개념
+    difficulty: 2
+
+  - id: q006
+    question: |
+      명령과 그 결과가 **다른** 하나를 고르면? (systemd 기반 시스템 기준)
+    choices:
+      - "`init 0`"
+      - "`poweroff`"
+      - "`shutdown -h now`"
+      - "`init 6`"
+    answer: 4
+    explanation: |
+      `init 0`, `poweroff`, `shutdown -h now`는 모두 시스템을 종료하고 전원을 끈다.
+      `init 6`은 런레벨 6, 즉 재부팅이다.
+      런레벨 0과 6을 헷갈리지 않도록 주의한다.
+    difficulty: 1
