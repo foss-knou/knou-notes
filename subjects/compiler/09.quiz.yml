@@ -1,0 +1,121 @@
+questions:
+  - id: q001
+    question: |
+      아래 문법에서 항목 집합 `{[S → x·A]}` 에 closure를 걸면 항목은 모두 몇 개인가?
+
+      ```
+      S → x A
+      A → y B | z
+      B → w
+      ```
+    choices:
+      - "1개"
+      - "2개"
+      - "3개"
+      - "4개"
+    answer: 3
+    explanation: |
+      마크기호가 논터미널 A이므로 A의 규칙에서 `[A → ·yB]`, `[A → ·z]` 를 끌어온다.
+      새로 들어온 두 항목의 마크기호는 y와 z로 모두 터미널이라 더 끌어올 것이 없다. 그래서 `[S → x·A]` 를 포함해 3개다.
+      `[B → ·w]` 까지 넣으면 4개가 되지만, B는 아직 마크기호가 아니다(점이 y 앞에 있다).
+    concept: closure
+    difficulty: 1
+
+  - id: q002
+    question: |
+      문법 `S → ( S ) | a` 에 `S' → S` 를 더해 LR(0) canonical collection을 만들면 상태는 모두 몇 개인가?
+    choices:
+      - "4개"
+      - "5개"
+      - "6개"
+      - "7개"
+    answer: 3
+    explanation: |
+      I0 = {[S' → ·S], [S → ·(S)], [S → ·a]} 에서 S, (, a 를 읽어 I1 = {[S' → S·]}, I2 = {[S → (·S)], [S → ·(S)], [S → ·a]}, I3 = {[S → a·]} 를 만든다.
+      I2에서 S를 읽으면 I4 = {[S → (S·)]} 이고, ( 와 a는 각각 I2, I3으로 되돌아간다.
+      I4에서 ) 를 읽어 I5 = {[S → (S)·]} 가 된다. 모두 I0~I5, 6개다.
+      I2에서 ( 를 읽을 때 새 상태를 만들면 7개로 잘못 센다. 같은 집합은 번호를 새로 주지 않는다.
+    concept: canonical collection
+    difficulty: 2
+
+  - id: q003
+    question: |
+      q002의 상태 `I2 = {[S → (·S)], [S → ·(S)], [S → ·a]}` 에서 GOTO(I2, `(`) 는?
+    choices:
+      - "새 상태 {[S → ((·S)]}"
+      - "I2 자기 자신"
+      - "I1"
+      - "마크기호가 ( 인 항목이 없어 화살표가 없다."
+    answer: 2
+    explanation: |
+      마크기호가 ( 인 항목은 `[S → ·(S)]` 이다. 점을 옮기면 `[S → (·S)]` 이고, 마크기호 S의 규칙을 끌어오면 `[S → ·(S)]`, `[S → ·a]` 가 들어온다.
+      이 집합은 I2와 똑같으므로 I2로 돌아오는 화살표가 된다.
+      `[S → ((·S)]` 같은 항목은 규칙에 없는 모양이다. I1은 S를 읽었을 때의 상태이고, ( 화살표는 분명히 있다.
+    concept: GOTO 함수
+    difficulty: 2
+
+  - id: q004
+    question: |
+      아래 문법의 SLR 표를 만든다. 어떤 상태가 `{[A → c·]}` 이다. 이 행에서 r3을 적는 칸은? (S가 시작기호)
+
+      ```
+      1) S → A b
+      2) A → a A
+      3) A → c
+      ```
+    choices:
+      - "b 칸만"
+      - "b 칸과 $ 칸"
+      - "a, b, c, $ 모든 칸"
+      - "$ 칸만"
+    answer: 1
+    explanation: |
+      SLR은 reduce 항목 `[A → c·]` 의 r3을 FOLLOW(A)에 든 열에만 적는다.
+      `S → Ab` 에서 A 뒤에 b가 오고, `A → aA` 는 FOLLOW(A)를 자기에게 넣을 뿐이라 FOLLOW(A) = {b} 다.
+      $ 는 FOLLOW(S)에만 있다. 모든 칸에 적는 것은 FOLLOW를 쓰지 않는 LR(0) 방식이다.
+    concept: SLR 파싱표 reduce 칸
+    difficulty: 2
+
+  - id: q005
+    question: |
+      아래는 `0) E' → E`, `1) E → E + T`, `2) E → T`, `3) T → id` 의 SLR 표다.
+
+      ```
+      상태 │  id    +     $   │  E   T
+        0  │  S3              │  1   2
+        1  │       S4   acc   │
+        2  │       r2   r2    │
+        3  │       r3   r3    │
+        4  │  S3              │      5
+        5  │       r1   r1    │
+      ```
+
+      스택이 `0 E 1 + 4 id 3`, 다음 입력이 `$` 일 때 이 행동을 마친 뒤의 스택은?
+    choices:
+      - "0 E 1 + 4 T 2"
+      - "0 E 1 + 4 T 5"
+      - "0 T 2"
+      - "0 E 1 + 4 id 3 $"
+    answer: 2
+    explanation: |
+      ACTION[3, $] = r3 이므로 `T → id` 로 reduce 한다. 기호 하나라서 `id 3` 두 개를 빼면 상태 4가 드러난다.
+      GOTO[4, T] = 5 이므로 T와 5를 쌓아 `0 E 1 + 4 T 5` 가 된다.
+      첫 보기는 GOTO[0, T] = 2 를 잘못 본 것이다. GOTO는 꺼낸 뒤 드러난 상태(4)로 찾는다.
+      `0 T 2` 는 스택을 너무 많이 뺐고, reduce는 입력 $ 를 스택에 올리지 않는다.
+    concept: SLR 구문분석
+    difficulty: 2
+
+  - id: q006
+    question: |
+      LR(0) 항목 `[S' → S·]` 가 있는 상태 i 에 대해 SLR 표에 적는 것으로 옳은 것은?
+    choices:
+      - "ACTION[i, $] 에 acc"
+      - "FOLLOW(S)의 모든 열에 r0"
+      - "GOTO[i, S] 에 acc"
+      - "ACTION[i, $] 에 r0"
+    answer: 1
+    explanation: |
+      증가문법의 0번 규칙이 다 읽혔다는 것은 입력 전체가 S로 묶였다는 뜻이다. 이때 입력이 $ 뿐이면 받아들이므로 $ 칸에 acc를 적는다.
+      0번 규칙은 reduce 하지 않으므로 r0으로 적지 않는다. GOTO 칸(논터미널 열)은 화살표의 상태 번호만 적는 곳이다.
+    concept: 증가문법과 accept
+    difficulty: 1

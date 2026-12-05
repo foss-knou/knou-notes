@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<defs><clipPath id="c1"><rect x="405.00" y="40.00" width="348.40" height="270.40"/></clipPath></defs>
+<rect x="0" y="0" width="760" height="420" rx="12" ry="12" fill="#ffffff"/>
+<text x="178.00" y="28.00" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">고유벡터를 축으로 보면 (D)</text>
+<text x="178.00" y="50.00" font-size="13" fill="#6b7280" text-anchor="middle">A₁ 축으로 3배, A₂ 축으로 1배</text>
+<line x1="58.00" y1="256.00" x2="58.00" y2="70.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="88.00" y1="256.00" x2="88.00" y2="70.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="118.00" y1="256.00" x2="118.00" y2="70.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="148.00" y1="256.00" x2="148.00" y2="70.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="178.00" y1="256.00" x2="178.00" y2="70.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="208.00" y1="256.00" x2="208.00" y2="70.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="238.00" y1="256.00" x2="238.00" y2="70.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="268.00" y1="256.00" x2="268.00" y2="70.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="298.00" y1="256.00" x2="298.00" y2="70.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.00" y1="244.00" x2="316.00" y2="244.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.00" y1="214.00" x2="316.00" y2="214.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.00" y1="184.00" x2="316.00" y2="184.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.00" y1="154.00" x2="316.00" y2="154.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.00" y1="124.00" x2="316.00" y2="124.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.00" y1="94.00" x2="316.00" y2="94.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.00" y1="184.00" x2="317.50" y2="184.00" stroke="#9ca3af" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="324.00,184.00 316.00,187.36 316.00,180.64" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<line x1="88.00" y1="256.00" x2="88.00" y2="68.50" stroke="#9ca3af" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="88.00,62.00 91.36,70.00 84.64,70.00" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<text x="322.00" y="176.00" font-size="14" fill="#6b7280" text-anchor="start" font-style="italic">A₁ 축</text>
+<text x="97.00" y="68.00" font-size="14" fill="#6b7280" text-anchor="start" font-style="italic">A₂ 축</text>
+<line x1="148.00" y1="181.00" x2="148.00" y2="187.00" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="148.00" y="200.00" font-size="13" fill="#6b7280" text-anchor="middle">1</text>
+<line x1="208.00" y1="181.00" x2="208.00" y2="187.00" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="208.00" y="200.00" font-size="13" fill="#6b7280" text-anchor="middle">2</text>
+<line x1="268.00" y1="181.00" x2="268.00" y2="187.00" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="268.00" y="200.00" font-size="13" fill="#6b7280" text-anchor="middle">3</text>
+<line x1="85.00" y1="244.00" x2="91.00" y2="244.00" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="81.00" y="248.50" font-size="13" fill="#6b7280" text-anchor="end">−1</text>
+<line x1="85.00" y1="124.00" x2="91.00" y2="124.00" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="81.00" y="128.50" font-size="13" fill="#6b7280" text-anchor="end">1</text>
+<text x="82.00" y="199.00" font-size="13" fill="#6b7280" text-anchor="end">O</text>
+<polygon points="88.00,184.00 148.00,184.00 148.00,124.00 88.00,124.00" fill="#9ca3af" fill-opacity="0.18" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4 3"/>
+<polygon points="88.00,184.00 268.00,184.00 268.00,124.00 88.00,124.00" fill="#c0562c" fill-opacity="0.14" stroke="#c0562c" stroke-width="1.4"/>
+<line x1="88.00" y1="184.00" x2="258.50" y2="184.00" stroke="#c0562c" stroke-width="3" stroke-linecap="round"/>
+<polygon points="268.00,184.00 257.00,188.62 257.00,179.38" fill="#c0562c" stroke="none" stroke-width="1"/>
+<line x1="88.00" y1="184.00" x2="138.50" y2="184.00" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="148.00,184.00 137.00,188.62 137.00,179.38" fill="#2563eb" stroke="none" stroke-width="1"/>
+<line x1="88.00" y1="184.00" x2="88.00" y2="133.50" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="88.00,124.00 92.62,135.00 83.38,135.00" fill="#16a34a" stroke="none" stroke-width="1"/>
+<text x="260.00" y="174.00" font-size="14" fill="#c0562c" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">×3</text>
+<text x="96.00" y="118.00" font-size="14" fill="#16a34a" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">×1</text>
+<circle cx="118.00" cy="214.00" r="4" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="124.00" y="230.00" font-size="13" fill="#333333" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">X</text>
+<line x1="118.00" y1="214.00" x2="178.00" y2="214.00" stroke="#333333" stroke-width="1.1" stroke-dasharray="3 3" stroke-linecap="round"/>
+<circle cx="178.00" cy="214.00" r="4" fill="#c0562c" stroke="none" stroke-width="1"/>
+<text x="185.00" y="230.00" font-size="13" fill="#c0562c" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">MX</text>
+<text x="40.00" y="290.00" font-size="13" fill="#333333" text-anchor="start">X = (1, 0) 의 좌표 (1/2, −1/2) → MX 의 좌표 (3/2, −1/2)</text>
+<text x="579.20" y="28.00" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">표준 좌표에서 (M = PDP⁻¹)</text>
+<line x1="436.20" y1="310.40" x2="436.20" y2="40.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="488.20" y1="310.40" x2="488.20" y2="40.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="540.20" y1="310.40" x2="540.20" y2="40.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="592.20" y1="310.40" x2="592.20" y2="40.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="644.20" y1="310.40" x2="644.20" y2="40.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="696.20" y1="310.40" x2="696.20" y2="40.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="748.20" y1="310.40" x2="748.20" y2="40.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="405.00" y1="310.40" x2="753.40" y2="310.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="405.00" y1="258.40" x2="753.40" y2="258.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="405.00" y1="206.40" x2="753.40" y2="206.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="405.00" y1="154.40" x2="753.40" y2="154.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="405.00" y1="102.40" x2="753.40" y2="102.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="405.00" y1="50.40" x2="753.40" y2="50.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="488.20" y1="310.40" x2="758.60" y2="40.00" stroke="#93c5fd" stroke-width="1.3" stroke-dasharray="4 4" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="592.20" y1="310.40" x2="405.00" y2="123.20" stroke="#86efac" stroke-width="1.3" stroke-dasharray="4 4" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="405.00" y1="258.40" x2="754.90" y2="258.40" stroke="#9ca3af" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="761.40,258.40 753.40,261.76 753.40,255.04" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<line x1="540.20" y1="310.40" x2="540.20" y2="38.50" stroke="#9ca3af" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="540.20,32.00 543.56,40.00 536.84,40.00" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<text x="759.40" y="250.40" font-size="14" fill="#6b7280" text-anchor="start" font-style="italic">x</text>
+<text x="549.20" y="38.00" font-size="14" fill="#6b7280" text-anchor="start" font-style="italic">y</text>
+<line x1="436.20" y1="255.40" x2="436.20" y2="261.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="436.20" y="274.40" font-size="13" fill="#6b7280" text-anchor="middle">−2</text>
+<line x1="488.20" y1="255.40" x2="488.20" y2="261.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="592.20" y1="255.40" x2="592.20" y2="261.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="592.20" y="274.40" font-size="13" fill="#6b7280" text-anchor="middle">1</text>
+<line x1="644.20" y1="255.40" x2="644.20" y2="261.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="644.20" y="274.40" font-size="13" fill="#6b7280" text-anchor="middle">2</text>
+<line x1="696.20" y1="255.40" x2="696.20" y2="261.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="696.20" y="274.40" font-size="13" fill="#6b7280" text-anchor="middle">3</text>
+<line x1="748.20" y1="255.40" x2="748.20" y2="261.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="537.20" y1="310.40" x2="543.20" y2="310.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="537.20" y1="206.40" x2="543.20" y2="206.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="533.20" y="210.90" font-size="13" fill="#6b7280" text-anchor="end">1</text>
+<line x1="537.20" y1="154.40" x2="543.20" y2="154.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="533.20" y="158.90" font-size="13" fill="#6b7280" text-anchor="end">2</text>
+<line x1="537.20" y1="102.40" x2="543.20" y2="102.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="533.20" y="106.90" font-size="13" fill="#6b7280" text-anchor="end">3</text>
+<line x1="537.20" y1="50.40" x2="543.20" y2="50.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="534.20" y="273.40" font-size="13" fill="#6b7280" text-anchor="end">O</text>
+<polygon points="540.20,258.40 592.20,206.40 540.20,154.40 488.20,206.40" fill="#9ca3af" fill-opacity="0.18" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4 3"/>
+<polygon points="540.20,258.40 696.20,102.40 644.20,50.40 488.20,206.40" fill="#c0562c" fill-opacity="0.14" stroke="#c0562c" stroke-width="1.4"/>
+<line x1="540.20" y1="258.40" x2="689.48" y2="109.12" stroke="#c0562c" stroke-width="3" stroke-linecap="round"/>
+<polygon points="696.20,102.40 691.69,113.45 685.15,106.91" fill="#c0562c" stroke="none" stroke-width="1"/>
+<line x1="540.20" y1="258.40" x2="585.48" y2="213.12" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="592.20,206.40 587.69,217.45 581.15,210.91" fill="#2563eb" stroke="none" stroke-width="1"/>
+<line x1="540.20" y1="258.40" x2="494.92" y2="213.12" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="488.20,206.40 499.25,210.91 492.71,217.45" fill="#16a34a" stroke="none" stroke-width="1"/>
+<text x="582.20" y="202.40" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">A₁ = (1, 1)</text>
+<text x="688.20" y="94.40" font-size="13" fill="#c0562c" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">MA₁ = (3, 3) = 3A₁</text>
+<text x="478.20" y="204.40" font-size="13" fill="#16a34a" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">A₂ = (−1, 1)</text>
+<text x="478.20" y="222.40" font-size="13" fill="#16a34a" text-anchor="end" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">MA₂ = A₂</text>
+<circle cx="592.20" cy="258.40" r="4" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="596.20" y="276.40" font-size="13" fill="#333333" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">X = (1, 0)</text>
+<line x1="592.20" y1="258.40" x2="644.20" y2="206.40" stroke="#333333" stroke-width="1.1" stroke-dasharray="3 3" stroke-linecap="round"/>
+<circle cx="644.20" cy="206.40" r="4" fill="#c0562c" stroke="none" stroke-width="1"/>
+<text x="652.20" y="220.40" font-size="13" fill="#c0562c" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">MX = (2, 1)</text>
+<text x="405.00" y="344.40" font-size="13" fill="#333333" text-anchor="start">λ = 3 : A₁ = (1, 1),   λ = 1 : A₂ = (−1, 1)</text>
+</svg>

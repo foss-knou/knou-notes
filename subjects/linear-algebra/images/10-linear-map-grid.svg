@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 345" width="760" height="345" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<defs><clipPath id="c1"><rect x="22.00" y="48.00" width="194.40" height="194.40"/></clipPath><clipPath id="c2"><rect x="270.00" y="48.00" width="194.40" height="194.40"/></clipPath><clipPath id="c3"><rect x="518.00" y="48.00" width="194.40" height="194.40"/></clipPath></defs>
+<rect x="0" y="0" width="760" height="345" rx="12" ry="12" fill="#ffffff"/>
+<text x="119.20" y="30.00" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">변환 전</text>
+<line x1="22.00" y1="242.40" x2="22.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="58.00" y1="242.40" x2="58.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="94.00" y1="242.40" x2="94.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="130.00" y1="242.40" x2="130.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="166.00" y1="242.40" x2="166.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="202.00" y1="242.40" x2="202.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="22.00" y1="242.40" x2="216.40" y2="242.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="22.00" y1="206.40" x2="216.40" y2="206.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="22.00" y1="170.40" x2="216.40" y2="170.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="22.00" y1="134.40" x2="216.40" y2="134.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="22.00" y1="98.40" x2="216.40" y2="98.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="22.00" y1="62.40" x2="216.40" y2="62.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="-122.00" y1="494.40" x2="-122.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="422.40" x2="382.00" y2="422.40" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-86.00" y1="494.40" x2="-86.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="386.40" x2="382.00" y2="386.40" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-50.00" y1="494.40" x2="-50.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="350.40" x2="382.00" y2="350.40" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-14.00" y1="494.40" x2="-14.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="314.40" x2="382.00" y2="314.40" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="22.00" y1="494.40" x2="22.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="278.40" x2="382.00" y2="278.40" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="58.00" y1="494.40" x2="58.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="242.40" x2="382.00" y2="242.40" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="94.00" y1="494.40" x2="94.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="206.40" x2="382.00" y2="206.40" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="130.00" y1="494.40" x2="130.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="170.40" x2="382.00" y2="170.40" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="166.00" y1="494.40" x2="166.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="134.40" x2="382.00" y2="134.40" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="202.00" y1="494.40" x2="202.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="98.40" x2="382.00" y2="98.40" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="238.00" y1="494.40" x2="238.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="62.40" x2="382.00" y2="62.40" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="274.00" y1="494.40" x2="274.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="26.40" x2="382.00" y2="26.40" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="310.00" y1="494.40" x2="310.00" y2="-81.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="-194.00" y1="-9.60" x2="382.00" y2="-9.60" stroke="#d1d5db" stroke-width="1" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="22.00" y1="206.40" x2="217.90" y2="206.40" stroke="#9ca3af" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="224.40,206.40 216.40,209.76 216.40,203.04" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<line x1="94.00" y1="242.40" x2="94.00" y2="46.50" stroke="#9ca3af" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="94.00,40.00 97.36,48.00 90.64,48.00" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<text x="222.40" y="198.40" font-size="14" fill="#6b7280" text-anchor="start" font-style="italic">x</text>
+<text x="103.00" y="46.00" font-size="14" fill="#6b7280" text-anchor="start" font-style="italic">y</text>
+<line x1="22.00" y1="203.40" x2="22.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="58.00" y1="203.40" x2="58.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="130.00" y1="203.40" x2="130.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="166.00" y1="203.40" x2="166.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="166.00" y="222.40" font-size="13" fill="#6b7280" text-anchor="middle">2</text>
+<line x1="202.00" y1="203.40" x2="202.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="202.00" y="222.40" font-size="13" fill="#6b7280" text-anchor="middle">3</text>
+<line x1="91.00" y1="242.40" x2="97.00" y2="242.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="91.00" y1="170.40" x2="97.00" y2="170.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="91.00" y1="134.40" x2="97.00" y2="134.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="87.00" y="138.90" font-size="13" fill="#6b7280" text-anchor="end">2</text>
+<line x1="91.00" y1="98.40" x2="97.00" y2="98.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="87.00" y="102.90" font-size="13" fill="#6b7280" text-anchor="end">3</text>
+<line x1="91.00" y1="62.40" x2="97.00" y2="62.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="88.00" y="221.40" font-size="13" fill="#6b7280" text-anchor="end">O</text>
+<polygon points="94.00,206.40 130.00,206.40 130.00,170.40 94.00,170.40" fill="#c0562c" fill-opacity="0.18" stroke="#c0562c" stroke-width="1.2"/>
+<line x1="94.00" y1="206.40" x2="120.50" y2="206.40" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="130.00,206.40 119.00,211.02 119.00,201.78" fill="#2563eb" stroke="none" stroke-width="1"/>
+<line x1="94.00" y1="206.40" x2="94.00" y2="179.90" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="94.00,170.40 98.62,181.40 89.38,181.40" fill="#16a34a" stroke="none" stroke-width="1"/>
+<text x="132.00" y="224.40" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">E₁</text>
+<text x="86.00" y="168.40" font-size="14" fill="#16a34a" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">E₂</text>
+<text x="119.20" y="272.40" font-size="14" fill="#333333" text-anchor="middle">표준기저 E₁, E₂</text>
+<text x="367.20" y="30.00" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">T(x, y) = (y, x)</text>
+<line x1="270.00" y1="242.40" x2="270.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="306.00" y1="242.40" x2="306.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="342.00" y1="242.40" x2="342.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="378.00" y1="242.40" x2="378.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="414.00" y1="242.40" x2="414.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="450.00" y1="242.40" x2="450.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="270.00" y1="242.40" x2="464.40" y2="242.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="270.00" y1="206.40" x2="464.40" y2="206.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="270.00" y1="170.40" x2="464.40" y2="170.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="270.00" y1="134.40" x2="464.40" y2="134.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="270.00" y1="98.40" x2="464.40" y2="98.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="270.00" y1="62.40" x2="464.40" y2="62.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="54.00" y1="422.40" x2="630.00" y2="422.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="126.00" y1="494.40" x2="126.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="54.00" y1="386.40" x2="630.00" y2="386.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="162.00" y1="494.40" x2="162.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="54.00" y1="350.40" x2="630.00" y2="350.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="198.00" y1="494.40" x2="198.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="54.00" y1="314.40" x2="630.00" y2="314.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="234.00" y1="494.40" x2="234.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="54.00" y1="278.40" x2="630.00" y2="278.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="270.00" y1="494.40" x2="270.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="54.00" y1="242.40" x2="630.00" y2="242.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="306.00" y1="494.40" x2="306.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="54.00" y1="206.40" x2="630.00" y2="206.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="342.00" y1="494.40" x2="342.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="54.00" y1="170.40" x2="630.00" y2="170.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="378.00" y1="494.40" x2="378.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="54.00" y1="134.40" x2="630.00" y2="134.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="414.00" y1="494.40" x2="414.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="54.00" y1="98.40" x2="630.00" y2="98.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="450.00" y1="494.40" x2="450.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="54.00" y1="62.40" x2="630.00" y2="62.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="486.00" y1="494.40" x2="486.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="54.00" y1="26.40" x2="630.00" y2="26.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="522.00" y1="494.40" x2="522.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="54.00" y1="-9.60" x2="630.00" y2="-9.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="558.00" y1="494.40" x2="558.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="270.00" y1="206.40" x2="465.90" y2="206.40" stroke="#9ca3af" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="472.40,206.40 464.40,209.76 464.40,203.04" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<line x1="342.00" y1="242.40" x2="342.00" y2="46.50" stroke="#9ca3af" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="342.00,40.00 345.36,48.00 338.64,48.00" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<text x="470.40" y="198.40" font-size="14" fill="#6b7280" text-anchor="start" font-style="italic">x</text>
+<text x="351.00" y="46.00" font-size="14" fill="#6b7280" text-anchor="start" font-style="italic">y</text>
+<line x1="270.00" y1="203.40" x2="270.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="306.00" y1="203.40" x2="306.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="378.00" y1="203.40" x2="378.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="414.00" y1="203.40" x2="414.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="414.00" y="222.40" font-size="13" fill="#6b7280" text-anchor="middle">2</text>
+<line x1="450.00" y1="203.40" x2="450.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="450.00" y="222.40" font-size="13" fill="#6b7280" text-anchor="middle">3</text>
+<line x1="339.00" y1="242.40" x2="345.00" y2="242.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="339.00" y1="170.40" x2="345.00" y2="170.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="339.00" y1="134.40" x2="345.00" y2="134.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="335.00" y="138.90" font-size="13" fill="#6b7280" text-anchor="end">2</text>
+<line x1="339.00" y1="98.40" x2="345.00" y2="98.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="335.00" y="102.90" font-size="13" fill="#6b7280" text-anchor="end">3</text>
+<line x1="339.00" y1="62.40" x2="345.00" y2="62.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="336.00" y="221.40" font-size="13" fill="#6b7280" text-anchor="end">O</text>
+<polygon points="342.00,206.40 342.00,170.40 378.00,170.40 378.00,206.40" fill="#c0562c" fill-opacity="0.18" stroke="#c0562c" stroke-width="1.2"/>
+<line x1="306.00" y1="242.40" x2="464.40" y2="84.00" stroke="#333333" stroke-width="1.2" stroke-dasharray="5 4" stroke-linecap="round" clip-path="url(#c2)"/>
+<text x="454.00" y="100.00" font-size="13" fill="#333333" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">y = x</text>
+<line x1="342.00" y1="206.40" x2="342.00" y2="179.90" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="342.00,170.40 346.62,181.40 337.38,181.40" fill="#2563eb" stroke="none" stroke-width="1"/>
+<line x1="342.00" y1="206.40" x2="368.50" y2="206.40" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="378.00,206.40 367.00,211.02 367.00,201.78" fill="#16a34a" stroke="none" stroke-width="1"/>
+<text x="334.00" y="164.40" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">T(E₁) = (0, 1)</text>
+<text x="376.00" y="236.40" font-size="13" fill="#16a34a" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">T(E₂) = (1, 0)</text>
+<text x="367.20" y="272.40" font-size="14" fill="#333333" text-anchor="middle">M = [ 0 1 ; 1 0 ]</text>
+<text x="367.20" y="292.40" font-size="13" fill="#6b7280" text-anchor="middle">직선 y = x 에 대한 반사</text>
+<text x="615.20" y="30.00" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">T(x, y) = (2x − y, x + 3y)</text>
+<line x1="518.00" y1="242.40" x2="518.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="554.00" y1="242.40" x2="554.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="590.00" y1="242.40" x2="590.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="626.00" y1="242.40" x2="626.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="662.00" y1="242.40" x2="662.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="698.00" y1="242.40" x2="698.00" y2="48.00" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="518.00" y1="242.40" x2="712.40" y2="242.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="518.00" y1="206.40" x2="712.40" y2="206.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="518.00" y1="170.40" x2="712.40" y2="170.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="518.00" y1="134.40" x2="712.40" y2="134.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="518.00" y1="98.40" x2="712.40" y2="98.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="518.00" y1="62.40" x2="712.40" y2="62.40" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="446.00" y1="1286.40" x2="-130.00" y2="-441.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="230.00" y1="1142.40" x2="1382.00" y2="566.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="518.00" y1="1250.40" x2="-58.00" y2="-477.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="194.00" y1="1034.40" x2="1346.00" y2="458.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="590.00" y1="1214.40" x2="14.00" y2="-513.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="158.00" y1="926.40" x2="1310.00" y2="350.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="662.00" y1="1178.40" x2="86.00" y2="-549.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="122.00" y1="818.40" x2="1274.00" y2="242.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="734.00" y1="1142.40" x2="158.00" y2="-585.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="86.00" y1="710.40" x2="1238.00" y2="134.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="806.00" y1="1106.40" x2="230.00" y2="-621.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="50.00" y1="602.40" x2="1202.00" y2="26.40" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="878.00" y1="1070.40" x2="302.00" y2="-657.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="14.00" y1="494.40" x2="1166.00" y2="-81.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="950.00" y1="1034.40" x2="374.00" y2="-693.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="-22.00" y1="386.40" x2="1130.00" y2="-189.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="1022.00" y1="998.40" x2="446.00" y2="-729.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="-58.00" y1="278.40" x2="1094.00" y2="-297.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="1094.00" y1="962.40" x2="518.00" y2="-765.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="-94.00" y1="170.40" x2="1058.00" y2="-405.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="1166.00" y1="926.40" x2="590.00" y2="-801.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="-130.00" y1="62.40" x2="1022.00" y2="-513.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="1238.00" y1="890.40" x2="662.00" y2="-837.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="-166.00" y1="-45.60" x2="986.00" y2="-621.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="1310.00" y1="854.40" x2="734.00" y2="-873.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="-202.00" y1="-153.60" x2="950.00" y2="-729.60" stroke="#f3b9a0" stroke-width="1" stroke-linecap="round" clip-path="url(#c3)"/>
+<line x1="518.00" y1="206.40" x2="713.90" y2="206.40" stroke="#9ca3af" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="720.40,206.40 712.40,209.76 712.40,203.04" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<line x1="590.00" y1="242.40" x2="590.00" y2="46.50" stroke="#9ca3af" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="590.00,40.00 593.36,48.00 586.64,48.00" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<text x="718.40" y="198.40" font-size="14" fill="#6b7280" text-anchor="start" font-style="italic">x</text>
+<text x="599.00" y="46.00" font-size="14" fill="#6b7280" text-anchor="start" font-style="italic">y</text>
+<line x1="518.00" y1="203.40" x2="518.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="554.00" y1="203.40" x2="554.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="626.00" y1="203.40" x2="626.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="662.00" y1="203.40" x2="662.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="662.00" y="222.40" font-size="13" fill="#6b7280" text-anchor="middle">2</text>
+<line x1="698.00" y1="203.40" x2="698.00" y2="209.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="698.00" y="222.40" font-size="13" fill="#6b7280" text-anchor="middle">3</text>
+<line x1="587.00" y1="242.40" x2="593.00" y2="242.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="587.00" y1="170.40" x2="593.00" y2="170.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="587.00" y1="134.40" x2="593.00" y2="134.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="583.00" y="138.90" font-size="13" fill="#6b7280" text-anchor="end">2</text>
+<line x1="587.00" y1="98.40" x2="593.00" y2="98.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="583.00" y="102.90" font-size="13" fill="#6b7280" text-anchor="end">3</text>
+<line x1="587.00" y1="62.40" x2="593.00" y2="62.40" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<text x="584.00" y="221.40" font-size="13" fill="#6b7280" text-anchor="end">O</text>
+<polygon points="590.00,206.40 662.00,170.40 626.00,62.40 554.00,98.40" fill="#c0562c" fill-opacity="0.18" stroke="#c0562c" stroke-width="1.2"/>
+<line x1="590.00" y1="206.40" x2="653.50" y2="174.65" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="662.00,170.40 654.23,179.45 650.10,171.19" fill="#2563eb" stroke="none" stroke-width="1"/>
+<line x1="590.00" y1="206.40" x2="557.00" y2="107.41" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="554.00,98.40 561.86,107.37 553.10,110.30" fill="#16a34a" stroke="none" stroke-width="1"/>
+<text x="670.00" y="184.40" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">T(E₁) = (2, 1)</text>
+<text x="562.00" y="118.40" font-size="13" fill="#16a34a" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">T(E₂) = (−1, 3)</text>
+<text x="615.20" y="272.40" font-size="14" fill="#333333" text-anchor="middle">M = [ 2 −1 ; 1 3 ]</text>
+<text x="615.20" y="292.40" font-size="13" fill="#6b7280" text-anchor="middle">정사각형 → 평행사변형</text>
+</svg>
