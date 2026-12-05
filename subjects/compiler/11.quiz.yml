@@ -1,0 +1,114 @@
+questions:
+  - id: q001
+    question: |
+      LR(1) 항목 하나씩을 가진 CLR 상태 넷이 있다. LALR 로 줄일 때 **한 상태로 합칠 수 있는** 짝은?
+
+      ```
+      P = { [B → x·y, a] }
+      Q = { [B → x·y, b/$] }
+      R = { [B → xy·, a] }
+      T = { [D → x·y, a] }
+      ```
+    choices:
+      - "P 와 Q"
+      - "P 와 R"
+      - "P 와 T"
+      - "R 과 T"
+    answer: 1
+    explanation: |
+      합치는 기준은 core(쉼표 앞의 생성규칙과 점 위치)다. P 와 Q 는 core 가 `B → x·y` 로 같으므로 합칠 수 있고,
+      합치면 `[B → x·y, a/b/$]` 가 된다.
+      P 와 R 은 점 위치가 달라 core 가 다르다. P 와 T 는 lookahead 가 a 로 같지만 규칙 왼쪽이 B 와 D 로 달라 core 가 다르다.
+      R 과 T 는 규칙도 점 위치도 다르다.
+    concept: core 가 같은 상태 합치기
+    difficulty: 1
+
+  - id: q002
+    question: |
+      어떤 문법의 CLR 상태가 15개다. 그 가운데 core 가 같은 상태끼리 묶으면 2개짜리 묶음이 둘, 3개짜리 묶음이 하나 나오고,
+      나머지 상태는 core 를 공유하는 상태가 없다. LALR 상태는 몇 개인가?
+    choices:
+      - "10"
+      - "11"
+      - "12"
+      - "13"
+    answer: 2
+    explanation: |
+      2개짜리 묶음은 하나로 합쳐지며 상태가 1개씩 줄고, 3개짜리 묶음은 하나로 합쳐지며 2개가 준다.
+      줄어드는 수는 1 + 1 + 2 = 4 이므로 15 − 4 = 11 이다.
+      12 는 3개짜리 묶음도 1개만 준다고 센 값이고, 13 은 3개짜리 묶음만 줄이고 2개짜리 두 묶음은 줄이지 않은 값(15 − 2), 10 은 하나를 더 뺀 값이다.
+    concept: LALR 상태 수
+    difficulty: 2
+
+  - id: q003
+    question: |
+      문법 `S → C C`, `C → c C | d` 의 CLR 파싱표에서 3행과 6행이 다음과 같다. 두 상태를 합친 LALR 파싱표의 36행 c 칸과 d 칸은?
+      (CLR 에서 4행과 7행은 47 로, 8행과 9행은 89 로 합친다)
+
+      ```
+      행 |  c    d    $  |  C
+      3  |  S3   S4      |  8
+      6  |  S6   S7      |  9
+      ```
+    choices:
+      - "c 칸 S3, d 칸 S4"
+      - "c 칸 S3/S6 충돌, d 칸 S4/S7 충돌"
+      - "c 칸 S36, d 칸 S47"
+      - "c 칸 S6, d 칸 S7"
+    answer: 3
+    explanation: |
+      합친 행은 두 행을 칸별로 겹쳐 쓰고, shift 대상도 합친 상태 이름으로 바꾼다. S3 과 S6 은 모두 S36 이 되고,
+      S4 와 S7 은 모두 S47 이 된다. C 칸의 goto 도 89 가 된다.
+      shift 대상이 합쳐진 상태를 가리키므로 충돌이 아니다. 한쪽 행의 값만 남기는 것(S3·S4 또는 S6·S7)은 상태 이름을 바꾸지 않은 잘못이다.
+    concept: LALR 파싱표 만들기
+    difficulty: 2
+
+  - id: q004
+    question: |
+      문법 `1) S → C C`, `2) C → c C`, `3) C → d` 의 LALR 파싱표로 입력 `dcd` 를 끝까지 분석한다.
+      reduce 에 쓰이는 규칙 번호를 순서대로 적은 것은?
+    choices:
+      - "3, 2, 3, 1"
+      - "3, 3, 2, 1"
+      - "2, 3, 3, 1"
+      - "3, 3, 1, 2"
+    answer: 2
+    explanation: |
+      첫 `d` 를 shift 하고 다음 입력 `c` 에서 r3 으로 C 를 만든다(상태 2). 이어서 `c`, `d` 를 shift 하고,
+      입력 `$` 에서 r3(`C → d`), r2(`C → cC`) 로 두 번째 C 를 만든 뒤 r1(`S → CC`) 로 끝난다. 그래서 3, 3, 2, 1 이다.
+      3, 2, 3, 1 은 `cdd` 의 순서다. 상향식 분석은 오른쪽 C 를 다 만든 뒤에야 `S → CC` 로 줄이므로 1 이 마지막이어야 하고,
+      `c` 를 묶는 r2 는 그 안의 `d` 를 먼저 C 로 만든 다음에 온다.
+    concept: LALR 구문분석
+    difficulty: 2
+
+  - id: q005
+    question: |
+      문법 `S → C C`, `C → c C | d` 에 문장이 아닌 입력 `cd` 를 넣는다. CLR 표와 LALR 표의 동작을 옳게 비교한 것은?
+    choices:
+      - "두 표 모두 reduce 없이 같은 곳에서 오류를 낸다."
+      - "CLR 은 reduce 없이 오류를 내고, LALR 은 reduce 를 두 번 한 뒤 오류를 낸다."
+      - "LALR 은 오류를 찾지 못하고 입력을 수락한다."
+      - "LALR 은 `$` 를 shift 한 뒤에야 오류를 낸다."
+    answer: 2
+    explanation: |
+      CLR 에서는 `0 c 3 d 4` 에서 입력이 `$` 인데 I4 의 lookahead 는 c, d 뿐이라 곧바로 오류다.
+      LALR 의 47행은 I4 와 I7 을 합쳐 `$` 칸에도 r3 이 있으므로 r3(`C → d`), r2(`C → cC`) 를 한 뒤 상태 2 에서 `$` 를 보고 오류를 낸다.
+      LALR 은 오류를 늦게 알릴 수는 있지만 놓치지 않으며, 틀린 기호를 shift 하기 전에 멈춘다.
+    concept: LALR 의 오류 발견 시점
+    difficulty: 3
+
+  - id: q006
+    question: |
+      SLR, CLR, LALR 에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "LALR 의 상태 수는 같은 문법의 SLR 상태 수와 같다."
+      - "LALR 표에서 reduce 가 들어가는 칸은 SLR 표에서 같은 reduce 가 들어가는 칸과 같거나 그 일부다."
+      - "CLR 에 충돌이 없는 문법을 LALR 로 합치면 shift/reduce 충돌이 새로 생길 수 있다."
+      - "YACC 와 Bison 은 LALR 방식의 구문분석기를 만든다."
+    answer: 3
+    explanation: |
+      합칠 때 새로 생길 수 있는 충돌은 reduce/reduce 뿐이다. 합친 상태에 shift/reduce 충돌이 있다면 같은 core 의 shift 항목과 reduce 항목이
+      합치기 전 CLR 상태 하나에 이미 함께 있었다는 뜻이라, CLR 에서도 충돌이 있었어야 한다.
+      나머지는 옳다. LALR 은 LR(0) 상태와 같은 수의 상태를 갖고, LALR 의 lookahead 는 FOLLOW 의 부분집합이며, YACC·Bison 은 LALR(1) 파서를 만든다.
+    concept: SLR·CLR·LALR 비교
+    difficulty: 2

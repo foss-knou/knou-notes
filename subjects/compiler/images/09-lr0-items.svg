@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 345" width="760" height="345" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker><marker id="ahc0562c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0562c"/></marker><marker id="ah2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ah16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ah999999" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#999999"/></marker></defs>
+<rect x="0" y="0" width="760" height="345" rx="12" fill="#ffffff"/>
+<rect x="15" y="120" width="150" height="110" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="15" y1="144" x2="165" y2="144" stroke="#333" stroke-width="1"/>
+<text x="25.0" y="132.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">I0</text>
+<text x="25.0" y="156.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[E' → ·E]</text>
+<text x="25.0" y="176.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[E → ·E+T]</text>
+<text x="25.0" y="196.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[E → ·T]</text>
+<text x="25.0" y="216.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[T → ·id]</text>
+<rect x="235" y="30" width="150" height="70" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="235" y1="54" x2="385" y2="54" stroke="#333" stroke-width="1"/>
+<text x="245.0" y="42.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">I1</text>
+<text x="245.0" y="66.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[E' → E·]</text>
+<text x="245.0" y="86.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[E → E·+T]</text>
+<rect x="235" y="170" width="150" height="50" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="235" y1="194" x2="385" y2="194" stroke="#333" stroke-width="1"/>
+<text x="245.0" y="182.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">I2</text>
+<text x="245.0" y="206.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[E → T·]</text>
+<rect x="235" y="280" width="150" height="50" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="235" y1="304" x2="385" y2="304" stroke="#333" stroke-width="1"/>
+<text x="245.0" y="292.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">I3</text>
+<text x="245.0" y="316.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[T → id·]</text>
+<rect x="445" y="30" width="150" height="70" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="445" y1="54" x2="595" y2="54" stroke="#333" stroke-width="1"/>
+<text x="455.0" y="42.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">I4</text>
+<text x="455.0" y="66.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[E → E+·T]</text>
+<text x="455.0" y="86.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[T → ·id]</text>
+<rect x="640" y="30" width="110" height="50" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="640" y1="54" x2="750" y2="54" stroke="#333" stroke-width="1"/>
+<text x="650.0" y="42.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">I5</text>
+<text x="650.0" y="66.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[E → E+T·]</text>
+<line x1="165.0" y1="142.0" x2="234.0" y2="72.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="192.0" y="97.0" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#333" stroke="#ffffff" stroke-width="4" paint-order="stroke">E</text>
+<line x1="165.0" y1="180.5" x2="234.0" y2="195.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="200.0" y="175.8" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#333" stroke="#ffffff" stroke-width="4" paint-order="stroke">T</text>
+<line x1="165.0" y1="213.5" x2="234.0" y2="305.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="200.0" y="247.2" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#333" stroke="#ffffff" stroke-width="4" paint-order="stroke">id</text>
+<line x1="385.0" y1="65.0" x2="444.0" y2="65.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="415.0" y="53.0" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#333" stroke="#ffffff" stroke-width="4" paint-order="stroke">+</text>
+<line x1="595.0" y1="65.0" x2="639.0" y2="55.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="617.5" y="53.0" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#333" stroke="#ffffff" stroke-width="4" paint-order="stroke">T</text>
+<line x1="485.0" y1="100.0" x2="386.0" y2="305.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="449.0" y="202.5" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#333" stroke="#ffffff" stroke-width="4" paint-order="stroke">id</text>
+<text x="490.0" y="200.0" font-size="13" text-anchor="start" fill="#c0562c" font-weight="normal" dominant-baseline="central">I4 에서 id → I3 과 같은 집합</text>
+<text x="490.0" y="220.0" font-size="13" text-anchor="start" fill="#c0562c" font-weight="normal" dominant-baseline="central">이라 새 번호를 주지 않는다</text>
+</svg>

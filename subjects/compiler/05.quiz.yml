@@ -1,0 +1,118 @@
+questions:
+  - id: q001
+    question: |
+      다음 문장은 몇 개의 토큰으로 분리되는가?
+
+      ```
+      FOR I := 1 TO N DO S := S + I ;
+      ```
+    choices:
+      - "11개"
+      - "12개"
+      - "13개"
+      - "15개"
+    answer: 3
+    explanation: |
+      `FOR` | `I` | `:=` | `1` | `TO` | `N` | `DO` | `S` | `:=` | `S` | `+` | `I` | `;` 로 13개다.
+      예약어 3(FOR, TO, DO), 식별자 5(I, N, S, S, I), 상수 1, 연산자 3(:=, :=, +), 구분자 1이다.
+      `:=` 두 개를 각각 둘로 나누면 15개가 되고, 다시 나온 S·I 를 한 번만 세면 11개가 된다.
+    concept: 토큰 분리
+    difficulty: 1
+
+  - id: q002
+    question: |
+      토큰번호가 식별자 1, 상수 2, `:=` 3, `+` 4, `*` 5, `;` 6 이고, 식별자와 상수는 기호표를 따로 쓰며 위치는 0부터 나온 순서대로 준다.
+      문장 `X := Y * 3 + X ;` 를 (토큰번호, 토큰값)의 열로 바르게 나타낸 것은? (연산자·구분자의 토큰값은 0)
+    choices:
+      - "(1,0) (3,0) (1,1) (5,0) (2,0) (4,0) (1,0) (6,0)"
+      - "(1,0) (3,0) (1,1) (5,0) (2,0) (4,0) (1,2) (6,0)"
+      - "(1,0) (3,0) (1,1) (4,0) (2,0) (5,0) (1,0) (6,0)"
+      - "(1,0) (3,0) (1,1) (5,0) (2,2) (4,0) (1,0) (6,0)"
+    answer: 1
+    explanation: |
+      X 는 식별자표 0번, Y 는 1번, 상수 3 은 상수표 0번이다. 두 번째 X 는 다시 등록하지 않고 같은 (1,0) 을 쓴다.
+      두 번째 보기는 X 를 새로 등록했고, 세 번째 보기는 `*`(5)와 `+`(4)의 번호를 뒤바꿨다.
+      네 번째 보기는 상수를 식별자와 같은 표에 이어 붙인 것처럼 위치 2 를 주었다.
+    concept: 토큰번호와 토큰값
+    difficulty: 2
+
+  - id: q003
+    question: |
+      다음 LEX 규칙(위에서부터 차례로)으로 입력 `ifx if 12` 를 처리할 때 반환되는 토큰을 차례로 쓴 것은?
+
+      ```
+      if          return(TIF);
+      [a-z]+      return(TID);
+      [0-9]+      return(TNUM);
+      [ \t\n]     ;
+      ```
+    choices:
+      - "TIF TID TIF TNUM"
+      - "TID TIF TNUM"
+      - "TIF TIF TNUM"
+      - "TID TID TNUM"
+    answer: 2
+    explanation: |
+      `ifx` 는 if 규칙이 2글자, `[a-z]+` 가 3글자로 일치하므로 더 긴 TID 다.
+      `if` 는 두 규칙이 똑같이 2글자이므로 먼저 나온 TIF 다. 공백은 수행코드가 `;` 뿐이라 반환하지 않는다. `12` 는 TNUM 이다.
+      `ifx` 를 `if` 와 `x` 로 끊은 것이 첫 보기, 길이가 같을 때 순서를 무시한 것이 넷째 보기다.
+    concept: LEX 규칙 선택
+    difficulty: 2
+
+  - id: q004
+    question: |
+      LEX 입력 파일의 구성 순서로 옳은 것은?
+    choices:
+      - "변환규칙 부분 → %% → 정의 부분 → %% → 사용자 부프로그램 부분"
+      - "정의 부분 → %% → 사용자 부프로그램 부분 → %% → 변환규칙 부분"
+      - "정의 부분 → %% → 변환규칙 부분 → %% → 사용자 부프로그램 부분"
+      - "사용자 부프로그램 부분 → %% → 정의 부분 → %% → 변환규칙 부분"
+    answer: 3
+    explanation: |
+      LEX 입력은 정의 부분, 변환규칙 부분(정규표현과 수행코드), 사용자 부프로그램 부분 순서이고 사이를 `%%` 로 나눈다.
+      변환규칙 부분이 가운데에 와야 하며, 첫 `%%` 는 규칙의 시작을 알리므로 생략할 수 없다.
+    concept: LEX 입력 형식
+    difficulty: 1
+
+  - id: q005
+    question: |
+      LEX 규칙 `[a-z]+  printf("%c%d", yytext[yyleng-1], yyleng);` 이 있을 때 입력 `scanner` 에 대한 출력은?
+    choices:
+      - "s7"
+      - "r7"
+      - "e7"
+      - "r6"
+    answer: 2
+    explanation: |
+      `[a-z]+` 가 `scanner` 전체와 일치하므로 yytext 는 `scanner`, yyleng 은 7이다.
+      `yytext[yyleng-1]` 은 `yytext[6]`, 곧 0번부터 센 일곱째 글자 `r` 이다. 출력은 `r7` 이다.
+      `yytext[0]` 으로 착각하면 `s`, 한 칸 앞인 `yytext[5]` 를 보면 `e` 가 되고, `yyleng` 을 6으로 잘못 세면 `r6` 처럼 숫자가 틀린다.
+    concept: yytext와 yyleng
+    difficulty: 2
+
+  - id: q006
+    question: |
+      다음 WordCount 규칙에 입력 `hi there` 줄바꿈 `ok` 줄바꿈 (두 줄 모두 끝에 줄바꿈 있음)을 주었다.
+      lineCount 는 1, 나머지는 0에서 시작하고 출력 순서는 lineCount wordCount charCount 다. 출력은?
+
+      ```
+      word   [^ \t\n]+
+      eol    \n
+      %%
+      {word}   { wordCount++; charCount += yyleng; }
+      {eol}    { charCount++; lineCount++; }
+      .        charCount++;
+      ```
+    choices:
+      - "2 3 12"
+      - "3 3 12"
+      - "3 3 10"
+      - "2 3 10"
+    answer: 2
+    explanation: |
+      단어는 hi, there, ok 로 wordCount 3 이다.
+      charCount 는 단어 글자 2 + 5 + 2 = 9, 공백 1, 줄바꿈 2 를 더해 12 다.
+      줄바꿈이 두 번 일치하므로 lineCount 는 1 + 2 = 3 이다.
+      lineCount 가 1에서 시작한다는 점을 놓치면 2, 줄바꿈을 글자로 세지 않으면 charCount 가 10 이 된다.
+    concept: LEX 수행코드
+    difficulty: 3
