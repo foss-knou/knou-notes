@@ -1,0 +1,109 @@
+questions:
+  - id: q001
+    question: |
+      문법 `S → A B`, `A → a`, `B → b` 로 입력 `ab` 를 Bottom-up(shift-reduce) 분석한다. reduce 에 쓰는 규칙을 쓰는 순서대로 적은 것은?
+    choices:
+      - "A → a, B → b, S → A B"
+      - "S → A B, A → a, B → b"
+      - "S → A B, B → b, A → a"
+      - "B → b, A → a, S → A B"
+    answer: 1
+    explanation: |
+      a 를 shift 하고 A → a 로 reduce, b 를 shift 하고 B → b 로 reduce, 스택의 A B 를 S → A B 로 reduce 한다.
+      이 순서는 우단유도 S ⇒ A B ⇒ A b ⇒ a b 에 쓴 규칙(S → A B, B → b, A → a)을 거꾸로 읽은 것이다. Bottom-up 은 우단유도의 역순을 만든다.
+      2번은 좌단유도 순서이고, 3번은 우단유도를 뒤집지 않은 순서다. 4번은 좌단유도의 역순인데, Bottom-up 은 왼쪽 입력부터 읽으므로 B 보다 A 를 먼저 reduce 한다.
+    concept: Bottom-up과 우단유도
+    difficulty: 2
+
+  - id: q002
+    question: |
+      ring sum `{x, ε} ⊕ {y, ε} ⊕ {z}` 의 값은?
+    choices:
+      - "{x, y, z, ε}"
+      - "{x, y, z}"
+      - "{x, ε}"
+      - "{x, y}"
+    answer: 2
+    explanation: |
+      앞 집합에 ε이 있으면 ε을 빼고 뒤 집합을 합친다. `{x, ε} ⊕ {y, ε}` = {x, y, ε} 이다.
+      다시 ε이 있으니 ε을 빼고 {z}를 합쳐 {x, y, z} 가 된다. 마지막 {z}에 ε이 없으므로 결과에도 ε이 남지 않는다.
+      {x, ε}는 ε이 있는데도 뒤를 합치지 않은 것이고, {x, y}는 마지막 {z}를 빠뜨린 것이다.
+    concept: ring sum
+    difficulty: 1
+
+  - id: q003
+    question: |
+      아래 문법에서 FIRST(S) 는?
+
+      ```
+      S → A B c
+      A → a | ε
+      B → b | ε
+      ```
+    choices:
+      - "{a}"
+      - "{a, b}"
+      - "{a, b, c}"
+      - "{a, b, c, ε}"
+    answer: 3
+    explanation: |
+      FIRST(S) = FIRST(A) ⊕ FIRST(B) ⊕ FIRST(c) = {a, ε} ⊕ {b, ε} ⊕ {c} = {a, b, c} 이다.
+      A와 B가 모두 사라질 수 있으므로 c가 맨 앞에 올 수도 있다. 하지만 c는 사라지지 않으니 S는 ε을 만들지 못한다.
+      {a}나 {a, b}는 ε으로 사라지는 기호 뒤를 보지 않은 것이고, ε을 넣은 보기는 c가 반드시 남는다는 점을 놓쳤다.
+    concept: FIRST
+    difficulty: 2
+
+  - id: q004
+    question: |
+      아래 문법에서 FOLLOW(B) 는? (S가 시작기호)
+
+      ```
+      S → a B C
+      B → b B | ε
+      C → c | ε
+      ```
+    choices:
+      - "{c}"
+      - "{b, c, $}"
+      - "{c, $}"
+      - "{c, ε, $}"
+    answer: 3
+    explanation: |
+      `S → aBC` 에서 B 뒤는 C다. FIRST(C) − {ε} = {c} 를 넣는다.
+      C가 ε으로 사라질 수 있으므로 FOLLOW(S) = {$} 도 넣는다. `B → bB` 는 FOLLOW(B)를 자기 자신에게 넣을 뿐이라 새로 더하는 것이 없다.
+      그래서 {c, $} 이다. b는 B 바로 뒤가 아니라 B가 만드는 문자열의 맨 앞(FIRST)이고, ε은 FOLLOW에 넣지 않는다.
+    concept: FOLLOW
+    difficulty: 2
+
+  - id: q005
+    question: |
+      문법 `E → E + T | T`, `T → id` 로 `id + id + id` 를 shift-reduce 분석한다.
+      스택이 `$E+id`, 남은 입력이 `+id$` 일 때 이어지는 두 행동은?
+    choices:
+      - "shift +, shift id"
+      - "reduce T → id, reduce E → E + T"
+      - "reduce T → id, shift +"
+      - "reduce E → id, reduce E → E + E"
+    answer: 2
+    explanation: |
+      top의 id가 handle이라 먼저 `T → id` 로 reduce 해 `$E+T` 가 된다. 이제 top 쪽 `E+T` 가 `E → E + T` 의 오른쪽이라 reduce 해 `$E` 로 만든 뒤에야 다음 +를 shift 한다.
+      `$E+T` 에서 +를 shift 하면 `E+T+…` 는 어떤 규칙으로도 묶이지 않아 결국 오류가 난다.
+      id를 reduce 하지 않고 shift 하는 것도 마찬가지로 막힌다. `E → id`, `E → E + E` 는 이 문법에 없는 규칙이다.
+    concept: shift-reduce 구문분석
+    difficulty: 2
+
+  - id: q006
+    question: |
+      문법 `S → aSb | c` 의 우단유도 `S ⇒ aSb ⇒ aaSbb ⇒ aacbb` 에서, 우문장 형태 `aaSbb` 의 handle 은?
+    choices:
+      - "aS"
+      - "Sb"
+      - "aaSbb 전체"
+      - "가운데의 aSb"
+    answer: 4
+    explanation: |
+      handle은 우단유도의 한 걸음 `αAw ⇒ αβw` 에서 새로 생긴 β다. `aSb ⇒ aaSbb` 걸음에서 가운데 S가 aSb로 바뀌었으므로,
+      `aaSbb` 의 2~4번째 기호인 aSb가 handle이다. 이것을 S로 reduce 하면 앞 줄 aSb로 돌아간다.
+      aS, Sb는 어떤 규칙의 오른쪽도 아니다. aaSbb 전체도 규칙 오른쪽이 아니라 한 번에 reduce 할 수 없다.
+    concept: handle
+    difficulty: 2

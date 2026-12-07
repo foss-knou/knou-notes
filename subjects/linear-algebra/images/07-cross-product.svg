@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" width="640" height="540" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+
+<rect x="0" y="0" width="640" height="540" rx="12" ry="12" fill="#ffffff"/>
+<line x1="354.20" y1="270.96" x2="229.19" y2="377.10" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="224.23,381.31 228.16,373.57 232.51,378.69" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<text x="215.09" y="394.07" font-size="14" fill="#6b7280" text-anchor="middle" font-style="italic">x</text>
+<circle cx="347.36" cy="276.77" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="333.68" cy="288.38" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="306.32" cy="311.62" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="292.64" cy="323.23" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="278.96" cy="334.85" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="265.28" cy="346.46" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="251.60" cy="358.08" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="237.92" cy="369.69" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="224.23" cy="381.31" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<line x1="207.24" y1="287.32" x2="482.69" y2="318.30" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="489.14,319.02 480.82,321.47 481.57,314.79" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<text x="501.07" y="325.37" font-size="14" fill="#6b7280" text-anchor="middle" font-style="italic">y</text>
+<circle cx="207.24" cy="287.32" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="244.82" cy="291.54" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="282.41" cy="295.77" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="357.59" cy="304.23" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="395.18" cy="308.46" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="432.76" cy="312.68" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="470.35" cy="316.91" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<line x1="320.00" y1="414.13" x2="320.00" y2="78.25" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="320.00,71.75 323.36,79.75 316.64,79.75" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<text x="320.00" y="64.75" font-size="14" fill="#6b7280" text-anchor="middle" font-style="italic">z</text>
+<circle cx="320.00" cy="414.13" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="320.00" cy="376.08" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="320.00" cy="338.04" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="320.00" cy="261.96" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="320.00" cy="223.92" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="320.00" cy="185.87" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="320.00" cy="147.83" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="320.00" cy="109.79" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<circle cx="320.00" cy="71.75" r="1.6" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<polygon points="320.00,300.00 330.23,403.54 429.31,427.84 419.08,324.30" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="1" stroke-dasharray="5 4"/>
+<polyline points="327.23,350.98 328.84,350.31 330.44,349.59 332.04,348.83 333.62,348.02 335.19,347.16 336.74,346.25 338.28,345.31 339.80,344.31 341.30,343.28 342.78,342.20 344.24,341.08 345.67,339.92 347.08,338.73 348.46,337.49 349.82,336.22 351.15,334.91 352.44,333.57 353.71,332.20 354.94,330.80 356.14,329.36 357.30,327.90 358.43,326.41 359.52,324.90 360.57,323.36 361.58,321.80 362.55,320.21 363.49,318.61 364.37,316.99 365.22,315.35" fill="none" stroke="#c0562c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="364.37" y1="316.99" x2="362.66" y2="320.41" stroke="#c0562c" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="366.02,313.70 365.37,323.44 358.61,320.06" fill="#c0562c" stroke="none" stroke-width="1"/>
+<line x1="320.00" y1="300.00" x2="170.86" y2="177.68" stroke="#16a34a" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="162.74,171.02 175.21,174.74 168.82,182.53" fill="#16a34a" stroke="none" stroke-width="1"/>
+<line x1="320.00" y1="300.00" x2="329.19" y2="393.09" stroke="#333333" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="330.23,403.54 324.03,392.10 334.06,391.11" fill="#333333" stroke="none" stroke-width="1"/>
+<line x1="320.00" y1="300.00" x2="408.88" y2="321.80" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="419.08,324.30 406.23,326.33 408.63,316.54" fill="#2563eb" stroke="none" stroke-width="1"/>
+<polyline points="308.30,290.40 310.34,311.11 322.05,320.71" fill="none" stroke="#333333" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="308.30,290.40 327.10,295.01 338.80,304.61" fill="none" stroke="#333333" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="172.74" y="169.02" font-size="14" fill="#16a34a" text-anchor="start" font-weight="bold">A × B = (6, −2, 5)</text>
+<text x="320.23" y="409.54" font-size="14" fill="#333333" text-anchor="end" font-weight="bold">A = (2, 1, −2)</text>
+<text x="411.08" y="350.30" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">B = (1, 3, 0)</text>
+<text x="441.31" y="423.84" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">평행사변형 넓이</text>
+<text x="441.31" y="441.84" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">= ‖A × B‖ = √65</text>
+<text x="24.00" y="494.00" font-size="14" fill="#333333" text-anchor="start">A 에서 B 쪽으로 오른손 네 손가락을 감으면 엄지가 A × B 방향이다.</text>
+<text x="24.00" y="516.00" font-size="14" fill="#333333" text-anchor="start">A × B 는 A, B 와 모두 수직이고, 순서를 바꾼 B × A 는 반대 방향이다.</text>
+</svg>

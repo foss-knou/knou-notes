@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 355" width="560" height="355" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker><marker id="ahc0562c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0562c"/></marker><marker id="ah2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ah16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ah999999" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#999999"/></marker></defs>
+<rect x="0" y="0" width="560" height="355" rx="12" fill="#ffffff"/>
+<rect x="170" y="30" width="230" height="70" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="170" y1="54" x2="400" y2="54" stroke="#333" stroke-width="1"/>
+<text x="180.0" y="42.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">B1</text>
+<text x="180.0" y="66.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">(1) S := 0</text>
+<text x="180.0" y="86.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">(2) i := 1</text>
+<rect x="170" y="150" width="230" height="130" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="170" y1="174" x2="400" y2="174" stroke="#333" stroke-width="1"/>
+<text x="180.0" y="162.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">B2</text>
+<text x="180.0" y="186.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">(3) T1 := K * M</text>
+<text x="180.0" y="206.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">(4) T2 := 8 * i</text>
+<text x="180.0" y="226.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">(5) S := S + T1 + T2</text>
+<text x="180.0" y="246.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">(6) i := i + 1</text>
+<text x="180.0" y="266.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">(7) if i ≤ 100 then goto (3)</text>
+<text x="155.0" y="60.0" font-size="14" text-anchor="end" fill="#2563eb" font-weight="normal" dominant-baseline="central">루프 앞</text>
+<text x="155.0" y="210.0" font-size="14" text-anchor="end" fill="#2563eb" font-weight="normal" dominant-baseline="central">루프 본체</text>
+<line x1="285.0" y1="100.0" x2="285.0" y2="149.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M400,265 C470,265 470,165 401,165" fill="none" stroke="#c0562c" stroke-width="1.5" marker-end="url(#ahc0562c)"/>
+<text x="470.0" y="215.0" font-size="14" text-anchor="start" fill="#c0562c" font-weight="normal" dominant-baseline="central">i ≤ 100</text>
+<text x="470.0" y="235.0" font-size="14" text-anchor="start" fill="#c0562c" font-weight="normal" dominant-baseline="central">(3) 으로</text>
+<line x1="285.0" y1="280.0" x2="285.0" y2="320.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="285.0" y="335.0" font-size="14" text-anchor="middle" fill="#333" font-weight="normal" dominant-baseline="central">루프 밖</text>
+<text x="295.0" y="300.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">i &gt; 100</text>
+</svg>

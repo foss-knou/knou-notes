@@ -1,0 +1,123 @@
+questions:
+  - id: q001
+    question: |
+      다음 생성규칙 가운데 type 2(Context-free)에는 맞지만 type 3(정규문법)에는 맞지 **않는** 것은?
+      (대문자는 논터미널, 소문자는 터미널)
+    choices:
+      - "A → aB"
+      - "A → a"
+      - "A → aBb"
+      - "AB → aB"
+    answer: 3
+    explanation: |
+      type 2는 왼쪽이 논터미널 하나이기만 하면 된다. type 3은 오른쪽이 `t` 나 `tB` 꼴이어야 해서 논터미널이 맨 끝에만 올 수 있다.
+      `A → aBb` 는 논터미널 B 뒤에 터미널 b가 있으므로 type 3이 아니고 type 2다.
+      `A → aB`, `A → a` 는 type 3 모양이다. `AB → aB` 는 왼쪽이 기호 둘이라 type 2도 아니다(길이가 줄지 않으므로 type 1).
+    concept: 촘스키 계층
+    difficulty: 1
+
+  - id: q002
+    question: |
+      아래 문법으로 문장 `acbb` 를 만들 때 **우파스**는?
+
+      ```
+      1) S → aSB
+      2) S → c
+      3) B → bB
+      4) B → b
+      ```
+    choices:
+      - "1 2 3 4"
+      - "1 3 4 2"
+      - "2 4 3 1"
+      - "4 3 2 1"
+    answer: 3
+    explanation: |
+      우단유도는 S ⇒ aSB(1) ⇒ aSbB(3) ⇒ aSbb(4) ⇒ acbb(2) 이다. 쓴 번호는 1 3 4 2 이고,
+      우파스는 이것을 거꾸로 적은 2 4 3 1 이다.
+      1 2 3 4 는 좌단유도(S ⇒ aSB ⇒ acB ⇒ acbB ⇒ acbb)의 번호인 좌파스다.
+      1 3 4 2 는 우단유도 번호를 뒤집지 않은 것이고, 4 3 2 1 은 좌파스를 뒤집은 것이라 둘 다 우파스가 아니다.
+    concept: 좌파스와 우파스
+    difficulty: 2
+
+  - id: q003
+    question: |
+      문법의 모호성에 대한 설명으로 옳은 것은?
+    choices:
+      - "어떤 문장에 대해 좌단유도와 우단유도가 서로 다르면 그 문법은 모호하다."
+      - "어떤 문장에 대해 서로 다른 좌단유도가 둘 이상 있으면 그 문법은 모호하다."
+      - "모호한 문법은 left-factoring을 하면 모호하지 않게 된다."
+      - "유도트리가 하나뿐인 문장도 좌단유도는 여러 가지일 수 있다."
+    answer: 2
+    explanation: |
+      유도트리 하나에는 좌단유도가 정확히 하나 대응한다. 그래서 유도트리가 둘 이상인 것과 좌단유도가 둘 이상인 것은 같은 말이고, 이것이 모호성이다.
+      좌단유도와 우단유도가 다른 것은 같은 트리를 다른 순서로 적었을 뿐이라 모호성이 아니다.
+      모호성은 연산자 우선순위와 결합법칙을 넣은 문법으로 고친다. left-factoring은 공통 prefix를 묶는 기법이다.
+      트리가 하나면 좌단유도도 하나뿐이다.
+    concept: 모호한 문법
+    difficulty: 2
+
+  - id: q004
+    question: |
+      아래 문법(S가 시작기호)에서 불필요한 생성규칙을 모두 지운 결과는?
+
+      ```
+      S → aB | bC
+      B → b
+      C → cC
+      D → d
+      ```
+    choices:
+      - "S → aB, B → b"
+      - "S → aB ∣ bC, B → b"
+      - "S → aB, B → b, D → d"
+      - "S → bC, C → cC"
+    answer: 1
+    explanation: |
+      먼저 생성 불가를 찾는다. B → b, D → d 로 B, D가 표시되고, S → aB 로 S가 표시된다. C는 C → cC 뿐이라 끝내 터미널 문자열을 만들지 못한다.
+      C가 든 S → bC 와 C → cC 를 지운다.
+      다음으로 도달 불가를 찾는다. S에서 B에는 닿지만 D에는 닿지 않으므로 D → d 를 지운다. 남는 것은 S → aB, B → b 다.
+      S → bC 를 남긴 보기는 생성 불가를 놓쳤고, D → d 를 남긴 보기는 도달 불가를 놓쳤다.
+    concept: 불필요한 생성규칙 제거
+    difficulty: 2
+
+  - id: q005
+    question: |
+      `A → Ac | Ad | e` 에서 left-recursion 을 없앤 결과로 옳은 것은?
+    choices:
+      - "A → cA' ∣ dA', A' → eA' ∣ ε"
+      - "A → eA', A' → cA' ∣ dA'"
+      - "A → A'e, A' → cA' ∣ dA' ∣ ε"
+      - "A → eA', A' → cA' ∣ dA' ∣ ε"
+    answer: 4
+    explanation: |
+      `A → Aα₁ | Aα₂ | β` 는 `A → βA'`, `A' → α₁A' | α₂A' | ε` 로 바꾼다. 여기서 α₁ = c, α₂ = d, β = e 다.
+      첫 보기는 α와 β의 자리를 바꿨다. 둘째 보기는 A'에 ε이 없어 반복을 끝낼 수 없다.
+      셋째 보기는 e가 맨 뒤로 가서 `ce`, `dce` 처럼 원래 문법이 만들지 않는 문자열을 만든다. 원래 문법의 문장은 늘 e로 시작한다.
+    concept: left-recursion 제거
+    difficulty: 1
+
+  - id: q006
+    question: |
+      아래 PDA에 입력 `xxyyy` 를 넣었다. 시작 상태는 p, 스택에는 처음에 z만 있고, 종결 상태는 f다. 결과는?
+
+      ```
+      δ(p, x, z) = {(p, xz)}
+      δ(p, x, x) = {(p, xx)}
+      δ(p, y, x) = {(r, ε)}
+      δ(r, y, x) = {(r, ε)}
+      δ(r, ε, z) = {(f, z)}
+      ```
+    choices:
+      - "입력을 모두 읽고 f에 도달해 인식한다."
+      - "마지막 y 하나가 남은 채 더 움직일 전이가 없어 인식하지 못한다."
+      - "스택이 비어서 인식한다."
+      - "셋째 y를 읽을 때 스택 top이 x라서 계속 읽고 인식한다."
+    answer: 2
+    explanation: |
+      (p, xxyyy, z) → (p, xyyy, xz) → (p, yyy, xxz) → (r, yy, xz) → (r, y, z) 까지 온다.
+      이제 입력 y와 스택 top z에 맞는 δ(r, y, z)가 없다. ε 전이로 f에 갈 수는 있지만 f에는 전이가 없어 y가 남는다.
+      입력을 다 읽지 못했으므로 인식하지 못한다. 셋째 y를 읽을 때는 x가 이미 다 빠져 top이 z다. 스택에는 z가 남아 있어 비지도 않았다.
+      이 PDA는 x와 y의 개수가 같은 `xⁿyⁿ` 만 받아들인다.
+    concept: 푸시다운 오토마타
+    difficulty: 2

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 505" width="640" height="505" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker><marker id="ahc0562c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0562c"/></marker><marker id="ah2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ah16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ah999999" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#999999"/></marker></defs>
+<rect x="0" y="0" width="640" height="505" rx="12" fill="#ffffff"/>
+<text x="310.0" y="22.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" dominant-baseline="central">원시 프로그램</text>
+<line x1="310.0" y1="34.0" x2="310.0" y2="59.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="230" y="60" width="160" height="40" rx="6" fill="#f6f7f9" stroke="#333" stroke-width="1.6"/>
+<text x="310.0" y="80.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" dominant-baseline="central">1. 어휘분석</text>
+<line x1="310.0" y1="100.0" x2="310.0" y2="129.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="320.0" y="115.0" font-size="13" text-anchor="start" fill="#2563eb" font-weight="normal" dominant-baseline="central">(토큰)</text>
+<rect x="230" y="130" width="160" height="40" rx="6" fill="#f6f7f9" stroke="#333" stroke-width="1.6"/>
+<text x="310.0" y="150.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" dominant-baseline="central">2. 구문분석</text>
+<line x1="310.0" y1="170.0" x2="310.0" y2="199.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="320.0" y="185.0" font-size="13" text-anchor="start" fill="#2563eb" font-weight="normal" dominant-baseline="central">(파스 트리)</text>
+<rect x="230" y="200" width="160" height="40" rx="6" fill="#f6f7f9" stroke="#333" stroke-width="1.6"/>
+<text x="310.0" y="220.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" dominant-baseline="central">3. 의미분석</text>
+<line x1="310.0" y1="240.0" x2="310.0" y2="269.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="230" y="270" width="160" height="40" rx="6" fill="#f6f7f9" stroke="#333" stroke-width="1.6"/>
+<text x="310.0" y="290.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" dominant-baseline="central">4. 중간코드 생성</text>
+<line x1="310.0" y1="310.0" x2="310.0" y2="339.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="320.0" y="325.0" font-size="13" text-anchor="start" fill="#2563eb" font-weight="normal" dominant-baseline="central">(쿼드러플)</text>
+<rect x="230" y="340" width="160" height="40" rx="6" fill="#f6f7f9" stroke="#333" stroke-width="1.6"/>
+<text x="310.0" y="360.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" dominant-baseline="central">5. 코드 최적화</text>
+<line x1="310.0" y1="380.0" x2="310.0" y2="409.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="230" y="410" width="160" height="40" rx="6" fill="#f6f7f9" stroke="#333" stroke-width="1.6"/>
+<text x="310.0" y="430.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" dominant-baseline="central">6. 목적코드 생성</text>
+<line x1="310.0" y1="450.0" x2="310.0" y2="479.0" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="320.0" y="465.0" font-size="13" text-anchor="start" fill="#2563eb" font-weight="normal" dominant-baseline="central">(기계 명령어)</text>
+<text x="310.0" y="490.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" dominant-baseline="central">목적 프로그램</text>
+<rect x="30" y="231.0" width="110" height="48" rx="6" fill="#fdf3ee" stroke="#c0562c" stroke-width="1.6"/>
+<text x="85.0" y="255.0" font-size="15" text-anchor="middle" fill="#c0562c" font-weight="bold" dominant-baseline="central">기호표</text>
+<rect x="500" y="231.0" width="110" height="48" rx="6" fill="#fdf3ee" stroke="#c0562c" stroke-width="1.6"/>
+<text x="555.0" y="255.0" font-size="15" text-anchor="middle" fill="#c0562c" font-weight="bold" dominant-baseline="central">오류 처리</text>
+<line x1="140.0" y1="255.0" x2="230.0" y2="80.0" stroke="#c0562c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="390.0" y1="80.0" x2="500.0" y2="255.0" stroke="#c0562c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="140.0" y1="255.0" x2="230.0" y2="150.0" stroke="#c0562c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="390.0" y1="150.0" x2="500.0" y2="255.0" stroke="#c0562c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="140.0" y1="255.0" x2="230.0" y2="220.0" stroke="#c0562c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="390.0" y1="220.0" x2="500.0" y2="255.0" stroke="#c0562c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="140.0" y1="255.0" x2="230.0" y2="290.0" stroke="#c0562c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="390.0" y1="290.0" x2="500.0" y2="255.0" stroke="#c0562c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="140.0" y1="255.0" x2="230.0" y2="360.0" stroke="#c0562c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="390.0" y1="360.0" x2="500.0" y2="255.0" stroke="#c0562c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="140.0" y1="255.0" x2="230.0" y2="430.0" stroke="#c0562c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="390.0" y1="430.0" x2="500.0" y2="255.0" stroke="#c0562c" stroke-width="1.2" stroke-dasharray="5 4"/>
+</svg>

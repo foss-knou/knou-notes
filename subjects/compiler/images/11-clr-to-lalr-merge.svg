@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker><marker id="ahc0562c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0562c"/></marker><marker id="ah2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ah16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ah999999" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#999999"/></marker></defs>
+<rect x="0" y="0" width="760" height="390" rx="12" fill="#ffffff"/>
+<text x="20.0" y="22.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">CLR 상태 둘 (core 가 같음)</text>
+<text x="520.0" y="22.0" font-size="14" text-anchor="start" fill="#c0562c" font-weight="bold" dominant-baseline="central">LALR 상태 하나</text>
+<rect x="15" y="50" width="170" height="90" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="15" y1="74" x2="185" y2="74" stroke="#333" stroke-width="1"/>
+<text x="25.0" y="62.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">I3</text>
+<text x="25.0" y="86.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → c·C, c/d]</text>
+<text x="25.0" y="106.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → ·cC, c/d]</text>
+<text x="25.0" y="126.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → ·d, c/d]</text>
+<text x="210.0" y="95.0" font-size="18" text-anchor="middle" fill="#333" font-weight="normal" dominant-baseline="central">+</text>
+<rect x="235" y="50" width="170" height="90" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="235" y1="74" x2="405" y2="74" stroke="#333" stroke-width="1"/>
+<text x="245.0" y="62.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">I6</text>
+<text x="245.0" y="86.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → c·C, $]</text>
+<text x="245.0" y="106.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → ·cC, $]</text>
+<text x="245.0" y="126.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → ·d, $]</text>
+<rect x="500" y="50" width="200" height="90" rx="6" fill="#ffffff" stroke="#c0562c" stroke-width="1.6"/>
+<line x1="500" y1="74" x2="700" y2="74" stroke="#c0562c" stroke-width="1"/>
+<text x="510.0" y="62.0" font-size="14" text-anchor="start" fill="#c0562c" font-weight="bold" dominant-baseline="central">I36</text>
+<text x="510.0" y="86.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → c·C, c/d/$]</text>
+<text x="510.0" y="106.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → ·cC, c/d/$]</text>
+<text x="510.0" y="126.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → ·d, c/d/$]</text>
+<line x1="415.0" y1="95.0" x2="498.0" y2="95.0" stroke="#c0562c" stroke-width="1.5" marker-end="url(#ahc0562c)"/>
+<rect x="15" y="180" width="170" height="50" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="15" y1="204" x2="185" y2="204" stroke="#333" stroke-width="1"/>
+<text x="25.0" y="192.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">I4</text>
+<text x="25.0" y="216.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → d·, c/d]</text>
+<text x="210.0" y="205.0" font-size="18" text-anchor="middle" fill="#333" font-weight="normal" dominant-baseline="central">+</text>
+<rect x="235" y="180" width="170" height="50" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="235" y1="204" x2="405" y2="204" stroke="#333" stroke-width="1"/>
+<text x="245.0" y="192.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">I7</text>
+<text x="245.0" y="216.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → d·, $]</text>
+<rect x="500" y="180" width="200" height="50" rx="6" fill="#ffffff" stroke="#c0562c" stroke-width="1.6"/>
+<line x1="500" y1="204" x2="700" y2="204" stroke="#c0562c" stroke-width="1"/>
+<text x="510.0" y="192.0" font-size="14" text-anchor="start" fill="#c0562c" font-weight="bold" dominant-baseline="central">I47</text>
+<text x="510.0" y="216.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → d·, c/d/$]</text>
+<line x1="415.0" y1="205.0" x2="498.0" y2="205.0" stroke="#c0562c" stroke-width="1.5" marker-end="url(#ahc0562c)"/>
+<rect x="15" y="270" width="170" height="50" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="15" y1="294" x2="185" y2="294" stroke="#333" stroke-width="1"/>
+<text x="25.0" y="282.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">I8</text>
+<text x="25.0" y="306.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → cC·, c/d]</text>
+<text x="210.0" y="295.0" font-size="18" text-anchor="middle" fill="#333" font-weight="normal" dominant-baseline="central">+</text>
+<rect x="235" y="270" width="170" height="50" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<line x1="235" y1="294" x2="405" y2="294" stroke="#333" stroke-width="1"/>
+<text x="245.0" y="282.0" font-size="14" text-anchor="start" fill="#333" font-weight="bold" dominant-baseline="central">I9</text>
+<text x="245.0" y="306.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → cC·, $]</text>
+<rect x="500" y="270" width="200" height="50" rx="6" fill="#ffffff" stroke="#c0562c" stroke-width="1.6"/>
+<line x1="500" y1="294" x2="700" y2="294" stroke="#c0562c" stroke-width="1"/>
+<text x="510.0" y="282.0" font-size="14" text-anchor="start" fill="#c0562c" font-weight="bold" dominant-baseline="central">I89</text>
+<text x="510.0" y="306.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">[C → cC·, c/d/$]</text>
+<line x1="415.0" y1="295.0" x2="498.0" y2="295.0" stroke="#c0562c" stroke-width="1.5" marker-end="url(#ahc0562c)"/>
+<text x="20.0" y="365.0" font-size="14" text-anchor="start" fill="#333" font-weight="normal" dominant-baseline="central">core 가 같은 짝 셋을 합치므로 상태 수는 10 − 3 = 7, lookahead 는 합집합으로 모은다.</text>
+</svg>
