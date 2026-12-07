@@ -1,0 +1,92 @@
+questions:
+  - id: q001
+    question: |
+      프로필 사진 파일을 서버로 올리는 폼을 만들 때 form 요소에 꼭 필요한 설정으로 옳은 것은?
+    choices:
+      - "method=\"get\", enctype=\"text/plain\""
+      - "method=\"post\", enctype=\"multipart/form-data\""
+      - "method=\"get\", novalidate"
+      - "method=\"post\", autocomplete=\"off\""
+    answer: 2
+    explanation: |
+      파일은 요청 본문에 담아 보내야 하므로 post 방식과 multipart/form-data 인코딩이 함께 필요하다.
+      get은 값을 URL에 붙이므로 파일 전송에 맞지 않고, novalidate·autocomplete는 인코딩과 관계없다.
+    concept: form 속성과 파일 업로드
+    difficulty: 1
+
+  - id: q002
+    question: |
+      readonly와 disabled 속성에 대한 설명으로 옳은 것은?
+    choices:
+      - "둘 다 값이 서버로 전송되지 않는다."
+      - "readonly는 값이 전송되지 않고, disabled는 전송된다."
+      - "readonly는 값을 고칠 수 없지만 전송되고, disabled는 전송되지 않는다."
+      - "둘 다 값을 고칠 수 있지만 전송 여부만 다르다."
+    answer: 3
+    explanation: |
+      두 속성 모두 사용자가 값을 수정할 수 없게 만든다.
+      차이는 전송 여부로, readonly 값은 서버로 가고 disabled 값은 빠진다.
+    concept: readonly와 disabled
+    difficulty: 2
+
+  - id: q003
+    question: |
+      다음 중 label 요소에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "label의 for 값과 input의 id 값을 같게 하면 둘이 연결된다."
+      - "label 안에 input을 넣어 감싸는 방식으로도 연결할 수 있다."
+      - "label 글자를 눌러도 연결된 입력칸이 선택된다."
+      - "placeholder가 있으면 label이 없어도 접근성에는 차이가 없다."
+    answer: 4
+    explanation: |
+      placeholder는 입력을 시작하면 사라지는 안내 글이라 label을 대신할 수 없다.
+      label은 입력칸의 의미를 스크린 리더에 알려 주고 클릭 영역을 넓혀 준다. 나머지 보기는 모두 맞다.
+    concept: label과 접근성
+    difficulty: 1
+
+  - id: q004
+    question: |
+      사용자가 목록에서 도시를 고를 수도 있고, 목록에 없으면 직접 입력할 수도 있게 하려고 한다.
+      알맞은 구성은?
+    choices:
+      - "input의 list 속성과 datalist의 id를 같은 값으로 연결한다."
+      - "select에 multiple 속성을 준다."
+      - "select의 첫 option에 disabled selected를 준다."
+      - "optgroup으로 option을 묶는다."
+    answer: 1
+    explanation: |
+      datalist는 추천 목록을 보여 주면서도 직접 입력을 허용하며, input의 list와 id로 연결한다.
+      select는 정해진 option 안에서만 고를 수 있어 multiple·disabled selected·optgroup으로는 직접 입력이 되지 않는다.
+    concept: select와 datalist
+    difficulty: 2
+
+  - id: q005
+    question: |
+      `<input type="date" name="d">`에서 사용자가 화면에 '2026. 5. 1.'로 보이는 날짜를 골랐을 때
+      서버로 전송되는 값의 형식으로 옳은 것은?
+    choices:
+      - "2026. 5. 1."
+      - "05/01/2026"
+      - "2026-05-01"
+      - "20260501"
+    answer: 3
+    explanation: |
+      날짜 입력은 화면 표시가 브라우저 언어에 따라 달라도, 전송 값은 연-월-일을 하이픈으로 이은 고정 형식이다.
+      그래서 min·max·value를 적을 때도 같은 형식을 써야 한다.
+    concept: 날짜 입력 전송 형식
+    difficulty: 2
+
+  - id: q006
+    question: |
+      form 안에 `<button>저장</button>`처럼 type 없이 버튼을 넣었을 때의 동작으로 옳은 것은?
+    choices:
+      - "아무 동작도 하지 않는 일반 버튼이 된다."
+      - "입력 내용을 모두 지우는 reset 버튼이 된다."
+      - "폼을 전송하는 submit 버튼으로 동작한다."
+      - "type이 없으면 화면에 표시되지 않는다."
+    answer: 3
+    explanation: |
+      form 안 button 요소의 type 기본값은 submit이라 누르면 폼이 전송된다.
+      스크립트용 빈 버튼이 필요하면 type="button"을 명시해야 한다.
+    concept: button 요소의 type
+    difficulty: 3

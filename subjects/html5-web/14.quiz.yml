@@ -1,0 +1,96 @@
+questions:
+  - id: q001
+    question: |
+      재생 중인 비디오를 "완전히 정지"시켜 처음 위치로 되돌리는 코드로 알맞은 것은?
+    choices:
+      - "v.stop();"
+      - "v.load(); v.play();"
+      - "v.pause(); v.currentTime = 0;"
+      - "v.paused = true; v.duration = 0;"
+    answer: 3
+    explanation: |
+      미디어 요소에는 stop() 메서드가 없다. pause()로 멈춘 뒤 currentTime을 0으로 바꾸면 정지 효과가 난다.
+      load()는 미디어를 다시 불러오는 메서드이고, paused와 duration은 상태를 읽는 속성이라 대입해서 정지시킬 수 없다.
+    concept: 미디어 메서드
+    difficulty: 1
+
+  - id: q002
+    question: |
+      커스텀 비디오 플레이어에서 진행바(input range)를 재생에 맞춰 계속 움직이려고 한다.
+      진행바의 최댓값 설정과 값 갱신에 각각 쓰기 알맞은 이벤트의 짝은?
+    choices:
+      - "canplay — ended"
+      - "loadedmetadata — timeupdate"
+      - "play — volumechange"
+      - "waiting — playing"
+    answer: 2
+    explanation: |
+      loadedmetadata가 발생하면 duration(전체 길이)을 알 수 있으므로 진행바의 max로 쓴다.
+      timeupdate는 재생 중 currentTime이 바뀔 때마다 발생하므로 진행바 value 갱신에 알맞다.
+      waiting/playing은 버퍼링 표시, volumechange는 음량, ended는 재생 완료에 쓰인다.
+    concept: 미디어 이벤트
+    difficulty: 2
+
+  - id: q003
+    question: |
+      미디어 요소의 `play()` 메서드에 대한 설명으로 옳은 것은?
+    choices:
+      - "재생이 끝날 때까지 다음 코드 실행을 막는다."
+      - "항상 true 또는 false를 즉시 반환한다."
+      - "자동 재생 정책에 막혀도 실패하는 일은 없다."
+      - "성공·실패를 알려 주는 Promise를 반환하므로 catch로 실패를 처리하는 것이 좋다."
+    answer: 4
+    explanation: |
+      play()는 Promise를 돌려준다. 자동 재생 차단이나 파일 오류가 있으면 거부(reject)되므로
+      처리하지 않으면 콘솔에 오류가 남는다. 코드 실행을 막지도 않고, 불리언을 반환하지도 않는다.
+    concept: play 메서드와 Promise
+    difficulty: 2
+
+  - id: q004
+    question: |
+      드래그 앤 드롭을 구현했는데 드롭 존에 요소를 놓아도 drop 이벤트가 발생하지 않는다.
+      가장 먼저 확인할 것은?
+    choices:
+      - "dragover 핸들러에서 event.preventDefault()를 호출했는지"
+      - "dragend 핸들러에서 setData()를 호출했는지"
+      - "드롭 존에 draggable=\"true\"를 지정했는지"
+      - "dragleave 핸들러에서 getData()를 호출했는지"
+    answer: 1
+    explanation: |
+      브라우저는 기본적으로 요소 위에 놓는 것을 허용하지 않는다. dragover에서 preventDefault()로
+      기본 동작을 막아야 drop이 발생한다. setData()는 dragstart에서, getData()는 drop에서 쓰며,
+      draggable은 드롭 존이 아니라 끌려가는 소스 요소에 준다.
+    concept: 드롭 허용 처리
+    difficulty: 2
+
+  - id: q005
+    question: |
+      `dataTransfer` 객체에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "setData()는 보통 dragstart 핸들러에서 데이터를 저장할 때 쓴다."
+      - "effectAllowed는 출발지에서, dropEffect는 목적지에서 정하는 짝 속성이다."
+      - "운영체제에서 끌어온 파일은 getData(\"text/plain\")으로 파일 객체를 꺼낸다."
+      - "dropEffect를 바꾸면 마우스 커서 모양이 작업 종류에 맞게 바뀐다."
+    answer: 3
+    explanation: |
+      브라우저 밖에서 들어온 파일은 setData()로 저장한 것이 아니므로 getData()가 아니라
+      dataTransfer.files(FileList)로 읽는다. 나머지 설명은 모두 맞다.
+    concept: dataTransfer 객체
+    difficulty: 2
+
+  - id: q006
+    question: |
+      칸반 보드에서 카드를 끄는 동안 원래 자리의 카드를 반투명하게 했다가, 끌기가 끝나면 원래대로 돌리려 한다.
+      반투명 클래스를 붙이는 이벤트와 떼는 이벤트로 알맞은 짝은?
+    choices:
+      - "dragenter — dragleave"
+      - "dragstart — dragend"
+      - "dragover — drop"
+      - "drag — dragenter"
+    answer: 2
+    explanation: |
+      dragstart와 dragend는 끌려가는 카드(소스)에서 시작할 때와 끝날 때 한 번씩 발생한다.
+      dragenter/dragleave/dragover/drop은 드롭 존에서 발생하는 이벤트라 컬럼 강조 표시에 쓰인다.
+      drag는 끄는 동안 계속 발생해 클래스를 한 번 붙이는 용도로는 맞지 않는다.
+    concept: 드래그 이벤트 흐름
+    difficulty: 1

@@ -1,0 +1,94 @@
+questions:
+  - id: q001
+    question: |
+      `video` 요소 안에 `source` 요소를 여러 개 둘 때의 동작으로 옳은 것은?
+    choices:
+      - "모든 `source` 파일을 동시에 내려받아 가장 화질이 좋은 것을 재생한다."
+      - "위에 적힌 `source`부터 차례로 시도해 재생 가능한 첫 번째 것을 쓴다."
+      - "맨 아래 `source`가 항상 우선한다."
+      - "`source`가 둘 이상이면 오류가 나서 재생되지 않는다."
+    answer: 2
+    explanation: |
+      브라우저는 위에서부터 순서대로 재생 가능 여부를 확인해 처음 성공한 파일 하나만 쓰고 나머지는 무시한다.
+      그래서 가볍고 호환이 좋은 형식을 위에 두며, `type`을 적어 두면 내려받기 전에 판단할 수 있다.
+    concept: 미디어 source 요소
+    difficulty: 1
+
+  - id: q002
+    question: |
+      미디어 요소의 속성에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "`controls`는 재생·음량 조작 막대를 보여 준다."
+      - "`autoplay`는 브라우저 정책으로 막힐 수 있어 쓰려면 `muted`와 함께 쓴다."
+      - "`preload=\"none\"`은 파일 전체를 즉시 내려받게 한다."
+      - "`poster`는 비디오 재생 전에 보여 줄 이미지를 지정한다."
+    answer: 3
+    explanation: |
+      `preload="none"`은 미리 아무것도 불러오지 않는다. 전체를 미리 받는 값은 `auto`, 길이 같은 정보만 받는 값은 `metadata`다.
+      나머지는 모두 맞는 설명이다.
+    concept: 미디어 요소 속성
+    difficulty: 2
+
+  - id: q003
+    question: |
+      `track` 요소의 `kind` 값 가운데 청각 장애인을 위해 대사뿐 아니라 효과음·음악까지 글로 설명하는 것은?
+    choices:
+      - "`subtitles`"
+      - "`descriptions`"
+      - "`chapters`"
+      - "`captions`"
+    answer: 4
+    explanation: |
+      `captions`는 청각 장애인용으로 소리 정보까지 글로 옮긴 텍스트 트랙이다.
+      `subtitles`는 대사 번역, `descriptions`는 시각 장애인용 화면 해설, `chapters`는 장 구분 정보다.
+    concept: track 요소의 kind
+    difficulty: 2
+
+  - id: q004
+    question: |
+      신문 웹사이트에서 '스포츠' 면 안에 기사 여러 편이 있다. 면과 기사 한 편에 각각 알맞은 시맨틱 요소는?
+    choices:
+      - "면: `section`, 기사 한 편: `article`"
+      - "면: `article`, 기사 한 편: `section`"
+      - "면: `aside`, 기사 한 편: `nav`"
+      - "면: `main`, 기사 한 편: `main`"
+    answer: 1
+    explanation: |
+      주제별 영역인 면은 `section`, 따로 떼어 공유해도 말이 되는 기사 한 편은 `article`이 알맞다.
+      `aside`는 곁가지 정보, `nav`는 주요 링크 묶음이다. `main`은 문서에 하나만 둔다.
+    concept: section과 article
+    difficulty: 2
+
+  - id: q005
+    question: |
+      시맨틱 요소에 대한 설명으로 옳은 것은?
+    choices:
+      - "`header`를 쓰면 그 영역이 자동으로 굵고 크게 표시된다."
+      - "`main`은 한 문서에 여러 개를 나란히 두는 것이 원칙이다."
+      - "`head`와 `header`는 같은 요소를 줄여 쓴 것이다."
+      - "시맨틱 요소는 모양이 아니라 영역의 역할을 브라우저·검색 엔진에 알려 준다."
+    answer: 4
+    explanation: |
+      시맨틱 요소는 화면 모양을 바꾸지 않고 역할을 정의한다. 그 덕분에 접근성과 검색 엔진 최적화, 유지보수가 좋아진다.
+      `main`은 하나만 두며, `head`는 메타 정보 영역이고 `header`는 머리 영역으로 서로 다르다.
+    concept: 시맨틱 요소의 역할
+    difficulty: 1
+
+  - id: q006
+    question: |
+      다음 코드에 대한 설명으로 옳은 것은?
+      ```html
+      <meter min="0" max="100" low="25" high="75" optimum="10" value="90"></meter>
+      <progress max="100"></progress>
+      ```
+    choices:
+      - "`meter`는 값이 클수록 좋은 상황을 나타내므로 초록색으로 표시된다."
+      - "`meter`는 낮은 값이 좋은 상황인데 값이 높아 나쁨(빨강)으로 표시된다."
+      - "`progress`는 `value`가 없으므로 0%에서 멈춘 막대로 표시된다."
+      - "`progress`는 한 시점의 측정값을 나타내므로 JS로 갱신할 필요가 없다."
+    answer: 2
+    explanation: |
+      `optimum`이 `low`보다 낮은 구간에 있으니 낮을수록 좋은 값이다. 값 90은 `high`보다 높아 가장 나쁜 구간이므로 빨강으로 표시된다.
+      `value`가 없는 `progress`는 끝을 알 수 없는 진행 중 상태를 나타낸다. 진행률은 계속 바뀌므로 JS로 갱신하며, 한 시점 측정값은 `meter`의 몫이다.
+    concept: meter와 progress
+    difficulty: 3

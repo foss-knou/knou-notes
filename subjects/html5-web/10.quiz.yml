@@ -1,0 +1,104 @@
+questions:
+  - id: q001
+    question: |
+      `<script src="app.js" defer></script>`의 `defer` 속성에 대한 설명으로 옳은 것은?
+    choices:
+      - "스크립트를 내려받는 동안 HTML 해석을 멈춘다."
+      - "HTML 해석을 계속하면서 내려받고, 해석이 끝난 뒤 실행한다."
+      - "스크립트를 내려받자마자 해석 진행과 관계없이 즉시 실행한다."
+      - "외부 파일이 아닌 내부 스크립트에만 쓸 수 있다."
+    answer: 2
+    explanation: |
+      `defer`는 문서 해석을 막지 않고 스크립트를 내려받아 두었다가, HTML 해석이 모두 끝난 뒤 실행한다.
+      그래서 `<head>`에 두어도 안전하게 요소를 다룰 수 있다. 해석을 멈추는 것은 속성이 없는 일반 스크립트이고,
+      `defer`는 `src`가 있는 외부 스크립트에 쓰는 속성이다.
+    concept: 스크립트 배치와 defer
+    difficulty: 1
+
+  - id: q002
+    question: |
+      다음 코드를 실행했을 때 출력 결과로 옳은 것은?
+      ```javascript
+      const add = (x, y = 10) => x + y;
+      console.log(add(3), add(3, null));
+      ```
+    choices:
+      - "13 13"
+      - "13 NaN"
+      - "3 3"
+      - "13 3"
+    answer: 4
+    explanation: |
+      기본 매개변수는 인자가 없거나 `undefined`일 때만 적용된다. `add(3)`은 y가 10이 되어 13이다.
+      `null`은 값으로 전달되므로 `3 + null`이 계산되고, `null`은 숫자 0으로 바뀌어 결과는 3이다.
+    concept: 기본 매개변수
+    difficulty: 2
+
+  - id: q003
+    question: |
+      다음 중 결과가 `true`인 것은?
+    choices:
+      - "`7 === \"7\"`"
+      - "`0 == \"\"`"
+      - "`null === undefined`"
+      - "`\"5\" !== \"5\"`"
+    answer: 2
+    explanation: |
+      `==`는 자료형을 바꿔 값만 비교하므로 빈 문자열이 0으로 바뀌어 `0 == ""`는 true다.
+      `===`는 자료형까지 같아야 하므로 숫자 7과 문자열 "7"은 false, `null`과 `undefined`도 자료형이 달라 false다.
+      `"5" !== "5"`는 두 값이 일치하므로 false다.
+    concept: 일치 연산자와 동등 연산자
+    difficulty: 1
+
+  - id: q004
+    question: |
+      배열 메서드에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "`map`은 각 원소를 변환한 새 배열을 돌려준다."
+      - "`filter`는 조건을 만족하는 원소만 모은 새 배열을 돌려준다."
+      - "`slice(1, 3)`은 원본 배열에서 인덱스 1~2를 잘라 내어 원본을 바꾼다."
+      - "`sort()`를 인자 없이 호출하면 숫자 배열도 문자열 순서로 정렬된다."
+    answer: 3
+    explanation: |
+      `slice`는 지정한 구간을 복사해 새 배열로 돌려줄 뿐 원본은 그대로 둔다.
+      원본에서 원소를 지우거나 끼워 넣는 것은 `splice`다.
+      `sort()`는 비교 함수가 없으면 문자열 기준으로 정렬하므로 `[5, 25, 100]`이 `[100, 25, 5]`가 된다.
+    concept: 배열 메서드
+    difficulty: 2
+
+  - id: q005
+    question: |
+      다음 코드의 출력은?
+      ```javascript
+      const cfg = { db: { port: 0 } };
+      console.log(cfg.db?.port ?? 3306, cfg.cache?.size ?? 64);
+      ```
+    choices:
+      - "0 64"
+      - "3306 64"
+      - "0 undefined"
+      - "TypeError가 발생한다."
+    answer: 1
+    explanation: |
+      `cfg.db?.port`는 0이다. `??`는 왼쪽이 null이나 undefined일 때만 기본값을 쓰므로 0이 그대로 출력된다.
+      `cfg.cache`는 없으므로 `?.`가 오류 대신 undefined를 돌려주고, `??`가 64로 바꾼다.
+      `||`를 썼다면 0도 거짓으로 보아 3306이 나왔을 것이다.
+    concept: 선택적 체이닝과 널 병합
+    difficulty: 3
+
+  - id: q006
+    question: |
+      목록(`<ul>`)의 항목이 계속 추가될 때, 부모 `<ul>` 하나에만 클릭 리스너를 달아
+      `e.target`으로 클릭한 항목을 가려 처리하는 기법과 그 바탕이 되는 동작을 바르게 짝지은 것은?
+    choices:
+      - "이벤트 캡처링 — 부모에서 자식으로 전파"
+      - "기본 동작 취소 — `preventDefault()`"
+      - "콜백 지연 — 이벤트 큐"
+      - "이벤트 위임 — 이벤트 버블링"
+    answer: 4
+    explanation: |
+      자식에서 난 이벤트가 부모로 전파되는 버블링 덕분에 부모 하나가 모든 자식의 이벤트를 받을 수 있다.
+      이것이 이벤트 위임이며, 리스너 수를 줄이고 나중에 추가된 항목도 따로 등록할 필요가 없다.
+      `preventDefault()`는 폼 전송 같은 기본 동작을 막는 메서드로 위임과는 관계가 없다.
+    concept: 이벤트 위임
+    difficulty: 2

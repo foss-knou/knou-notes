@@ -1,0 +1,107 @@
+questions:
+  - id: q001
+    question: |
+      캔버스의 좌표계에 대한 설명으로 옳은 것은?
+    choices:
+      - "원점은 왼쪽 아래이고 y는 위로 갈수록 커진다."
+      - "원점은 캔버스 중앙이고 x는 오른쪽, y는 위로 커진다."
+      - "원점은 왼쪽 위이고 x는 오른쪽, y는 아래로 갈수록 커진다."
+      - "원점은 오른쪽 위이고 x는 왼쪽으로 갈수록 커진다."
+    answer: 3
+    explanation: |
+      캔버스는 화면 좌표계를 따르므로 왼쪽 위가 (0, 0)이다.
+      x는 오른쪽으로, y는 아래로 갈수록 커진다. 수학 그래프처럼 y가 위로 커지는 것이 아니라는 점에 주의한다.
+    concept: 캔버스 좌표계
+    difficulty: 1
+
+  - id: q002
+    question: |
+      `<canvas>`에 `width`, `height` 속성을 주지 않고 CSS로 `width: 600px; height: 300px;`만 지정했다.
+      이때 일어나는 현상으로 가장 알맞은 것은?
+    choices:
+      - "내부 해상도가 자동으로 600×300이 되어 선명하게 보인다."
+      - "내부 해상도는 기본값 300×150이고, 두 배로 늘려 보여 주므로 흐릿해진다."
+      - "캔버스가 화면에 표시되지 않는다."
+      - "그리기 메서드가 모두 오류를 낸다."
+    answer: 2
+    explanation: |
+      `width`/`height` 속성은 내부 해상도이고 생략하면 300×150이다.
+      CSS 크기는 보이는 크기일 뿐이라, 300×150 비트맵을 600×300으로 늘려 표시하므로 흐려진다.
+      선명하게 하려면 속성값을 CSS 크기(고해상도라면 DPR 배)에 맞춘다.
+    concept: 캔버스 해상도와 CSS 크기
+    difficulty: 2
+
+  - id: q003
+    question: |
+      다음 코드에서 두 사각형의 채우기 색을 차례로 고르면?
+      ```javascript
+      ctx.fillStyle = "gray";
+      ctx.save();
+      ctx.fillStyle = "green";
+      ctx.save();
+      ctx.fillStyle = "purple";
+      ctx.restore();
+      ctx.fillRect(10, 10, 40, 40);
+      ctx.restore();
+      ctx.fillRect(60, 10, 40, 40);
+      ```
+    choices:
+      - "purple, green"
+      - "green, green"
+      - "purple, gray"
+      - "green, gray"
+    answer: 4
+    explanation: |
+      `save()`는 그 순간의 설정을 스택에 쌓는다. 스택에는 gray 상태, green 상태가 차례로 쌓인다.
+      첫 `restore()`는 가장 최근의 green 상태를 꺼내므로 첫 사각형은 green,
+      두 번째 `restore()`는 gray 상태를 꺼내므로 두 번째 사각형은 gray다. purple은 저장되지 않고 덮인다.
+    concept: save와 restore
+    difficulty: 3
+
+  - id: q004
+    question: |
+      경로 기반 그리기에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "`moveTo`와 `lineTo`만 호출하면 그 즉시 화면에 선이 보인다."
+      - "`beginPath()`를 빠뜨리면 이전 경로가 남아 다음 `stroke()` 때 함께 그려질 수 있다."
+      - "`closePath()`는 현재 위치에서 경로의 시작점까지 직선으로 잇는다."
+      - "두꺼운 테두리를 온전히 보이려면 `fill()` 다음에 `stroke()`를 호출한다."
+    answer: 1
+    explanation: |
+      경로 메서드는 밑그림만 만들며, `fill()`이나 `stroke()`를 불러야 화면에 나타난다.
+      나머지는 모두 맞다. 특히 선은 경로 중심 양쪽으로 반씩 그려지므로
+      `stroke()` 뒤에 `fill()`을 하면 안쪽 절반이 덮여 선이 얇아 보인다.
+    concept: 경로 그리기
+    difficulty: 2
+
+  - id: q005
+    question: |
+      중심 (100, 100), 반지름 50인 원의 오른쪽 아래 4분의 1(3시 방향에서 6시 방향까지) 부채꼴을 그리는 코드로 옳은 것은?
+    choices:
+      - "`moveTo(100,100); arc(100,100,50,0,Math.PI/2); closePath();`"
+      - "`moveTo(100,100); arc(100,100,50,0,90); closePath();`"
+      - "`arc(100,100,50,Math.PI/2,Math.PI); closePath();`"
+      - "`moveTo(150,100); arc(100,100,50,0,Math.PI*2); closePath();`"
+    answer: 1
+    explanation: |
+      각도는 라디안이고 0은 3시 방향, y축이 아래로 향하므로 π/2는 6시 방향이다.
+      부채꼴은 중심으로 `moveTo`한 뒤 같은 중심으로 `arc`를 그리고 `closePath()`로 닫는다.
+      90을 그대로 쓰면 라디안 90으로 해석되고, π/2~π는 6시에서 9시 구간이며, 0~2π는 원 전체다.
+    concept: arc와 부채꼴
+    difficulty: 2
+
+  - id: q006
+    question: |
+      `ctx.setLineDash([12, 4]);`에 대한 설명으로 옳은 것은?
+    choices:
+      - "선 두께 12, 간격 4인 실선을 그린다."
+      - "선 12픽셀, 공백 4픽셀이 반복되는 점선을 그리며, 이 설정은 바꾸기 전까지 유지된다."
+      - "다음 한 번의 `stroke()`에만 적용되고 자동으로 실선으로 돌아간다."
+      - "`lineDashOffset`을 양수로 주면 패턴이 오른쪽으로 밀려 뒤로 물러나는 느낌이 난다."
+    answer: 2
+    explanation: |
+      배열은 선 길이와 공백 길이를 번갈아 지정하는 패턴이다. 점선 설정도 캔버스 상태라 바꾸기 전까지 이후 선에 계속 적용되므로
+      다음 도형 전에 `setLineDash([])`로 되돌리거나 `save`/`restore`로 감싼다.
+      `lineDashOffset`을 양수로 주면 패턴이 앞(왼쪽)으로 당겨져 전진하는 느낌이 난다.
+    concept: 점선 그리기
+    difficulty: 2

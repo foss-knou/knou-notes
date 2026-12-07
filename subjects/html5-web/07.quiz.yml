@@ -1,0 +1,80 @@
+questions:
+  - id: q001
+    question: |
+      다음 규칙을 받은 요소가 화면에서 차지하는 전체 가로 폭(마진 포함)은?
+      `box-sizing: border-box; width: 300px; padding: 10px; border: 2px solid; margin: 15px;`
+    choices:
+      - "300px"
+      - "324px"
+      - "330px"
+      - "354px"
+    answer: 3
+    explanation: |
+      border-box에서는 width 300px 안에 패딩과 테두리가 이미 들어 있으므로 보이는 박스 폭은 300px이다.
+      여기에 좌우 마진 15px씩을 더하면 330px이 된다.
+      324px은 content-box일 때 보이는 폭(300+20+4), 354px은 content-box일 때 마진까지 더한 값이다.
+    concept: box-sizing
+    difficulty: 2
+
+  - id: q002
+    question: |
+      위 블록에 `margin-bottom: 40px`, 바로 아래 형제 블록에 `margin-top: 25px`을 주었다.
+      두 블록 사이의 실제 세로 간격은?
+    choices:
+      - "15px"
+      - "25px"
+      - "40px"
+      - "65px"
+    answer: 3
+    explanation: |
+      블록 요소의 위아래 마진이 맞닿으면 더해지지 않고 큰 값 하나만 남는다(마진 병합).
+      따라서 간격은 40px이다. 65px은 두 값을 더했다고 착각한 경우다.
+    concept: 마진 병합
+    difficulty: 1
+
+  - id: q003
+    question: |
+      `position` 값에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "`relative`는 원래 자리를 차지한 채 그 위치를 기준으로 이동한다."
+      - "`absolute`는 static이 아닌 가장 가까운 조상을 기준으로 배치된다."
+      - "`fixed`는 뷰포트를 기준으로 고정되어 스크롤해도 움직이지 않는다."
+      - "`sticky`는 문서 흐름에서 빠져 원래 자리가 사라진다."
+    answer: 4
+    explanation: |
+      sticky는 평소에는 relative처럼 원래 자리를 차지하며 흐르다가, top 등으로 정한 지점에 닿으면 그 자리에 멈춘다.
+      원래 자리가 사라지는 것은 absolute와 fixed다.
+    concept: position 속성
+    difficulty: 1
+
+  - id: q004
+    question: |
+      요소를 화면에서 보이지 않게 하되 원래 자리는 비워 두고, 마우스 클릭은 여전히 받도록 하려면?
+    choices:
+      - "`display: none`"
+      - "`opacity: 0`"
+      - "`visibility: hidden`"
+      - "`overflow: hidden`"
+    answer: 2
+    explanation: |
+      opacity를 0으로 하면 투명해질 뿐 공간과 클릭 영역이 그대로 남는다.
+      display none은 공간까지 사라지고, visibility hidden은 공간은 남지만 클릭되지 않는다.
+      overflow hidden은 넘치는 내용만 잘라낼 뿐 요소 자체를 숨기지 않는다.
+    concept: 요소 숨기기
+    difficulty: 2
+
+  - id: q005
+    question: |
+      `outline`에 대한 설명으로 옳은 것은?
+    choices:
+      - "공간을 차지하지 않아 그려도 주변 요소가 밀리지 않는다."
+      - "테두리 안쪽에 그려지며 패딩 영역을 줄인다."
+      - "`border-radius`처럼 값 네 개로 모서리마다 따로 지정한다."
+      - "`inset`을 붙이면 박스 안쪽 그림자가 된다."
+    answer: 1
+    explanation: |
+      outline은 테두리 바깥에 그려지지만 레이아웃 공간을 차지하지 않는다.
+      그래서 포커스 표시나 레이아웃 점검에 쓰기 좋고, outline-offset으로 간격을 줄 수 있다.
+      inset으로 안쪽 그림자를 만드는 것은 box-shadow다.
+    concept: outline
+    difficulty: 2
