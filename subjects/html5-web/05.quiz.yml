@@ -1,0 +1,91 @@
+questions:
+  - id: q001
+    question: |
+      `<p id="intro" class="lead">`에 아래 두 규칙이 모두 해당할 때 글자색은?
+      `p.lead { color: green; }` / `#intro { color: purple; }`
+    choices:
+      - "green, 클래스와 요소가 함께 있어 더 구체적이기 때문"
+      - "purple, 아이디 선택자 점수(100)가 11점보다 높기 때문"
+      - "green, 먼저 선언된 규칙이 우선하기 때문"
+      - "두 색이 섞여 표시된다"
+    answer: 2
+    explanation: |
+      p.lead는 요소 1점 + 클래스 10점 = 11점, #intro는 아이디 100점이다.
+      점수가 높은 #intro가 이기므로 purple이다. 선언 순서는 점수가 같을 때만 따진다.
+    concept: 명시도 계산
+    difficulty: 2
+
+  - id: q002
+    question: |
+      `.x { color: red; }` 다음 줄에 `.y { color: blue; }`가 있다. `<span class="y x">`의 글자색은?
+    choices:
+      - "red, class 속성에서 x가 뒤에 적혔기 때문"
+      - "red, 알파벳 순서가 앞서기 때문"
+      - "blue, 점수가 같아 나중에 선언된 규칙이 이기기 때문"
+      - "검정, 충돌하면 브라우저 기본값으로 돌아가기 때문"
+    answer: 3
+    explanation: |
+      두 선택자는 모두 클래스 하나로 10점이다. 동점이면 스타일시트에서 나중에 선언된 .y가 이긴다.
+      class 속성 안의 이름 순서는 우선순위에 영향을 주지 않는다.
+    concept: 명시도 동점 처리
+    difficulty: 3
+
+  - id: q003
+    question: |
+      `<h2>` 바로 다음에 오는 형제 `<p>` 하나에만 스타일을 주려고 한다. 알맞은 선택자는?
+    choices:
+      - "h2 p"
+      - "h2 > p"
+      - "h2 ~ p"
+      - "h2 + p"
+    answer: 4
+    explanation: |
+      +는 인접 형제 결합자로 바로 다음 형제 하나만 고른다.
+      공백은 자손, >는 자식, ~는 뒤에 오는 모든 형제를 고른다.
+    concept: 결합자
+    difficulty: 1
+
+  - id: q004
+    question: |
+      가상 선택자에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "::before로 내용을 넣으려면 content 속성이 있어야 한다."
+      - ":where() 안에 아이디 선택자를 넣으면 명시도가 100점이 된다."
+      - ":focus-visible은 키보드로 이동할 때 주로 포커스 표시를 보여 준다."
+      - ":has(img)는 이미지를 자식으로 가진 부모 요소를 고른다."
+    answer: 2
+    explanation: |
+      :where()는 괄호 안에 무엇이 있든 명시도가 항상 0점이다. 그래서 덮어쓰기 쉬운 기본 스타일에 쓴다.
+      괄호 안의 가장 높은 점수를 따르는 것은 :is()다. 나머지 설명은 맞다.
+    concept: 가상 클래스와 가상 요소
+    difficulty: 3
+
+  - id: q005
+    question: |
+      HSL 색상 표기에서 H 값을 120으로 두었을 때의 색 계열과, 색을 조금 어둡게 하는 방법으로 옳은 것은?
+    choices:
+      - "초록 계열, L 값을 줄인다"
+      - "파랑 계열, S 값을 줄인다"
+      - "빨강 계열, H 값을 줄인다"
+      - "초록 계열, S 값을 늘린다"
+    answer: 1
+    explanation: |
+      H는 색상환 각도로 0도 빨강, 120도 초록, 240도 파랑이다.
+      L(밝기)을 줄이면 어두워지고, S(채도)를 줄이면 흐릿해진다.
+    concept: HSL 색상
+    difficulty: 2
+
+  - id: q006
+    question: |
+      글자는 그대로 두고 초록 배경만 반투명하게 만들려고 할 때 알맞은 선언은?
+    choices:
+      - "background-color: green; opacity: 0.5;"
+      - "color: transparent;"
+      - "background-color: rgb(0 128 0 / 50%);"
+      - "background-color: currentColor;"
+    answer: 3
+    explanation: |
+      opacity는 글자·테두리·자식까지 요소 전체를 흐리게 한다.
+      색 값 안에 알파(투명도)를 넣으면 배경만 투명해진다. transparent와 currentColor는 목적에 맞지 않는다.
+    concept: opacity와 알파 채널
+    difficulty: 1

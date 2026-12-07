@@ -1,0 +1,110 @@
+questions:
+  - id: q001
+    question: |
+      java.nio의 `Path`와 `Files`에 대한 설명으로 옳은 것은?
+    choices:
+      - "`Path`는 클래스이므로 `new Path(\"a.txt\")`로 객체를 만든다."
+      - "`Path` 객체를 만들면 그 경로의 파일이 디스크에 자동으로 생성된다."
+      - "`Path`는 경로를 표현하고, 파일 생성·복사·삭제 같은 실제 조작은 `Files`의 static 메소드에 Path를 넘겨 수행한다."
+      - "`Files`는 인스턴스를 만든 뒤 인스턴스 메소드로 파일을 조작한다."
+    answer: 3
+    explanation: |
+      `Path`는 인터페이스라 생성자가 없고 `Paths.get()`으로 얻는다.
+      Path는 경로를 논리적으로 나타낼 뿐 파일의 존재를 보장하거나 만들어 주지 않는다.
+      실제 조작은 `Files.createFile(path)`, `Files.copy(...)`처럼 Files의 static 메소드가 맡는다.
+    concept: Path와 Files의 역할
+    difficulty: 1
+
+  - id: q002
+    question: |
+      다음 코드를 실행했을 때 출력은?
+
+      ```java
+      ByteBuffer b = ByteBuffer.allocate(8);
+      b.put((byte) 1).put((byte) 2).put((byte) 3);
+      b.flip();
+      System.out.println(b.position() + " " + b.limit() + " " + b.capacity());
+      ```
+    choices:
+      - "3 8 8"
+      - "0 8 8"
+      - "0 3 3"
+      - "0 3 8"
+    answer: 4
+    explanation: |
+      세 바이트를 쓰면 position은 3이 된다. `flip()`은 그 position(3)을 limit로 옮기고 position을 0으로 되돌린다.
+      capacity는 생성할 때 정한 8에서 바뀌지 않는다. 따라서 `0 3 8`이다.
+      `0 8 8`은 `clear()`를 호출했을 때의 상태다.
+    concept: Buffer의 flip
+    difficulty: 2
+
+  - id: q003
+    question: |
+      `flip()` 직후 position이 0, limit가 3인 ByteBuffer `b`에 아래 코드를 실행했다.
+      마지막에 출력되는 position 값은?
+
+      ```java
+      byte x = b.get(2);   // 절대적 읽기
+      byte y = b.get();    // 상대적 읽기
+      System.out.println(b.position());
+      ```
+    choices:
+      - "1"
+      - "0"
+      - "2"
+      - "3"
+    answer: 1
+    explanation: |
+      인덱스를 지정하는 절대적 읽기 `get(2)`는 position을 바꾸지 않는다.
+      인덱스 없는 상대적 읽기 `get()`은 현재 position(0)에서 읽고 position을 1 늘린다.
+      그래서 출력은 1이다.
+    concept: 상대적·절대적 읽기
+    difficulty: 2
+
+  - id: q004
+    question: |
+      `FileChannel`에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "하나의 FileChannel 객체로 읽기와 쓰기를 모두 할 수 있다."
+      - "`FileChannel.open(path)`처럼 옵션 없이 열면 쓰기 전용으로 열린다."
+      - "`FileInputStream`의 `getChannel()`로도 FileChannel을 얻을 수 있다."
+      - "기존 내용 뒤에 덧붙여 쓰려면 `StandardOpenOption.APPEND`를 지정한다."
+    answer: 2
+    explanation: |
+      옵션을 생략하면 **읽기 전용**으로 열린다. 쓰려면 `WRITE`, 파일이 없을 때 만들려면 `CREATE`를 함께 준다.
+      나머지는 맞는 설명이다. FileChannel은 입출력을 한 클래스에서 지원하고,
+      java.io 스트림과의 호환을 위해 `getChannel()`이 제공된다.
+    concept: FileChannel 열기 옵션
+    difficulty: 1
+
+  - id: q005
+    question: |
+      WatchService로 디렉터리를 감시하는 순서로 옳은 것은?
+    choices:
+      - "register → newWatchService → pollEvents → take → reset"
+      - "newWatchService → take → register → reset → pollEvents"
+      - "newWatchService → register → take → pollEvents → reset"
+      - "take → newWatchService → register → pollEvents → reset"
+    answer: 3
+    explanation: |
+      먼저 `FileSystems.getDefault().newWatchService()`로 감시자를 만들고,
+      디렉터리 Path의 `register()`로 등록한다. `take()`가 이벤트를 기다렸다가 WatchKey를 돌려주면
+      `pollEvents()`로 이벤트를 꺼내 처리하고, `reset()`으로 다시 감시 상태로 되돌린다.
+    concept: WatchService 처리 흐름
+    difficulty: 2
+
+  - id: q006
+    question: |
+      java.io의 스트림 입출력과 비교한 채널 입출력의 특징이 **아닌** 것은?
+    choices:
+      - "버퍼 단위로 데이터를 읽고 쓴다."
+      - "비동기 입출력을 지원하는 채널 클래스가 있다."
+      - "멀티스레드 환경에서도 안전하게 동작하도록 설계되었다."
+      - "입력용 클래스와 출력용 클래스가 반드시 따로 있어야 한다."
+    answer: 4
+    explanation: |
+      입력용·출력용 클래스가 나뉘어 있는 것은 java.io 스트림의 특징이다.
+      FileChannel은 한 객체로 읽기와 쓰기를 모두 한다.
+      버퍼 단위 처리, 비동기 지원(AsynchronousFileChannel), 스레드 안전은 채널 입출력의 장점이다.
+    concept: 스트림 입출력과 채널 입출력 비교
+    difficulty: 1

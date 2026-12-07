@@ -1,0 +1,95 @@
+questions:
+  - id: q001
+    question: |
+      "제품명-가격", "용어-뜻"처럼 키와 값이 1:1로 짝지어진 자료를 나타내기에 가장 알맞은 요소는?
+    choices:
+      - "`ul`과 `li`"
+      - "`ol`과 `li`"
+      - "`dl`과 `dt`·`dd`"
+      - "`p`와 `br`"
+    answer: 3
+    explanation: |
+      `dl`은 정의 목록으로, `dt`에 용어(키)를, `dd`에 설명(값)을 담는다.
+      `ul`은 순서 없는 항목, `ol`은 순서가 의미 있는 항목에 쓰며, `p`와 `br`로 흉내 내면 목록이라는 뜻이 사라진다.
+    concept: 정의 목록
+    difficulty: 1
+
+  - id: q002
+    question: |
+      `img` 요소의 `alt` 속성에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "이미지가 표시되지 않을 때 대신 보이는 글이다."
+      - "스크린 리더가 이미지 내용을 전달할 때 읽는다."
+      - "꾸밈용 이미지는 `alt=\"\"`처럼 비워 둘 수 있다."
+      - "이미지의 테두리 두께를 지정하는 속성이다."
+    answer: 4
+    explanation: |
+      `alt`는 대체 텍스트로, 이미지가 안 뜰 때 보이고 스크린 리더가 읽는다. 꾸밈용이면 빈 값으로 두어 건너뛰게 한다.
+      테두리는 `alt`와 관계없으며 CSS `border`로 지정한다.
+    concept: 이미지 대체 텍스트
+    difficulty: 1
+
+  - id: q003
+    question: |
+      다음 코드에서 `sizes` 속성이 하는 일은?
+      ```html
+      <img src="a-800.jpg" alt="..." srcset="a-400.jpg 400w, a-800.jpg 800w"
+           sizes="(max-width: 600px) 100vw, 50vw">
+      ```
+    choices:
+      - "후보 이미지 파일들의 실제 가로 픽셀 수를 알려 준다."
+      - "화면 조건에 따라 이미지가 차지할 표시 폭을 브라우저에 미리 알려 준다."
+      - "이미지를 뷰포트에 가까워질 때까지 늦게 불러오게 한다."
+      - "브라우저가 지원하는 이미지 형식을 검사한다."
+    answer: 2
+    explanation: |
+      `sizes`는 "화면 폭이 600px 이하이면 화면 전체, 아니면 절반"처럼 표시될 폭을 알려 주고, 브라우저는 이를 바탕으로 `srcset` 후보 중 하나를 고른다.
+      파일의 실제 폭(`400w`)은 `srcset`이, 지연 로딩은 `loading="lazy"`가 맡는다. 형식 검사는 `picture`의 `source`에 `type`을 줄 때의 일이다.
+    concept: 반응형 이미지 srcset과 sizes
+    difficulty: 3
+
+  - id: q004
+    question: |
+      링크를 새 탭에서 열 때 보안을 위해 `target="_blank"`와 함께 쓰는 것으로 알맞은 것은?
+    choices:
+      - "`rel=\"noopener noreferrer\"`"
+      - "`download`"
+      - "`href=\"#\"`"
+      - "`loading=\"lazy\"`"
+    answer: 1
+    explanation: |
+      `rel="noopener noreferrer"`는 새로 열린 페이지가 원래 창에 접근하거나 출처 정보를 받지 못하게 한다.
+      `download`는 내려받기, `href="#"`는 맨 위로 이동, `loading="lazy"`는 이미지 지연 로딩이다.
+    concept: 링크 target과 rel
+    difficulty: 2
+
+  - id: q005
+    question: |
+      하이퍼링크에 대한 설명으로 옳은 것은?
+    choices:
+      - "`download` 속성은 어느 사이트의 파일이든 항상 내려받게 한다."
+      - "카드 전체를 링크로 만들 때 `a` 안에 `button`을 넣는 것이 권장된다."
+      - "`href=\"#review\"`는 같은 페이지에서 `id=\"review\"`인 요소 위치로 이동한다."
+      - "`javascript:` 링크는 기능 분리 원칙에 맞아 실무에서 권장된다."
+    answer: 3
+    explanation: |
+      `#`과 위치 이름으로 같은 페이지의 `id` 위치로 이동한다(앵커 이동).
+      `download`는 동일 출처 파일에만 동작하고, `a` 안에 `a`나 `button`을 넣으면 안 된다.
+      `javascript:` 링크는 HTML과 동작을 섞으므로 권하지 않는다.
+    concept: 하이퍼링크 속성
+    difficulty: 2
+
+  - id: q006
+    question: |
+      표에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "`colspan=\"2\"`는 셀을 가로로 두 칸 합친다."
+      - "`thead`, `tbody`, `tfoot`을 쓰면 화면에 각 영역 구분선이 자동으로 그려진다."
+      - "`caption`은 `table` 시작 태그 바로 다음에 둔다."
+      - "`colgroup`과 `col`로 특정 열 전체에 스타일을 줄 수 있다."
+    answer: 2
+    explanation: |
+      `thead`·`tbody`·`tfoot`은 행을 구조적으로 묶을 뿐 화면에 보이는 변화는 없다. 묶음별로 스타일을 주거나 스크롤·인쇄 처리를 할 때 쓸모가 있다.
+      나머지 설명은 모두 맞다.
+    concept: 테이블 구조
+    difficulty: 2

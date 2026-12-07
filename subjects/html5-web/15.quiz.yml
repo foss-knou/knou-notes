@@ -1,0 +1,96 @@
+questions:
+  - id: q001
+    question: |
+      쿠키와 비교한 웹 스토리지의 특징으로 옳은 것은?
+    choices:
+      - "모든 HTTP 요청에 자동으로 실려 서버로 전송된다."
+      - "항목 하나당 약 4KB까지만 저장할 수 있다."
+      - "서버로 자동 전송되지 않고, 보통 약 5MB의 공간을 쓸 수 있다."
+      - "자바스크립트에서 접근할 수 없어 비밀번호를 저장하기에 안전하다."
+    answer: 3
+    explanation: |
+      웹 스토리지 데이터는 클라이언트에만 있고 요청 헤더에 자동으로 실리지 않으며, 용량도 약 5MB로 쿠키(약 4KB)보다 크다.
+      요청마다 전송되는 것과 4KB 제한은 쿠키의 특징이다. 웹 스토리지는 자바스크립트로 쉽게 읽히므로
+      민감한 정보를 저장하면 안 된다.
+    concept: 쿠키와 웹 스토리지 비교
+    difficulty: 1
+
+  - id: q002
+    question: |
+      배열 `[1, 2, 3]`을 localStorage에 저장했다가 다시 배열로 꺼내 쓰려고 한다. 알맞은 방법은?
+    choices:
+      - "setItem(\"n\", JSON.stringify(arr))로 저장하고 JSON.parse(getItem(\"n\"))로 읽는다."
+      - "setItem(\"n\", arr)로 저장하면 getItem(\"n\")이 그대로 배열을 돌려준다."
+      - "setItem(\"n\", JSON.parse(arr))로 저장하고 JSON.stringify(getItem(\"n\"))로 읽는다."
+      - "배열은 저장할 수 없으므로 sessionStorage를 써야 한다."
+    answer: 1
+    explanation: |
+      웹 스토리지는 문자열만 저장한다. 객체·배열은 JSON.stringify로 문자열로 바꿔 넣고, 꺼낼 때 JSON.parse로 되살린다.
+      배열을 그대로 넣으면 "1,2,3" 같은 문자열로 바뀌어 배열로 돌아오지 않는다.
+      sessionStorage도 같은 규칙을 따른다.
+    concept: 웹 스토리지와 JSON 직렬화
+    difficulty: 2
+
+  - id: q003
+    question: |
+      같은 사이트를 탭 A와 탭 B에 열어 두었다. 탭 A에서 sessionStorage와 localStorage에 각각 값을 저장했을 때
+      탭 B에서 볼 수 있는 결과로 옳은 것은?
+    choices:
+      - "두 값 모두 탭 B에서 보인다."
+      - "sessionStorage 값만 탭 B에서 보인다."
+      - "두 값 모두 탭 B에서 보이지 않는다."
+      - "localStorage 값만 탭 B에서 보인다."
+    answer: 4
+    explanation: |
+      localStorage는 같은 출처의 모든 탭·창이 공유하므로 탭 B에서도 보인다.
+      sessionStorage는 탭 단위로 따로 관리되므로 같은 사이트라도 다른 탭에서는 보이지 않는다.
+    concept: localStorage와 sessionStorage
+    difficulty: 1
+
+  - id: q004
+    question: |
+      `storage` 이벤트에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "window 객체에서 발생한다."
+      - "데이터를 변경한 바로 그 탭에서도 즉시 발생한다."
+      - "이벤트 객체의 oldValue와 newValue로 바뀌기 전후 값을 알 수 있다."
+      - "한 탭의 로그아웃을 다른 탭에 알리는 데 쓸 수 있다."
+    answer: 2
+    explanation: |
+      storage 이벤트는 데이터를 바꾼 탭에서는 발생하지 않고, 같은 스토리지를 공유하는 다른 탭·창에서만 발생한다.
+      그래서 변경한 탭은 자기 화면을 직접 갱신해야 한다. 나머지 설명은 모두 맞다.
+    concept: storage 이벤트
+    difficulty: 2
+
+  - id: q005
+    question: |
+      러닝 앱에서 사용자의 이동 경로를 계속 기록하다가 "종료" 버튼을 누르면 추적을 멈추려 한다.
+      알맞은 메서드 조합은?
+    choices:
+      - "getCurrentPosition으로 시작하고, 반환된 ID를 clearWatch에 넘겨 멈춘다."
+      - "watchPosition으로 시작하고, 반환된 ID를 clearWatch에 넘겨 멈춘다."
+      - "watchPosition으로 시작하고, clearInterval로 멈춘다."
+      - "getCurrentPosition을 setTimeout 안에서 반복하고, maximumAge를 0으로 바꿔 멈춘다."
+    answer: 2
+    explanation: |
+      watchPosition은 위치가 바뀔 때마다 성공 콜백을 계속 호출하고 감시 ID를 반환한다.
+      그 ID를 clearWatch에 넘기면 추적이 멈춘다. getCurrentPosition은 위치를 한 번만 가져오며 ID를 주지 않는다.
+      maximumAge는 캐시 사용 시간 옵션일 뿐 추적을 멈추지 않는다.
+    concept: watchPosition과 clearWatch
+    difficulty: 2
+
+  - id: q006
+    question: |
+      `getCurrentPosition(ok, fail, { enableHighAccuracy: true, timeout: 5000, maximumAge: 0 })`에 대한 설명으로 옳은 것은?
+    choices:
+      - "5초 안에 위치를 얻지 못하면 실패 콜백이 code 3(TIMEOUT) 오류와 함께 호출된다."
+      - "timeout 5000은 5000초를 뜻한다."
+      - "maximumAge가 0이면 캐시된 위치를 무기한 재사용한다."
+      - "enableHighAccuracy를 true로 하면 배터리 소모가 줄고 응답이 빨라진다."
+    answer: 1
+    explanation: |
+      timeout과 maximumAge의 단위는 밀리초이므로 5000은 5초다. 제한 시간을 넘기면 실패 콜백이 TIMEOUT(code 3)으로 호출된다.
+      maximumAge 0은 캐시를 쓰지 않고 매번 새로 측정하라는 뜻이다.
+      enableHighAccuracy는 정확도를 높이는 대신 배터리 소모가 늘고 느려질 수 있다.
+    concept: 지오로케이션 옵션
+    difficulty: 3

@@ -1,0 +1,120 @@
+questions:
+  - id: q001
+    question: |
+      자바 식별자로 사용할 수 **없는** 것은?
+    choices:
+      - "`_count`"
+      - "`$total`"
+      - "`점수합계`"
+      - "`2ndPlace`"
+    answer: 4
+    explanation: |
+      식별자는 숫자로 시작할 수 없다.
+      밑줄과 달러 기호는 허용되는 특수 기호이고, 자바는 유니코드를 쓰므로 한글 이름도 가능하다.
+    concept: 식별자 규칙
+    difficulty: 1
+
+  - id: q002
+    question: |
+      다음 중 컴파일 오류가 나는 문장은?
+    choices:
+      - "`long a = 100;`"
+      - "`float b = 3.5;`"
+      - "`double c = 7;`"
+      - "`char d = (char)66;`"
+    answer: 2
+    explanation: |
+      실수 리터럴 `3.5`는 `double`이므로 더 작은 `float`에 그냥 대입할 수 없다. `(float)3.5`나 `3.5f`로 써야 한다.
+      int를 long·double에 넣는 것은 자동 변환되고, `(char)66`은 명시적 변환으로 'B'가 된다.
+    concept: 묵시적·명시적 형 변환
+    difficulty: 2
+
+  - id: q003
+    question: |
+      변수의 종류에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "인스턴스 변수는 객체마다 따로 존재한다."
+      - "클래스 변수는 `static`으로 선언하며 같은 클래스의 객체들이 공유한다."
+      - "지역 변수는 선언만 하면 0으로 자동 초기화되므로 바로 출력할 수 있다."
+      - "매개변수는 메소드 안에서만 쓰이므로 사실상 지역 변수다."
+    answer: 3
+    explanation: |
+      지역 변수는 자동으로 초기값이 주어지지 않는다. 값을 넣기 전에 사용하면 컴파일 오류가 난다.
+      나머지는 인스턴스 변수, 클래스 변수, 매개변수에 대한 올바른 설명이다.
+    concept: 변수의 종류
+    difficulty: 1
+
+  - id: q004
+    question: |
+      다음 코드의 출력 결과는?
+      ```java
+      int k = 3;
+      switch (k) {
+          case 1: System.out.print("A");
+          case 3: System.out.print("B");
+          case 5: System.out.print("C");
+                  break;
+          default: System.out.print("D");
+      }
+      ```
+    choices:
+      - "B"
+      - "BCD"
+      - "BC"
+      - "ABC"
+    answer: 3
+    explanation: |
+      `case 3`부터 실행이 시작되고 `break`를 만날 때까지 아래로 이어진다.
+      그래서 B와 C를 출력한 뒤 `break`에서 빠져나간다. `default`까지 내려가지 않으며, 앞의 `case 1`은 실행되지 않는다.
+    concept: switch 문의 실행 흐름
+    difficulty: 2
+
+  - id: q005
+    question: |
+      다음 코드의 출력 결과는?
+      ```java
+      int sum = 0;
+      loop:
+      for (int i = 1; i <= 4; i++) {
+          for (int j = 1; j <= 4; j++) {
+              if (j > i) continue loop;
+              sum += j;
+          }
+      }
+      System.out.println(sum);
+      ```
+    choices:
+      - "10"
+      - "16"
+      - "30"
+      - "20"
+    answer: 4
+    explanation: |
+      `continue loop`는 안쪽이 아니라 레이블이 붙은 바깥 for의 다음 회차로 넘어간다.
+      따라서 각 i마다 j는 1부터 i까지만 더해진다. 1 + (1+2) + (1+2+3) + (1+2+3+4) = 20이다.
+      (레이블 없는 `continue`여도 합은 같지만, 그때는 남은 j를 끝까지 돌며 건너뛰는 차이가 있다.)
+    concept: 레이블 continue
+    difficulty: 3
+
+  - id: q006
+    question: |
+      다음 코드에서 `else`와 출력 결과에 대한 설명으로 옳은 것은? (`a`는 0이다)
+      ```java
+      int a = 0, b = 5;
+      if (a > 0)
+          if (b > 0) System.out.println("P");
+      else
+          System.out.println("Q");
+      ```
+    choices:
+      - "`else`는 바깥 `if (a > 0)`의 짝이므로 Q가 출력된다."
+      - "`else`는 안쪽 `if (b > 0)`의 짝이므로 아무것도 출력되지 않는다."
+      - "`else`는 안쪽 `if (b > 0)`의 짝이므로 P가 출력된다."
+      - "`else`의 짝이 모호해 컴파일 오류가 난다."
+    answer: 2
+    explanation: |
+      `else`는 들여쓰기와 상관없이 짝이 없는 가장 가까운 `if`, 즉 `if (b > 0)`과 짝이 된다.
+      바깥 조건 `a > 0`이 거짓이라 안쪽 if-else 전체가 건너뛰어지므로 아무것도 출력되지 않는다.
+      바깥 if와 짝짓고 싶다면 안쪽 if를 중괄호로 감싸야 한다.
+    concept: if-else 짝짓기
+    difficulty: 3

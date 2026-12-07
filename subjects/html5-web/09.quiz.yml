@@ -1,0 +1,95 @@
+questions:
+  - id: q001
+    question: |
+      `transition: opacity 2s ease-in 0.5s;`에 대한 설명으로 옳은 것은?
+    choices:
+      - "0.5초 동안 전환되고, 2초 기다렸다가 시작한다."
+      - "2초 동안 전환되고, 0.5초 기다렸다가 시작한다."
+      - "2초와 0.5초를 더한 2.5초 동안 전환된다."
+      - "ease-in 때문에 지연 시간은 무시된다."
+    answer: 2
+    explanation: |
+      단축 속성에서 시간 값이 두 개 나오면 첫 번째는 재생 시간(duration), 두 번째는 지연 시간(delay)이다.
+      따라서 0.5초 기다린 뒤 2초에 걸쳐 opacity가 바뀐다.
+    concept: transition 단축 속성
+    difficulty: 1
+
+  - id: q002
+    question: |
+      버튼에 마우스를 올릴 때뿐 아니라 뗄 때도 부드럽게 원래 상태로 돌아가게 하려면
+      `transition` 선언을 어디에 두어야 하는가?
+    choices:
+      - "`:hover` 규칙 안에만"
+      - "`:active` 규칙 안에만"
+      - "`@keyframes` 블록 안에"
+      - "버튼의 원래(기본) 규칙에"
+    answer: 4
+    explanation: |
+      transition을 :hover에만 두면 hover가 풀리는 순간 전환 설정도 사라져 원래 상태로 툭 돌아간다.
+      원래 요소 규칙에 두면 상태가 어느 쪽으로 바뀌든 전환이 적용된다.
+    concept: transition 위치
+    difficulty: 2
+
+  - id: q003
+    question: |
+      `animation-delay: 1s`인 애니메이션이 끝난 뒤 100% 시점의 모습을 그대로 유지하되,
+      지연 시간 동안에는 원래 스타일을 보이게 하려면 `animation-fill-mode` 값은?
+    choices:
+      - "`forwards`"
+      - "`backwards`"
+      - "`both`"
+      - "`none`"
+    answer: 1
+    explanation: |
+      forwards는 끝난 뒤 마지막 키프레임 모습을 유지한다.
+      backwards는 지연 시간 동안 첫 키프레임 모습을 미리 적용하고, both는 두 가지를 모두 한다.
+      none은 끝나면 원래 스타일로 돌아간다.
+    concept: animation-fill-mode
+    difficulty: 2
+
+  - id: q004
+    question: |
+      애니메이션을 부드럽게 만들기 위한 방법으로 **옳지 않은** 것은?
+    choices:
+      - "이동은 `top`·`left` 대신 `transform: translate()`로 표현한다."
+      - "나타나고 사라지는 효과는 `opacity`로 표현한다."
+      - "모든 요소에 `will-change: transform`을 미리 걸어 둔다."
+      - "무한 반복 애니메이션은 꼭 필요한 곳에만 쓴다."
+    answer: 3
+    explanation: |
+      will-change는 곧 바뀔 속성을 브라우저에 미리 알려 주는 힌트다.
+      모든 요소에 남발하면 오히려 자원을 낭비하므로, 필요한 순간에 켜고 끝나면 해제하는 것이 좋다.
+      transform과 opacity는 레이아웃을 다시 계산하지 않아 부드럽다.
+    concept: 애니메이션 성능
+    difficulty: 2
+
+  - id: q005
+    question: |
+      `columns: 200px 4;`를 지정한 컨테이너에 대한 설명으로 옳은 것은?
+    choices:
+      - "화면 폭과 관계없이 항상 4단이며 각 단은 정확히 200px이다."
+      - "단 너비는 최소 200px을 유지하고, 단은 많아야 4개까지 만든다."
+      - "단 너비는 최대 200px이고, 단은 최소 4개를 만든다."
+      - "4px 간격으로 200개의 단을 만든다."
+    answer: 2
+    explanation: |
+      columns는 column-width와 column-count의 단축 속성이다.
+      column-width는 단의 최소(권장) 너비, 함께 쓴 개수는 최대 단 수로 작동한다.
+      그래서 화면이 좁아지면 단 수가 줄고, 넓어져도 4단을 넘지 않는다.
+    concept: 다단 레이아웃
+    difficulty: 3
+
+  - id: q006
+    question: |
+      다단 레이아웃에서 기사 제목이 모든 단을 가로질러 표시되게 하는 속성은?
+    choices:
+      - "`column-fill: balance`"
+      - "`column-rule: 1px solid`"
+      - "`break-inside: avoid`"
+      - "`column-span: all`"
+    answer: 4
+    explanation: |
+      column-span에 all을 주면 해당 요소가 다단 흐름을 잠시 끊고 전체 너비로 펼쳐진다.
+      column-fill은 단 사이 내용 분배, column-rule은 구분선, break-inside avoid는 요소가 단 경계에서 잘리지 않게 한다.
+    concept: column-span
+    difficulty: 1

@@ -1,0 +1,100 @@
+questions:
+  - id: q001
+    question: |
+      다음 코드의 출력 결과로 옳은 것은?
+      ```java
+      String s1 = "kotlin", s2 = "kotlin", s3 = new String("kotlin");
+      System.out.println((s1 == s2) + " " + (s1 == s3) + " " + s1.equals(s3));
+      ```
+    choices:
+      - "true true true"
+      - "false false true"
+      - "true false true"
+      - "true false false"
+    answer: 3
+    explanation: |
+      같은 내용의 문자열 리터럴은 하나만 만들어 공유하므로 s1 == s2는 true이다.
+      new String()은 새 객체를 만들어 s1 == s3는 false이고, String의 equals()는 내용을 비교하므로 true이다.
+    concept: String 비교(== 와 equals)
+    difficulty: 2
+
+  - id: q002
+    question: |
+      Object 클래스의 메소드에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "Object의 toString()은 기본적으로 '클래스이름@16진수 해시 코드' 형태의 문자열을 반환한다."
+      - "Object의 equals()는 두 객체의 필드 값을 하나씩 비교해 같으면 true를 반환한다."
+      - "clone()은 Cloneable 인터페이스를 구현한 클래스의 객체만 복제할 수 있다."
+      - "getClass()는 그 객체의 클래스 정보를 담은 Class 객체를 반환한다."
+    answer: 2
+    explanation: |
+      Object의 equals()는 == 와 같아서 두 변수가 같은 객체를 참조할 때만 true이다.
+      값(내용)을 비교하는 것은 String, Integer 등이 equals()를 재정의했기 때문이다.
+    concept: Object 클래스의 메소드
+    difficulty: 1
+
+  - id: q003
+    question: |
+      다음 코드의 출력 결과는?
+      ```java
+      StringBuffer sb = new StringBuffer("JAVA");
+      sb.append("123").delete(0, 2).insert(0, "X");
+      System.out.println(sb);
+      ```
+    choices:
+      - "XJAVA123"
+      - "XAVA123"
+      - "XVA123"
+      - "JAVA123X"
+    answer: 3
+    explanation: |
+      append로 "JAVA123"이 되고, delete(0, 2)는 0번부터 1번까지(끝 인덱스 2는 제외) 지워 "VA123"이 된다.
+      insert(0, "X")로 맨 앞에 X를 끼워 "XVA123"이 된다. StringBuffer는 가변이라 같은 객체가 계속 수정된다.
+    concept: StringBuffer 메소드
+    difficulty: 2
+
+  - id: q004
+    question: |
+      String과 StringBuffer에 대한 설명으로 옳은 것은?
+    choices:
+      - "String의 toUpperCase()를 호출하면 원래 String 객체의 내용이 대문자로 바뀐다."
+      - "반복문에서 String에 + 연산으로 문자열을 계속 이어 붙이면 새 객체가 반복해서 만들어진다."
+      - "StringBuffer는 내용을 바꿀 수 없는 불변 클래스이다."
+      - "StringBuilder는 동기화를 지원하므로 StringBuffer보다 항상 느리다."
+    answer: 2
+    explanation: |
+      String은 불변이라 내용을 바꾸는 연산마다 새 객체가 생기고, 반복이 많으면 메모리 낭비와 속도 저하가 생긴다.
+      toUpperCase()는 새 문자열을 반환할 뿐 원본은 그대로다. StringBuffer는 가변이며,
+      동기화를 지원하는 쪽은 StringBuffer라서 StringBuilder보다 약간 느리다.
+    concept: String과 StringBuffer 비교
+    difficulty: 1
+
+  - id: q005
+    question: |
+      포장 클래스와 형 변환에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "Integer.parseInt(\"42\")는 문자열을 기본형 int 값 42로 바꾼다."
+      - "Integer.valueOf(42)처럼 기본형 값을 포장 객체로 바꾸는 것을 박싱이라 한다."
+      - "Double d = 1.5; 처럼 대입하면 자동 박싱이 일어난다."
+      - "Double.MIN_VALUE는 double로 표현할 수 있는 가장 작은 음수이다."
+    answer: 4
+    explanation: |
+      Double.MIN_VALUE는 음수가 아니라 0에 가장 가까운 양수이다.
+      parseInt는 String → int, valueOf(int)는 int → Integer(박싱)이고, 기본형 값을 포장형 변수에 대입하면 자동 박싱이 일어난다.
+    concept: 포장 클래스와 박싱
+    difficulty: 2
+
+  - id: q006
+    question: |
+      `Integer x = 5; Short b = 5;`일 때, 다음 중 **컴파일 오류**가 나는 문장은?
+    choices:
+      - "System.out.println(x.equals(b));"
+      - "System.out.println(x == b);"
+      - "System.out.println(x.equals(5));"
+      - "System.out.println(b.equals(x));"
+    answer: 2
+    explanation: |
+      Integer와 Short는 서로 다른 클래스라서 == 로 참조를 비교할 수 없어 컴파일 오류가 난다.
+      equals()는 Object를 인자로 받으므로 컴파일은 되며, 유형이 다르면 false(1, 4번), 같은 Integer 5와 비교하면 true(3번)이다.
+    concept: 포장 객체의 equals와 ==
+    difficulty: 3

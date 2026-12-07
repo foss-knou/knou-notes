@@ -1,0 +1,95 @@
+questions:
+  - id: q001
+    question: |
+      제네릭을 사용하는 이유로 가장 거리가 **먼** 것은?
+    choices:
+      - "하나의 정의로 여러 자료형에 쓸 수 있는 범용 클래스를 만들 수 있다."
+      - "컴파일 시점에 자료형을 검사해 실행 오류를 줄일 수 있다."
+      - "꺼낸 값을 사용할 때 형 변환 연산자를 생략할 수 있다."
+      - "int, double 같은 기본형을 타입 인자로 바로 쓸 수 있어 실행 속도가 빨라진다."
+    answer: 4
+    explanation: |
+      타입 인자에는 참조형만 쓸 수 있으므로 `Box<int>`는 컴파일 오류이고 `Box<Integer>`처럼 써야 한다.
+      범용성, 컴파일 시점 타입 검사, 형 변환 생략은 모두 강의에서 든 제네릭의 장점이다.
+    concept: 제네릭의 장점
+    difficulty: 1
+
+  - id: q002
+    question: |
+      `class Box<T> { T v; void set(T v) { this.v = v; } }`가 있을 때, 컴파일 오류가 나는 문장은?
+    choices:
+      - "`Box<Number> b = new Box<>(); b.set(Integer.valueOf(3));`"
+      - "`Box<Number> b = new Box<Integer>();`"
+      - "`Box<Number> b = new Box<>(); b.set(2.5);`"
+      - "`Box<String> b = new Box<>();`"
+    answer: 2
+    explanation: |
+      Integer가 Number의 하위 클래스여도 `Box<Integer>`와 `Box<Number>` 사이에는 상속 관계가 없어 대입할 수 없다.
+      `Box<Number>`의 set()에 Integer나 Double 객체를 넘기는 것은 업캐스팅이라 문제없고,
+      빈 꺾쇠(다이아몬드)는 왼쪽 선언에서 타입을 추론한다.
+    concept: 제네릭 타입과 형 변환
+    difficulty: 2
+
+  - id: q003
+    question: |
+      `class NumBox<T extends Number> { T v; }`에 대한 설명으로 옳은 것은?
+    choices:
+      - "`NumBox<String>`도 선언할 수 있으며 실행할 때 오류가 난다."
+      - "T에는 Number의 상위 클래스만 올 수 있다."
+      - "`NumBox<Double>`과 `NumBox<Long>`은 모두 선언할 수 있다."
+      - "Number는 구체 클래스이므로 `NumBox<Number>`만 허용된다."
+    answer: 3
+    explanation: |
+      `T extends Number`는 T의 상한을 Number로 정한 것이라 Number의 하위 클래스인 Double, Long, Integer 등이 올 수 있다.
+      String은 Number의 하위 타입이 아니므로 실행 전 컴파일 단계에서 오류가 난다.
+      Number는 추상 클래스이다.
+    concept: 제네릭 타입 제한
+    difficulty: 2
+
+  - id: q004
+    question: |
+      제네릭 클래스 `class G<T> { ... }` 안에 쓸 수 **있는** 것은?
+    choices:
+      - "`static T shared;`"
+      - "`T make() { return new T(); }`"
+      - "`G<String>[] arr = new G<String>[5];`"
+      - "`T pick(T a, T b) { return a; }`"
+    answer: 4
+    explanation: |
+      T는 매개변수 자료형과 반환형으로 쓸 수 있으므로 `T pick(T a, T b)`는 문제없다.
+      정적 필드의 자료형으로 T를 쓸 수 없고(객체 없이 쓰는 정적 필드와 맞지 않음),
+      `new T()`로 객체를 만들 수 없으며, 제네릭 타입의 배열도 생성할 수 없다.
+    concept: 제네릭 사용 시 제약
+    difficulty: 3
+
+  - id: q005
+    question: |
+      `interface Calc { int run(int a, int b); }`에 대해 람다식으로 쓴 것 중 **컴파일 오류**가 나는 것은?
+    choices:
+      - "`Calc c = (a, b) -> return a + b;`"
+      - "`Calc c = (int a, int b) -> { return a + b; };`"
+      - "`Calc c = (a, b) -> a + b;`"
+      - "`Calc c = (a, b) -> { return a * b; };`"
+    answer: 1
+    explanation: |
+      실행문이 return 하나뿐일 때 중괄호를 빼려면 return과 세미콜론도 함께 빼야 한다.
+      중괄호 없이 return만 남긴 1번은 문법 오류다.
+      매개변수 자료형은 타깃 타입 Calc에서 추론되므로 써도 되고 생략해도 된다.
+    concept: 람다식 문법
+    difficulty: 2
+
+  - id: q006
+    question: |
+      `java.util.function` 패키지의 표준 함수형 인터페이스와 그 추상 메소드를 바르게 짝지은 것은?
+    choices:
+      - "`Supplier<T>` — `void accept(T t)`"
+      - "`Function<T, R>` — `T get()`"
+      - "`Consumer<T>` — `void accept(T t)`"
+      - "`Consumer<T>` — `R apply(T t)`"
+    answer: 3
+    explanation: |
+      Consumer는 값을 하나 받기만 하고 반환하지 않는 `accept`를 가진다.
+      Supplier는 받는 것 없이 값을 돌려주는 `get`, Function은 T를 받아 R을 돌려주는 `apply`를 가진다.
+      모두 추상 메소드가 하나뿐인 함수형 인터페이스라 람다식으로 구현할 수 있다.
+    concept: 표준 함수형 인터페이스
+    difficulty: 1
