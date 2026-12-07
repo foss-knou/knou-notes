@@ -1,0 +1,108 @@
+questions:
+  - id: q001
+    question: |
+      자바 패키지에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "관련 있는 클래스와 인터페이스를 묶어 관리하는 단위이다."
+      - "이름이 같은 클래스라도 서로 다른 패키지에 있으면 함께 존재할 수 있다."
+      - "java.lang 패키지의 클래스를 쓰려면 반드시 import 문을 적어야 한다."
+      - "상위 패키지와 하위 패키지는 점(.)으로 구분한다."
+    answer: 3
+    explanation: |
+      java.lang 패키지는 자동으로 import된 것처럼 취급되므로 String, System 등을 import 없이 쓴다.
+      나머지는 패키지의 정의, 이름 충돌 방지, 계층 구분 방법으로 모두 맞다.
+    concept: 패키지와 import
+    difficulty: 1
+
+  - id: q002
+    question: |
+      `com.vehicle` 패키지에 `class Car { }`(public 없음)와 `public class Bus { }`가 있다.
+      기본 패키지에 있는 다른 클래스에서 두 클래스를 쓰려고 할 때 옳은 것은?
+    choices:
+      - "Bus는 import하면 쓸 수 있지만, Car는 쓸 수 없어 컴파일 오류가 난다."
+      - "둘 다 import만 하면 쓸 수 있다."
+      - "둘 다 완전한 이름으로만 쓸 수 있고 import는 불가능하다."
+      - "Car는 쓸 수 있지만 Bus는 public이라 다른 패키지에서 쓸 수 없다."
+    answer: 1
+    explanation: |
+      public이 없는 클래스는 패키지 접근 수준이라 같은 패키지 안에서만 쓸 수 있다.
+      public 클래스인 Bus는 완전한 이름이나 import로 어디서든 쓸 수 있다.
+    concept: 패키지 접근 제어
+    difficulty: 2
+
+  - id: q003
+    question: |
+      다음 중 처리 코드(try-catch 또는 throws)가 없으면 **컴파일 오류**가 나는 예외는?
+    choices:
+      - "ArithmeticException"
+      - "NullPointerException"
+      - "ArrayIndexOutOfBoundsException"
+      - "IOException"
+    answer: 4
+    explanation: |
+      IOException은 RuntimeException 계열이 아닌 checked 예외라서 컴파일러가 처리 코드를 검사한다.
+      나머지 셋은 RuntimeException의 하위 클래스(unchecked)라서 처리 코드가 없어도 컴파일된다.
+    concept: checked 예외와 unchecked 예외
+    difficulty: 1
+
+  - id: q004
+    question: |
+      다음 코드의 실행 결과로 옳은 것은?
+      ```java
+      try {
+          int[] arr = new int[3];
+          arr[3] = 1;
+          System.out.println("A");
+      } catch (ArithmeticException e) {
+          System.out.println("B");
+      } catch (ArrayIndexOutOfBoundsException e) {
+          System.out.println("C");
+      } finally {
+          System.out.println("D");
+      }
+      System.out.println("E");
+      ```
+    choices:
+      - "A D E"
+      - "C D E"
+      - "B C D E"
+      - "C E"
+    answer: 2
+    explanation: |
+      arr[3]에서 첨자 범위를 넘어 ArrayIndexOutOfBoundsException이 나므로 "A"는 출력되지 않는다.
+      catch를 위에서부터 비교해 맞는 두 번째 블록 하나만 실행되어 "C", finally는 항상 실행되어 "D",
+      예외가 처리되었으므로 이어서 "E"가 출력된다.
+    concept: try-catch-finally 실행 흐름
+    difficulty: 2
+
+  - id: q005
+    question: |
+      예외 처리 문법에 대한 설명으로 옳은 것은?
+    choices:
+      - "catch (Exception e)를 catch (ArithmeticException e)보다 앞에 두어도 문제없다."
+      - "finally 블록은 예외가 발생했을 때만 실행된다."
+      - "try-with-resources에서 괄호 안에 만든 AutoCloseable 자원은 블록이 끝나면 자동으로 닫힌다."
+      - "throws는 메소드 안에서 예외 객체를 직접 만들어 던지는 문장이다."
+    answer: 3
+    explanation: |
+      try-with-resources는 괄호 안에서 만든 자원의 close()를 자동으로 보장한다.
+      상위 유형 catch를 먼저 두면 뒤의 하위 유형 catch에 도달할 수 없어 컴파일 오류가 나고,
+      finally는 예외 여부와 상관없이 실행된다. 예외를 직접 던지는 문장은 throw이고 throws는 메소드 선언에 붙는다.
+    concept: catch 순서와 try-with-resources
+    difficulty: 2
+
+  - id: q006
+    question: |
+      `void load() throws IOException`으로 선언된 메소드를 `main`에서 호출할 때,
+      컴파일 오류를 피하는 방법으로 **옳지 않은** 것은?
+    choices:
+      - "호출 문장을 try 블록에 넣고 IOException을 잡는 catch 블록을 둔다."
+      - "main 선언에 throws IOException을 붙인다."
+      - "호출 문장을 try 블록에 넣고 Exception을 잡는 catch 블록을 둔다."
+      - "아무 처리 없이 호출한다. throws가 붙은 메소드는 호출하는 쪽에서 처리할 필요가 없다."
+    answer: 4
+    explanation: |
+      throws는 처리 책임을 호출한 쪽으로 넘기는 것이므로, 호출하는 곳에서 직접 처리하거나 다시 throws로 넘겨야 한다.
+      Exception은 IOException의 상위 유형이라 catch (Exception e)로도 잡을 수 있다.
+    concept: 예외 전파(throws)
+    difficulty: 3

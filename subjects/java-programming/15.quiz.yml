@@ -1,0 +1,98 @@
+questions:
+  - id: q001
+    question: |
+      자바 라이브러리를 배포하는 일반적인 형태로 옳은 것은?
+    choices:
+      - "`.java` 소스 파일을 하나의 폴더에 모아 배포한다."
+      - "`.class` 파일을 패키지 구조 그대로 `.jar` 파일에 묶어 배포한다."
+      - "모든 클래스를 하나의 `.class` 파일로 합쳐 배포한다."
+      - "반드시 `main` 메소드를 포함한 Runnable JAR로만 배포한다."
+    answer: 2
+    explanation: |
+      라이브러리는 컴파일된 `.class` 파일을 패키지 계층을 유지한 채 압축한 `.jar`로 제공한다.
+      소스 형태로 주지 않으며, 클래스를 한 파일로 합치지도 않는다.
+      Runnable JAR는 바로 실행할 프로그램을 배포할 때 쓰는 것이고, 라이브러리는 일반 JAR file로 내보낸다.
+    concept: 라이브러리와 jar
+    difficulty: 1
+
+  - id: q002
+    question: |
+      모듈 시스템에서 `public` 클래스의 공개 범위에 대한 설명으로 옳은 것은?
+    choices:
+      - "`public` 클래스는 모듈과 상관없이 어디서든 사용할 수 있다."
+      - "`public` 클래스는 같은 패키지 안에서만 사용할 수 있다."
+      - "`public` 클래스라도 기본적으로 자기 모듈 안에서만 보이며, 패키지를 exports하고 상대가 requires해야 다른 모듈에서 쓸 수 있다."
+      - "`public` 클래스는 requires만 하면 exports 여부와 관계없이 다른 모듈에서 쓸 수 있다."
+    answer: 3
+    explanation: |
+      모듈은 접근 제어를 패키지 단위로 한 단계 더 둔다. 다른 모듈이 사용하려면 제공하는 쪽이 패키지를 exports하고
+      사용하는 쪽이 그 모듈을 requires해야 한다. 어느 하나라도 빠지면 컴파일되지 않는다.
+    concept: 모듈의 접근 제어
+    difficulty: 2
+
+  - id: q003
+    question: |
+      다음 `module-info.java` 작성 중 **옳지 않은** 것은? (`shop.core`는 모듈 이름, `shop.order`는 패키지 이름이다.)
+    choices:
+      - "`module shop.app { requires shop.core; }`"
+      - "`module shop.core { exports shop.order; }`"
+      - "`module shop.app { requires transitive shop.core; }`"
+      - "`module shop.core { requires shop.order; }`"
+    answer: 4
+    explanation: |
+      `requires` 뒤에는 모듈 이름이 와야 하는데 4번은 패키지 이름을 적었다.
+      `exports` 뒤에는 패키지 이름, `requires`와 `requires transitive` 뒤에는 모듈 이름을 쓰므로 나머지는 올바르다.
+    concept: exports와 requires
+    difficulty: 2
+
+  - id: q004
+    question: |
+      다음과 같이 세 모듈이 있다. 모듈 `geo.core`는 패키지 `shape`를 exports하고 있다.
+      ```java
+      module geo.util { requires transitive geo.core; exports tool; }
+      module app      { requires geo.util; }
+      ```
+      `app` 모듈의 코드에서 `import shape.Box;`를 쓸 때에 대한 설명으로 옳은 것은?
+    choices:
+      - "`transitive` 덕분에 `app`이 `geo.core`를 직접 requires하지 않아도 사용할 수 있다."
+      - "`app`이 `requires geo.core;`를 직접 적지 않았으므로 반드시 컴파일 오류가 난다."
+      - "`geo.util`이 `shape` 패키지를 exports하지 않았으므로 사용할 수 없다."
+      - "`transitive`는 실행 시에만 영향을 주므로 컴파일은 실패한다."
+    answer: 1
+    explanation: |
+      `requires transitive geo.core`는 `geo.util`을 requires하는 모듈에게 `geo.core`에 대한 의존을 자동으로 넘겨준다.
+      그래서 `app`은 `geo.core`가 공개한 `shape` 패키지를 쓸 수 있다.
+      `transitive`를 빼면 `app`은 `requires geo.core;`를 직접 적어야 컴파일된다.
+    concept: requires transitive
+    difficulty: 3
+
+  - id: q005
+    question: |
+      `module-info.java`가 있는 모듈 프로젝트에서 JDBC 코드(`import java.sql.*;`)를 쓰려고 한다.
+      필요한 조치로 옳은 것은?
+    choices:
+      - "`java.sql`은 `java.base`에 들어 있으므로 아무것도 할 필요 없다."
+      - "`module-info.java`에 `exports java.sql;`을 추가한다."
+      - "`module-info.java`에 `requires java.sql;`을 추가한다."
+      - "`module-info.java`에 `requires java.base;`를 추가한다."
+    answer: 3
+    explanation: |
+      `java.sql` 패키지는 `java.base`가 아니라 `java.sql` 모듈이 공개한다. 그래서 그 모듈을 requires해야 import가 통한다.
+      exports는 내 패키지를 공개할 때 쓰는 것이고, `java.base`는 requires를 생략해도 되는 기본 모듈이라 추가해도 해결되지 않는다.
+    concept: 자바 표준 모듈
+    difficulty: 2
+
+  - id: q006
+    question: |
+      이클립스에서 라이브러리와 모듈을 프로젝트에 추가하는 방법을 짝지은 것으로 옳은 것은?
+    choices:
+      - "라이브러리 jar — Modulepath / 모듈 — Classpath"
+      - "라이브러리 jar — Classpath / 모듈 — Modulepath"
+      - "라이브러리 jar와 모듈 모두 Classpath"
+      - "라이브러리 jar와 모듈 모두 프로젝트 폴더에 복사만 하면 됨"
+    answer: 2
+    explanation: |
+      모듈을 쓰지 않는 라이브러리는 Build Path 설정에서 Classpath에 jar를 추가한다.
+      모듈은 Modulepath에 추가해야 하며, 배포된 jar면 Libraries 탭에서, 같은 작업 공간의 프로젝트면 Projects 탭에서 추가한다.
+    concept: 클래스 패스와 모듈 패스
+    difficulty: 1

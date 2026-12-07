@@ -1,0 +1,103 @@
+questions:
+  - id: q001
+    question: |
+      자바 입출력 스트림에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "스트림은 데이터가 정해진 한 방향으로만 흐르며 순서가 유지된다."
+      - "이름이 Reader나 Writer로 끝나는 클래스는 문자 단위로 처리하는 스트림이다."
+      - "보조 스트림만 있어도 파일에서 데이터를 읽을 수 있다."
+      - "InputStream, OutputStream, Reader, Writer는 모두 추상 클래스이다."
+    answer: 3
+    explanation: |
+      보조 스트림은 스스로 입출력을 하지 못하고, 기본 스트림을 감싸서 버퍼링 같은 기능을 더할 뿐이다.
+      입출력을 하려면 기본 스트림이 반드시 있어야 한다. 나머지 설명은 모두 맞다.
+    concept: 스트림의 분류
+    difficulty: 1
+
+  - id: q002
+    question: |
+      이미지 파일을 읽으면서 버퍼링 기능도 쓰려고 한다. 가장 알맞은 객체 생성 방법은?
+    choices:
+      - "new BufferedReader(new FileReader(\"pic.png\"))"
+      - "new BufferedInputStream(new FileInputStream(\"pic.png\"))"
+      - "new FileInputStream(new BufferedInputStream(\"pic.png\"))"
+      - "new InputStreamReader(new File(\"pic.png\"))"
+    answer: 2
+    explanation: |
+      이미지 같은 2진 파일은 바이트 스트림으로 다룬다. 먼저 기본 스트림 FileInputStream을 만들고,
+      이를 생성자 인자로 주어 보조 스트림 BufferedInputStream으로 감싼다.
+      1번은 텍스트용 문자 스트림이고, 3번은 감싸는 순서가 반대이며, 4번은 File 객체를 받는 생성자가 없다.
+    concept: 기본 스트림과 보조 스트림
+    difficulty: 2
+
+  - id: q003
+    question: |
+      다음 코드를 실행한 결과로 옳은 것은? (q.bin은 처음에 없는 파일이다.)
+      ```java
+      try (RandomAccessFile r = new RandomAccessFile("q.bin", "rw")) {
+          for (int i = 0; i < 5; i++) r.write(i + 1);
+          for (int i = 4; i >= 0; i -= 2) {
+              r.seek(i);
+              System.out.print(r.read() + " ");
+          }
+      }
+      ```
+    choices:
+      - "4 2 0"
+      - "1 3 5"
+      - "5 4 3 2 1"
+      - "5 3 1"
+    answer: 4
+    explanation: |
+      파일에는 바이트 값 1, 2, 3, 4, 5가 0~4 위치에 기록된다.
+      seek(4), seek(2), seek(0)으로 파일 포인터를 옮긴 뒤 읽으므로 각각 5, 3, 1이 출력된다.
+      위치(인덱스)가 아니라 그 위치에 저장된 값이 출력된다는 점에 주의한다.
+    concept: RandomAccessFile과 파일 포인터
+    difficulty: 3
+
+  - id: q004
+    question: |
+      File 클래스에 대한 설명으로 옳은 것은?
+    choices:
+      - "File 객체를 만들면 해당 경로에 빈 파일이 자동으로 생성된다."
+      - "File 클래스의 read() 메소드로 파일 내용을 읽을 수 있다."
+      - "mkdirs()는 없는 상위 디렉터리까지 함께 만든다."
+      - "list()는 디렉터리가 아닌 경우 빈 배열을 반환한다."
+    answer: 3
+    explanation: |
+      mkdir()은 마지막 디렉터리만 만들 수 있지만 mkdirs()는 필요한 상위 디렉터리까지 만든다.
+      File 객체를 만들기만 해서는 파일이 생기지 않으며(createNewFile() 필요), File에는 내용 입출력 메소드가 없다.
+      list()는 디렉터리가 아니면 null을 반환한다.
+    concept: File 클래스
+    difficulty: 2
+
+  - id: q005
+    question: |
+      파일 출력 스트림에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "new FileOutputStream(\"log.txt\")는 파일이 이미 있으면 기존 내용을 지우고 새로 쓴다."
+      - "new FileWriter(\"log.txt\", true)는 기존 내용 뒤에 이어 쓴다."
+      - "flush()는 버퍼에 남은 데이터를 목적지로 강제로 내보낸다."
+      - "출력할 파일이 없으면 FileOutputStream 생성자는 항상 FileNotFoundException을 던진다."
+    answer: 4
+    explanation: |
+      출력 스트림은 대상 파일이 없으면 새로 만든다. FileNotFoundException은 주로 입력할 파일이 없거나
+      경로가 디렉터리일 때 난다. 1, 2, 3번은 덮어쓰기 기본 동작, 두 번째 인자 true의 이어 쓰기, flush의 역할로 모두 맞다.
+    concept: 파일 스트림
+    difficulty: 2
+
+  - id: q006
+    question: |
+      키보드로 한글을 한 글자씩 읽으려고 할 때 알맞은 방법과 그 이유로 옳은 것은?
+    choices:
+      - "System.in.read()를 쓴다. 한 번에 한 문자를 읽기 때문이다."
+      - "InputStreamReader로 System.in을 감싼다. 바이트 스트림을 문자 스트림으로 바꿔 주기 때문이다."
+      - "FileReader로 System.in을 감싼다. 문자 단위 기본 스트림이기 때문이다."
+      - "DataInputStream으로 System.in을 감싼다. 한글을 기본형 char로 읽어 주기 때문이다."
+    answer: 2
+    explanation: |
+      System.in은 1바이트씩 읽는 InputStream이라 한글을 제대로 읽지 못한다.
+      InputStreamReader가 바이트 입력을 문자 입력으로 바꿔 주며, 필요하면 문자 인코딩도 지정할 수 있다.
+      FileReader는 파일을 소스로 하는 스트림이고, DataInputStream은 기본형 단위 입출력용이다.
+    concept: InputStreamReader
+    difficulty: 1

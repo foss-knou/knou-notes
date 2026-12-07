@@ -1,0 +1,111 @@
+questions:
+  - id: q001
+    question: |
+      추상 클래스와 추상 메소드에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "추상 메소드는 몸체 없이 세미콜론으로 끝난다."
+      - "추상 클래스에는 몸체가 있는 일반 메소드도 넣을 수 있다."
+      - "추상 메소드를 상속받고 구현하지 않은 자식 클래스는 추상 클래스로 선언해야 한다."
+      - "`abstract final void run();`처럼 선언하면 자식이 구현하되 다시 바꿀 수는 없게 만들 수 있다."
+    answer: 4
+    explanation: |
+      `final`은 재정의를 막고 `abstract`는 자식에게 구현을 요구하므로 서로 모순이라 함께 쓸 수 없다(컴파일 오류).
+      나머지는 추상 메소드와 추상 클래스에 대한 올바른 설명이다.
+    concept: 추상 클래스와 추상 메소드
+    difficulty: 1
+
+  - id: q002
+    question: |
+      인터페이스에 대한 설명으로 옳은 것은?
+    choices:
+      - "인터페이스 안의 필드는 객체마다 따로 갖는 인스턴스 변수가 될 수 있다."
+      - "접근 제어자를 생략한 인터페이스 메소드는 기본적으로 public abstract이다."
+      - "인터페이스 안에서 몸체를 가질 수 있는 메소드는 private 메소드뿐이다."
+      - "`new Comparable()`처럼 인터페이스로 직접 객체를 만들 수 있다."
+    answer: 2
+    explanation: |
+      인터페이스 메소드는 생략해도 public abstract로 취급된다.
+      필드는 public static final 상수만 가능하고, 강의에서 다룬 몸체 있는 메소드는 default 메소드와 static 메소드이다.
+      인터페이스는 추상적인 자료형이므로 직접 객체를 만들 수 없다.
+    concept: 인터페이스
+    difficulty: 1
+
+  - id: q003
+    question: |
+      인터페이스 `I1`에 추상 메소드 2개, `I2`에 추상 메소드 1개가 있고 `interface I2 extends I1`이다.
+      `class K implements I2`가 구체 클래스가 되려면 구현해야 하는 메소드는 모두 몇 개인가?
+    choices:
+      - "1개"
+      - "2개"
+      - "3개"
+      - "구현하지 않아도 된다"
+    answer: 3
+    explanation: |
+      I2는 I1의 추상 메소드 2개를 물려받고 자기 것 1개를 더해 모두 3개를 가진다.
+      I2를 구현하는 클래스는 이 3개를 모두 구현해야 객체를 만들 수 있는 구체 클래스가 된다.
+    concept: 인터페이스 상속과 구현
+    difficulty: 2
+
+  - id: q004
+    question: |
+      다음 코드를 실행했을 때 출력은?
+      ```java
+      class A { int x = 1; void f() { System.out.print("A"); } }
+      class B extends A { int x = 2; void f() { System.out.print("B"); } }
+      class C extends B { int x = 3; }
+      // main 안에서
+      A a = new C();
+      a.f();
+      System.out.println(a.x);
+      ```
+    choices:
+      - "C3"
+      - "B1"
+      - "A1"
+      - "B3"
+    answer: 2
+    explanation: |
+      메소드는 동적 바인딩이므로 실제 객체 C에서 f()를 찾는다. C에는 없으므로 부모 B의 f()가 실행되어 B가 출력된다.
+      필드 접근은 정적 바인딩이라 선언 타입 A의 x, 즉 1이 출력된다.
+    concept: 동적 바인딩
+    difficulty: 3
+
+  - id: q005
+    question: |
+      `class Shape { double area() { return 0; } }`를 상속한 익명 클래스를 다음처럼 만들었다.
+      ```java
+      Shape s = new Shape() {
+          double area() { return 5; }
+          void paint() { }
+      };
+      ```
+      이에 대한 설명으로 옳은 것은?
+    choices:
+      - "`s.area()`는 Shape의 area()가 실행되어 0을 돌려준다."
+      - "`new Shape()` 뒤에 중괄호가 오면 Shape 클래스 자체의 몸체가 바뀐다."
+      - "`s.area()`는 5를 돌려주지만 `s.paint()`는 컴파일 오류이다."
+      - "익명 클래스는 인터페이스를 구현하는 용도로는 쓸 수 없다."
+    answer: 3
+    explanation: |
+      중괄호 블록은 Shape를 상속하는 이름 없는 자식 클래스이고, 그 객체가 바로 만들어진다.
+      area()는 동적 바인딩으로 자식의 것이 실행되어 5를 돌려준다.
+      그러나 변수 s의 선언 타입은 Shape이고 Shape에는 paint()가 없으므로 컴파일 오류가 난다.
+      익명 클래스는 인터페이스를 구현하는 형태(익명 구현 클래스)로도 쓸 수 있다.
+    concept: 익명 클래스
+    difficulty: 2
+
+  - id: q006
+    question: |
+      열거형(enum)과 중첩 클래스에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "열거형 생성자에 public을 붙이면 외부에서도 새 상수를 만들 수 있다."
+      - "열거형의 `values()`는 모든 상수를 배열로 돌려준다."
+      - "논스태틱 내부 클래스의 객체는 `바깥객체.new 내부클래스()` 형태로 만든다."
+      - "내부 클래스 메소드에서 바깥 객체는 `바깥클래스이름.this`로 가리킬 수 있다."
+    answer: 1
+    explanation: |
+      열거형 생성자는 접근 제어자를 생략하거나 private로만 쓸 수 있고, public을 붙이면 컴파일 오류이다.
+      상수 객체는 열거형 안에 선언된 것뿐이며 처음 쓰일 때 한꺼번에 만들어진다.
+      나머지 설명은 모두 맞다.
+    concept: 열거형과 중첩 클래스
+    difficulty: 2

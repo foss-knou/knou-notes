@@ -1,0 +1,113 @@
+questions:
+  - id: q001
+    question: |
+      다음 중 **내부 반복**에 해당하는 것은?
+    choices:
+      - "인덱스를 0부터 size()-1까지 늘리는 for 문"
+      - "`list.forEach(x -> System.out.println(x));`"
+      - "`Iterator`의 `hasNext()`와 `next()`를 쓰는 while 문"
+      - "향상된 for 문 `for (String x : list)`"
+    answer: 2
+    explanation: |
+      `forEach`는 반복 자체를 컬렉션 내부에 맡기고, 프로그래머는 처리 내용만 람다식(Consumer)으로 준다.
+      나머지 셋은 프로그래머가 반복 방법을 코드로 직접 제어하는 외부 반복이다.
+    concept: 외부 반복과 내부 반복
+    difficulty: 1
+
+  - id: q002
+    question: |
+      다음 코드의 출력은?
+
+      ```java
+      int a = IntStream.range(1, 5).sum();
+      int b = IntStream.rangeClosed(1, 5).sum();
+      System.out.println(a + " " + b);
+      ```
+    choices:
+      - "15 15"
+      - "10 10"
+      - "15 10"
+      - "10 15"
+    answer: 4
+    explanation: |
+      `range(1, 5)`는 끝값 5를 빼고 1~4를 만들므로 합이 10이다.
+      `rangeClosed(1, 5)`는 5까지 포함해 1~5, 합이 15다.
+    concept: IntStream.range와 rangeClosed
+    difficulty: 1
+
+  - id: q003
+    question: |
+      `IntStream`의 종료 연산에 대한 설명으로 옳은 것은?
+    choices:
+      - "`average()`는 OptionalDouble을 반환하므로 값을 꺼내려면 `getAsDouble()`을 쓴다."
+      - "`max()`는 int를 바로 반환한다."
+      - "`sum()`은 OptionalInt를 반환한다."
+      - "`count()`는 중간 연산이라 뒤에 다른 연산을 더 이을 수 있다."
+    answer: 1
+    explanation: |
+      빈 스트림이면 평균·최대·최소가 존재하지 않을 수 있어 `average()`는 OptionalDouble,
+      `max()`/`min()`은 OptionalInt를 돌려준다. `sum()`은 빈 스트림이어도 0이므로 int를 바로 준다.
+      `count()`는 종료 연산이다.
+    concept: OptionalInt와 OptionalDouble
+    difficulty: 2
+
+  - id: q004
+    question: |
+      다음 코드의 출력은?
+
+      ```java
+      boolean r = Stream.of(3, 8, 12, 5, 20)
+                        .peek(x -> System.out.print(x + " "))
+                        .anyMatch(x -> x > 10);
+      System.out.println(r);
+      ```
+    choices:
+      - "3 8 12 5 20 true"
+      - "12 20 true"
+      - "3 8 12 true"
+      - "true"
+    answer: 3
+    explanation: |
+      `peek`은 중간 연산이라 종료 연산 `anyMatch`가 원소를 하나씩 당길 때 함께 실행된다.
+      `anyMatch`는 조건을 처음 만족하는 12를 만나는 즉시 true를 돌려주고 멈추므로
+      5와 20은 처리되지 않는다.
+    concept: peek과 anyMatch의 단락 처리
+    difficulty: 3
+
+  - id: q005
+    question: |
+      스트림의 특성으로 **옳지 않은** 것은?
+    choices:
+      - "중간 연산은 종료 연산이 호출될 때까지 실행되지 않는다."
+      - "`filter`나 `map`을 적용하면 원본 리스트의 원소도 함께 바뀐다."
+      - "종료 연산을 마친 스트림은 다시 사용할 수 없다."
+      - "중간 연산은 새 스트림을 반환하므로 메소드 체이닝으로 이을 수 있다."
+    answer: 2
+    explanation: |
+      스트림 연산은 원본 데이터를 바꾸지 않고 변환된 새 스트림을 만든다.
+      지연 평가, 일회용, 파이프라인 연결은 모두 스트림의 특성이다.
+    concept: 스트림의 특성
+    difficulty: 1
+
+  - id: q006
+    question: |
+      다음 코드에서 `flatMap` 뒤 스트림의 원소 개수(`n`)는?
+
+      ```java
+      List<String> lines = List.of("to be or", "not to be");
+      long n = lines.stream()
+                    .flatMap(l -> Arrays.stream(l.split(" ")))
+                    .count();
+      ```
+    choices:
+      - "2"
+      - "4"
+      - "9"
+      - "6"
+    answer: 4
+    explanation: |
+      `flatMap`은 각 문장을 단어 스트림으로 바꾼 뒤 하나로 펼친다. 3단어 + 3단어로 6개다.
+      `map`을 썼다면 배열 두 개짜리 스트림이 되어 2가 나온다.
+      중복을 없애는 `distinct()`를 더 붙였다면 to, be, or, not 4개가 된다.
+    concept: flatMap
+    difficulty: 2

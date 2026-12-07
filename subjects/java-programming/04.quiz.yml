@@ -1,0 +1,120 @@
+questions:
+  - id: q001
+    question: |
+      정적 메소드(static method)에 대한 설명으로 **옳지 않은** 것은?
+    choices:
+      - "객체를 만들지 않아도 `클래스이름.메소드()`로 호출할 수 있다."
+      - "몸체 안에서 this를 사용해 호출한 객체의 인스턴스 변수에 접근할 수 있다."
+      - "`Math.sqrt()`, `Integer.parseInt()`가 대표적인 예이다."
+      - "클래스 메소드라고도 부른다."
+    answer: 2
+    explanation: |
+      정적 메소드는 특정 객체와 관계없이 실행되므로 숨은 인자 this가 전달되지 않는다.
+      따라서 몸체에서 this를 쓸 수 없고, 인스턴스 변수에도 바로 접근할 수 없다.
+      나머지는 정적 메소드에 대한 올바른 설명이다.
+    concept: 정적 메소드와 this
+    difficulty: 1
+
+  - id: q002
+    question: |
+      다음 코드를 실행한 결과로 옳은 것은?
+      ```java
+      class Box {
+          static int s = 5;
+          int v = 1;
+          static { s = 7; }
+          { v = 2; }
+          Box() { v = 3; }
+      }
+      // main 안에서
+      Box b = new Box();
+      System.out.println(Box.s + "," + b.v);
+      ```
+    choices:
+      - "5,1"
+      - "7,2"
+      - "5,3"
+      - "7,3"
+    answer: 4
+    explanation: |
+      정적 필드는 선언문(5) 다음 static 블록(7) 순서로 초기화되어 7이 된다.
+      인스턴스 필드는 선언문(1) → 초기화 블록(2) → 생성자(3) 순서이므로 마지막 값 3이 남는다.
+      뒤에 실행된 초기화가 앞의 값을 덮어쓴다는 점이 핵심이다.
+    concept: 필드 초기화 순서
+    difficulty: 2
+
+  - id: q003
+    question: |
+      한 클래스 안에 이미 `int calc(int a, int b)`가 있을 때, 함께 정의하면 **컴파일 오류가 나는** 것은?
+    choices:
+      - "`double calc(double a, double b)`"
+      - "`int calc(int a)`"
+      - "`long calc(int x, int y)`"
+      - "`int calc(int a, int b, int c)`"
+    answer: 3
+    explanation: |
+      오버로딩은 매개변수의 개수와 자료형으로만 구분한다.
+      `long calc(int x, int y)`는 매개변수 목록이 기존 메소드와 같고 반환형만 다르므로 구분되지 않아 오류다.
+      나머지는 매개변수의 자료형이나 개수가 달라 오버로딩이 성립한다.
+    concept: 메소드 오버로딩
+    difficulty: 2
+
+  - id: q004
+    question: |
+      다음 코드에서 `new C().show();`를 실행하면 출력되는 값은?
+      ```java
+      class P {
+          int n = 1;
+          int get() { return n * 10; }
+      }
+      class C extends P {
+          int n = 2;
+          int get() { return n * 100; }
+          void show() {
+              System.out.println(n + super.n + get() + super.get());
+          }
+      }
+      ```
+    choices:
+      - "213"
+      - "222"
+      - "33"
+      - "2110"
+    answer: 1
+    explanation: |
+      `n`은 C의 n(2), `super.n`은 가려진 부모의 n(1)이다.
+      `get()`은 C가 재정의한 메소드로 2*100=200, `super.get()`은 부모 메소드로 부모의 n을 써서 1*10=10이다.
+      모두 int이므로 더하면 2+1+200+10=213이 출력된다.
+    concept: this와 super
+    difficulty: 3
+
+  - id: q005
+    question: |
+      부모 클래스에 `protected void draw()`가 있다. 자식 클래스에서 이를 재정의할 때 쓸 수 **없는** 접근 제어자는?
+    choices:
+      - "private"
+      - "protected"
+      - "public"
+      - "어느 것도 제한이 없다"
+    answer: 1
+    explanation: |
+      오버라이딩할 때 접근 범위는 부모와 같거나 더 넓어야 한다.
+      protected에서 protected나 public으로는 바꿀 수 있지만, 더 좁은 private로는 바꿀 수 없다.
+    concept: 메소드 오버라이딩
+    difficulty: 2
+
+  - id: q006
+    question: |
+      클래스 재사용과 상속에 대한 설명으로 옳은 것은?
+    choices:
+      - "`class Line { Point begin; Point end; }`는 Line과 Point 사이의 is-a 관계이다."
+      - "자식 생성자에 부모 생성자 호출이 없으면 컴파일러가 인자 없는 `super()`를 넣는다."
+      - "자바에서는 `class C extends A, B`처럼 두 부모 클래스를 동시에 상속할 수 있다."
+      - "`this(...)`와 `super(...)`는 생성자 몸체 어디에 두어도 된다."
+    answer: 2
+    explanation: |
+      자식 생성자에 부모 생성자 호출이 없으면 `super()`가 자동으로 들어간다.
+      Point를 필드로 갖는 것은 합성(has-a)이고, 클래스 상속은 부모가 하나인 단일 상속이다.
+      `this(...)`와 `super(...)`는 생성자 몸체의 첫 문장이어야 한다.
+    concept: 합성과 상속
+    difficulty: 1
